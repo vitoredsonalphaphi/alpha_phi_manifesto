@@ -760,3 +760,12 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 | **T41** | O **critério de reabertura do ruído retido** (entropizado, não descartado): quando reabrir, com que medida, limite de ciclos, veto para a gravidade máxima. Liga-se a T35 e T36. | decisão no papel |
 | **T42** | O **refinamento do medidor de α** sem ajuste *post hoc*: refinar só vale se fixado antes de ver o dado, se o dado passa a ressoar e a concordar com rotuladores independentes, e se o medidor não passa a aprovar o que rotuladores independentes classificam como ruído. | teste no papel |
 
+**Acréscimo (28/11/2026, Entrada 446), a pedido do pesquisador:**
+
+| # | Item | Tipo |
+|---|---|---|
+| **T43** | A **hierarquia dos critérios** (fixo: o núcleo irrevogável e o atrator; flexível: a referência, o rotulador e os critérios secundários) e a **regra de revisão**: critério fixado antes de cada rodada, revisável só entre rodadas, por gatilho externo declarado antes, com versão datada e a anterior preservada; nunca por resultado desfavorável da própria rodada. Liga-se a T21 e T42. | decisão no papel |
+| **T44** | O **índice temporal do consenso** A(s, t) e o **parâmetro de deriva** (taxa de variação do consenso entre versões do corpus, com janela e limiar fixados antes): a medida que o pesquisador disse não saber nomear. Sem número; o número só virá de código executado. | hipótese no papel |
+
+**Nota a T42 (28/11/2026, Entrada 446):** o critério vale como versão 1, vigente em 28/11/2026, sujeita à regra do T43.
+
