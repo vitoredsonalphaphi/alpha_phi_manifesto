@@ -753,3 +753,10 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 |---|---|---|
 | **T40** | O **paralelo entre as mecânicas de transição entre etapas** (cascata, classificadores intermediários, grosso ao fino, conexão residual, estado recorrente) e o **instrumento candidato "transição dual residual com confiança"** (cada membrana: resultado, intensidade e correção sobre a anterior; a posição da membrana dual como portão). **Critério de falha:** vale só se a classificação final concordar mais com o gabarito do que cada mecânica isolada e se uma membrana puder desfazer um erro da anterior. Liga-se ao T39. Fontes conferidas na Entrada 444; só no papel. | teste no papel |
 
+**Acréscimo (28/11/2026, Entrada 445), a pedido do pesquisador:**
+
+| # | Item | Tipo |
+|---|---|---|
+| **T41** | O **critério de reabertura do ruído retido** (entropizado, não descartado): quando reabrir, com que medida, limite de ciclos, veto para a gravidade máxima. Liga-se a T35 e T36. | decisão no papel |
+| **T42** | O **refinamento do medidor de α** sem ajuste *post hoc*: refinar só vale se fixado antes de ver o dado, se o dado passa a ressoar e a concordar com rotuladores independentes, e se o medidor não passa a aprovar o que rotuladores independentes classificam como ruído. | teste no papel |
+
