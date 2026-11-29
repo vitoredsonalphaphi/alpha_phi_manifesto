@@ -124,5 +124,7 @@ A forma desta diretriz segue o **programa de pesquisa** de Imre Lakatos (filosof
 - **Regras novas no `CLAUDE.md`:** apresentar nas Entradas só o enunciado revisado, sem descrever a revisão; piloto da **resposta com projeção ao campo** (três enunciados feitos, aguarda a avaliação do pesquisador).
 - **Pendências:** T2 (a ordem do instrumento de tradução e do repositório), T14 (fala cortada), T21 (o nome da membrana dual); a ordem dos três estágios-raiz; o meta-atrator; o enunciado de 25/11 **não virou Entrada** (só agenda).
 
+**26 a 29/11/2026 (o eixo dual e as órbitas; ponto de retomada):** Entradas **441 a 446** (a extensividade e a membrana dual no indivíduo; a refutação parcial do contraditório; a progressividade da membrana dual em cinco membranas; o paralelo das mecânicas de transição entre etapas e a transição dual residual; o espelho, o ruído que espera e o medidor de α; a mutabilidade dos critérios, o rígido e o flexível). Agendas **T37 a T46**; T38 em pausa a pedido do pesquisador. Hipótese em stand-by: critério versionado e regra de revisão (`Ponte/hipoteses/`). **O eixo da fase, declarado pelo pesquisador em 29/11:** a membrana dual, o repositório do consenso (referência, não atrator), o input pela borda e a classificação na borda que desce ao início do processamento como previsor (o "terceiro valor de entropia", a confirmar). **Os tópicos orbitais não são secundários.** **Para retomar, ler `Ponte/PONTO_DE_RETOMADA.md`.**
+
 ---
 *Florianópolis · 20 de outubro de 2026 · Vitor Edson Delavi · Claude*

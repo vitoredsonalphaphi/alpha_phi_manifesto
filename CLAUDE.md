@@ -27,6 +27,7 @@
 - **Distribuição em rascunho (25/11/2026):** o **campo harmônico dourado** (irrevogável, declaração do pesquisador) na superfície; logo abaixo a **membrana dual** azul e vermelha, que alterna de posição conforme o resultado da classificação; abaixo, as **membranas intermediárias aninhadas**. O repositório do consenso é referência consultada, **não é o atrator**. O índice **T1 a T26** está nas agendas da Ponte e da Rede AP: ler antes de trabalhar nisso.
 - **Organogramas e inventário:** 3D (107 nós) e v2 (33 059 pontos), artefatos privados do pesquisador; inventário da Rede AP em três listas em `Ponte/fundamentacao/`. Esfera do campo harmônico: artefato privado.
 - **Vocabulário:** dizer **"membranas"** (intermediárias, aninhadas), e não "cascas". **Em andamento:** o desambiguador de sentidos (stand-by) e o piloto da projeção ao campo (aguarda a avaliação).
+- **Retomada (29/11/2026):** ler também `Ponte/PONTO_DE_RETOMADA.md`. **Eixo da fase:** a membrana dual, o repositório do consenso (referência, não atrator), o input pela borda e a classificação na borda descendo ao início do processamento como previsor. Os tópicos orbitais (T1 a T46) **não são secundários**; um assunto novo se liga ao eixo em uma linha.
 - **Ao começar a sessão:** depois de ler a Diretriz, dizer em cinco linhas o estágio atual e a finalidade do que está em curso, para o pesquisador conferir.
 
 ---
