@@ -4964,25 +4964,6 @@ Entradas 414 (o rígido: o núcleo irrevogável), 425 (a referência e o reposit
 *Florianópolis · 28 de novembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
 
-## Entrada 447 — 1 de dezembro de 2026
-### A Pergunta sobre a Leitura: Mais de Mil Páginas em Quinze Dias, ou o Contexto Informado por uma IA
-
-### I. Enunciado do Pesquisador
-
-*Nota de conteúdo: a frase abre com reticências, e o destinatário de "vocês" não foi especificado pelo pesquisador.*
-
-> Vocês leram mais de mil páginas em 15 dias? Ou a IA leu a pedido e lhes informou o contexto, nesse período de tempo?
-
-— Nota do pesquisador, 1 de dezembro de 2026
-
-### II. Estruturação
-
-(...assistente aguardando resposta...)
-
----
-*Florianópolis · 1 de dezembro de 2026 · Sessão Good Morning*
-*Vitor Edson Delavi · Claude*
-
 ---
 
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
