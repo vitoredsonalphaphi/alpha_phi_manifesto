@@ -832,3 +832,5 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 
 **Nota a T47 (03/12/2026, Entrada 447):** a abrangência da observação e o método são **complementares**: a abrangência é condição para ver, o método para validar. Acrescentar ao T47 a **lista de invariantes candidatos** (o que se mantém entre abrangências e o que se transforma) e o **critério de êxito** (prever a classificação de rotuladores independentes melhor que as linhas de base, em casos novos).
 
+**Nota a T47 (03/12/2026, Entrada 448):** distinguir o **uso heurístico** da visão abrangente (guiar a construção, como a tela: o laço grosso, fino, grosso corrige, sem exigir correção estatística formal) do **uso afirmativo** (dizer que um espaço tem certo padrão: exige referência nula e linha de base escritas antes). A escrever no papel: o **"protocolo da tela"** (declarar a abrangência, o que se espera ver, onde refinar e como conferir depois).
+
