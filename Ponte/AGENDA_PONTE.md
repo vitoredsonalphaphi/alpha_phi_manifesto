@@ -830,3 +830,5 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 
 **T47.8 Critérios de falha, escritos antes.** (a) A ferramenta só entra se **separar ruído plantado de estrutura plantada** num conjunto de rótulos conhecidos (por exemplo, as 60 situações do teste das cores, com casos nulos); (b) deve acrescentar **informação além de uma confiança simples**; (c) **não se ajusta depois de ver o resultado** (regra do T43). **Estágio:** papel. O teste vem depois do ciclo da regra de resultados (previsão de êxito e de falha, execução, auditoria, síntese).
 
+**Nota a T47 (03/12/2026, Entrada 447):** a abrangência da observação e o método são **complementares**: a abrangência é condição para ver, o método para validar. Acrescentar ao T47 a **lista de invariantes candidatos** (o que se mantém entre abrangências e o que se transforma) e o **critério de êxito** (prever a classificação de rotuladores independentes melhor que as linhas de base, em casos novos).
+
