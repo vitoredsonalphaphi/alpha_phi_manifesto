@@ -777,3 +777,56 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 | **T46** | **Reabertura de um resultado antigo por mudança de hipótese** (conceito a verificar). Exemplo conferido na Entrada 367: o serial macio→decisivo (SA/HZ) falhou pelo mecanismo diagnosticado (a média apaga; o horizonte reforça o erro); a pré-função do batedor na borda (Entrada 440) ataca a causa "decisivo desde o início", mas um erro de classificação na entrada reproduziria o sumidouro, e daí a correção entre membranas (Entrada 444). **Salvaguardas:** (1) o resultado antigo permanece válido para o desenho antigo; (2) só se reabre quando a hipótese nova ataca o mecanismo da falha diagnosticada, e não quando só muda a narrativa; (3) o desenho novo é um teste novo, com previsão de êxito e de falha escritas antes. Não propõe refazer todos os testes. | conceito, para virar instrumento mais tarde |
 
 **Nota a T43 (28/11/2026):** a reformulação do critério da Entrada 445 (Entrada 446, II.4) está registrada como **hipótese em stand-by**, em `hipoteses/criterio_versionado_e_regra_de_revisao_STANDBY.md`; nada foi adotado.
+
+**Acréscimo (03/12/2026), a pedido do pesquisador; sem Entrada nova.** *Rascunho para refletir, sem teste, sem código e sem números. O Scanner Topográfico AP canônico não se altera (`CANONICO_SALVAGUARDA/`); qualquer teste futuro é paralelo, com a esfera de 33 059 pontos ou mais.*
+
+| # | Item | Tipo |
+|---|---|---|
+| **T47** | **Ferramentas multiescala para separar ruído de estrutura**: observar a mesma coisa (um dado, um neurônio, um sistema, uma função) em **várias abrangências** e distinguir o que **persiste** entre escalas do que **some**. Detalhe nas seções abaixo. Liga-se a T39, T40, T42, T44, T45, ao teste das cores e à pré-função da borda (Entrada 440). | conceito e método, no papel |
+
+**T47.1 O pedido, em síntese.** O pesquisador pergunta que critérios e métodos, mesmo no digital, observam a **correlação entre abrangências** (o dado, o neurônio e seus vizinhos, o sistema, a função) para identificar **ruído** ou **eficiência**; onde isso se aplica na construção, onde já se aplica e, se não, por que não foi vislumbrado; como se aplica aos cinco canais do aparelho de tradução; e onde seria melhor aplicado (a classificação na borda, como **previsor de erro ou de êxito**, e não só de probabilidade do processamento).
+
+**T47.2 As ferramentas (situação das fontes conferida em 03/12/2026; as de memória estão marcadas).**
+
+| Ferramenta | O que observa, em que abrangência | Como separa estrutura de ruído | Situação |
+|---|---|---|---|
+| **Homologia persistente** (análise topológica de dados) | A nuvem em **todas as escalas**: laços e buracos que nascem e morrem conforme a escala cresce | Longa duração conta como sinal e curta como ruído (**heurística**); há trabalhos com p-valor e conjuntos de confiança (arXiv 2207.03926; arXiv 1303.7117) | fonte |
+| **LOF** (fator local de anomalia; Breunig et al., 2000) | A **vizinhança local** de cada dado (k vizinhos) | Compara a densidade do dado com a dos vizinhos; perto de 1, "parecido com a vizinhança"; a nota é local (a mesma nota pode ser anomalia num conjunto e normal em outro) | fonte |
+| **CKA** (Kornblith et al., 2019; ICML) | Compara as **representações** de camadas ou de redes diferentes | Mede a semelhança entre as estruturas de semelhança; casa camadas de redes treinadas com inicializações diferentes e revela patologias que a acurácia não mostra | fonte |
+| **Espectro dos pesos** (Martin e Mahoney; JMLR 2021) | A matriz de pesos inteira, em autovalores | A forma da cauda indica o regime de treino | fonte |
+| **Traços e autoencoders esparsos** (Anthropic) | Direções internas ligadas a conceitos | Os limites (conjunto incompleto, avaliação difícil, direcionamento frágil) estão declarados nas fontes | fonte |
+| **Dimensão intrínseca** (por exemplo, Ansuini et al., NeurIPS 2019) | Quantas dimensões "de verdade" a nuvem usa, camada a camada | Dimensão baixa sugere estrutura; alta, mais próxima de ruído | só a **referência** foi confirmada |
+| **Dimensão de correlação** (Grassberger e Procaccia, 1983) | Quantos pares de pontos estão a menos de uma distância r, **em função de r** | A inclinação por escala dá a dimensão; a mudança de inclinação marca escalas diferentes | **de memória** |
+| **Ruído de rótulo e valor do dado** (aprendizado confiante, "cartografia" do treino, funções de influência, valores de Shapley) | Se **um dado** ajuda ou atrapalha, pela trajetória dele no treino | Dados com perda alta e instável tendem a ser rótulo errado ou ruído | **de memória** |
+| **Perturbação local** (LIME, SHAP, sensibilidade) | O que muda na saída quando se perturba a **vizinhança da entrada** | Saída frágil nessa vizinhança indica resultado menos confiável | **de memória** |
+| **Planura do mínimo** (paisagem da perda) | A vizinhança dos **pesos** | Mínimos planos tendem a generalizar melhor | **de memória** |
+
+*A "correlação de correlações" do pesquisador corresponde, no digital, a uma correlação de segunda ordem: o CKA compara estruturas de semelhança; a análise de similaridade de representações da neurociência faz algo parecido (de memória, não confirmado).*
+
+**T47.3 O que o projeto já faz de parecido (conferido nos registros; o que não foi verificado está dito).**
+- A **lente do Scanner Topográfico AP** em 33 059 pontos ou mais lê sinais em várias bandas e a **Grade Esférica v2** tem cascas em proporção áurea e células por escala: é multiescala por construção.
+- O **"scanner de tolerância"** (item de 21/11/2026 desta agenda): uma varredura de perturbação sobre o campo, com analogia à percolação. É a ferramenta de **perturbação local** do projeto, ainda no papel.
+- O **limiar de perturbação sistêmica** (Entrada 427).
+- A **contribuição do campo** (rede menos consulta direta, Entrada 370): comparação com uma **referência**, o papel de uma referência nula.
+- As **previsões de êxito e de falha escritas antes** e os casos de **controle** (por exemplo, o sinal fraco ao acaso do HZ): o hábito do critério de falha.
+- Há scripts de K-paisagem e de perfil K por frequência (`AlphaPhi_K_Paisagem.py`, `AlphaPhi_Perfil_K_Frequencia.py`); **o conteúdo deles não foi verificado agora.**
+
+**T47.4 O que não está aplicado.** Persistência (homologia persistente), CKA, LOF e dimensão de correlação.
+
+**T47.5 Por que não foi vislumbrado (franqueza do assistente).** (a) As ferramentas propostas até aqui vieram do repertório **mais próximo das perguntas** (memória associativa, classificação por estágios, resíduos, transição entre etapas). (b) O assistente responde ao que é perguntado e ao que está nos registros; **não varre sozinho** outras áreas (estatística espacial, teoria do caos, neurociência computacional). (c) A regra do estágio (refinar no papel) levou a **evitar** ferramentas numéricas. (d) Ele **não sabe** dizer se isso é viés de treino; descreve apenas o comportamento observado nesta conversa. **Método proposto:** uma **"varredura de abrangência"**, feita antes de fechar um estágio no papel: perguntar que ferramentas de **outras áreas** observam a mesma coisa em outra escala, e buscá-las **com fonte**.
+
+**T47.6 Aplicação aos cinco canais do aparelho de tradução (hipóteses de grau 1, sem teste).** Os cinco canais são triangulação, semântica, térmico, cromático e **ritmo**; só a triangulação foi testada (Entrada 406).
+- **Triangulação:** a **persistência dos picos** da curva de tensão ao suavizar em várias escalas; pico que sobrevive a muitas escalas é arco, pico que some é ruído.
+- **Semântica:** a **vizinhança** de um termo no espaço de significados (vizinhos dispersos sugerem polissemia, o que toca o desambiguador em stand-by) e o **CKA entre versões do corpus** como candidato ao **parâmetro de deriva do T44**.
+- **Térmico:** a definir; depende da variável do canal.
+- **Cromático:** a **intensidade** da classificação (azul ou vermelho) como a **estabilidade do rótulo sob perturbação do contexto**. Isso responde, no papel, à pergunta aberta de **de onde vem a intensidade** da transição dual residual (Entradas 443 e 444).
+- **Ritmo:** autocorrelação e análise espectral do ritmo do texto.
+
+**T47.7 Onde melhor aplicar: a classificação na borda, como previsor de erro e de êxito.**
+1. **Distância às vizinhanças do repositório de consenso** (ideia do LOF): um dado longe de qualquer vizinhança de referência é **novidade**, e o caminho é a abstenção ou a revisão humana, em vez de classificar com falsa confiança.
+2. **Estabilidade do rótulo sob perturbação**: a intensidade.
+3. **Persistência do sinal entre escalas**: a classificação se mantém no grosso e no fino?
+4. **As cinco membranas como cinco escalas:** comparar a leitura de cada membrana com a da seguinte para **detectar propagação de erro** (T39, T40), **sem tirar média** (lição do SA/HZ, Entrada 367). Escalas diferentes ficam separadas, e não misturadas.
+
+**T47.8 Critérios de falha, escritos antes.** (a) A ferramenta só entra se **separar ruído plantado de estrutura plantada** num conjunto de rótulos conhecidos (por exemplo, as 60 situações do teste das cores, com casos nulos); (b) deve acrescentar **informação além de uma confiança simples**; (c) **não se ajusta depois de ver o resultado** (regra do T43). **Estágio:** papel. O teste vem depois do ciclo da regra de resultados (previsão de êxito e de falha, execução, auditoria, síntese).
+
