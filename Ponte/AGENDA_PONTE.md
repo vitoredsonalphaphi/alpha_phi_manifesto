@@ -805,7 +805,7 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 
 **T47.3 O que o projeto já faz de parecido (conferido nos registros; o que não foi verificado está dito).**
 - A **lente do Scanner Topográfico AP** em 33 059 pontos ou mais lê sinais em várias bandas e a **Grade Esférica v2** tem cascas em proporção áurea e células por escala: é multiescala por construção.
-- O **"scanner de tolerância"** (item de 21/11/2026 desta agenda): uma varredura de perturbação sobre o campo, com analogia à percolação. É a ferramenta de **perturbação local** do projeto, ainda no papel.
+- O **"scanner de tolerância"** (item de 19/11/2026 desta agenda, junto à Entrada 427): uma varredura de perturbação sobre o campo, com analogia à percolação. É a ferramenta de **perturbação local** do projeto, ainda no papel.
 - O **limiar de perturbação sistêmica** (Entrada 427).
 - A **contribuição do campo** (rede menos consulta direta, Entrada 370): comparação com uma **referência**, o papel de uma referência nula.
 - As **previsões de êxito e de falha escritas antes** e os casos de **controle** (por exemplo, o sinal fraco ao acaso do HZ): o hábito do critério de falha.
