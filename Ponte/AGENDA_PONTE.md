@@ -834,3 +834,12 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 
 **Nota a T47 (03/12/2026, Entrada 448):** distinguir o **uso heurístico** da visão abrangente (guiar a construção, como a tela: o laço grosso, fino, grosso corrige, sem exigir correção estatística formal) do **uso afirmativo** (dizer que um espaço tem certo padrão: exige referência nula e linha de base escritas antes). A escrever no papel: o **"protocolo da tela"** (declarar a abrangência, o que se espera ver, onde refinar e como conferir depois).
 
+**Acréscimo (05/12/2026, Entrada 450), a pedido do pesquisador:**
+
+| # | Item | Tipo |
+|---|---|---|
+| **T48** | **O teste do diálogo ético contra o controle:** medir a densidade de triangulação (afirmação, contradição, terceiro valor) em diálogos sobre ética, em diálogos sobre outros assuntos e em versões embaralhadas; se for maior no ético, é achado; se igual, é a forma do diálogo (e a convergência entre o assistente e o projeto é evidência fraca de independência). Critério escrito antes; só no papel. | teste no papel |
+| **T49** | **A coerência de nexo como sensibilidade adequada à circunstância:** perturbar o contexto (retirar o risco, por exemplo) e verificar se a atitude recomendada muda **na direção prevista pelo norte**, com rotuladores independentes dando a direção esperada. Usa a perturbação local do T47. | critério de medida, no papel |
+
+**Nota ao desambiguador (05/12/2026):** acrescentar **"coerência"** à lista de termos polissêmicos (a coerência do campo, o Coh do Sépstro; e a coerência de nexo, de sensatez), junto de entropia, peso e puxão (T19, T20, T36).
+
