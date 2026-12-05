@@ -843,3 +843,11 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 
 **Nota ao desambiguador (05/12/2026):** acrescentar **"coerência"** à lista de termos polissêmicos (a coerência do campo, o Coh do Sépstro; e a coerência de nexo, de sensatez), junto de entropia, peso e puxão (T19, T20, T36).
 
+**Acréscimo (05/12/2026, Entrada 451), a pedido do pesquisador:**
+
+| # | Item | Tipo |
+|---|---|---|
+| **T50** | **O mínimo universal com camadas plurais** (rascunho): o que entra no núcleo quase irrevogável (por exemplo, "não extinguir a espécie") e o que fica nas camadas circunstanciais e abrangentes, flexíveis; liga-se ao T45. A decidir pelo pesquisador; é convenção do projeto, não resultado. | decisão no papel |
+
+**Nota a T48 e T49 (05/12/2026, Entrada 451):** o instrumento deve ler a **qualidade da resolução** (o terceiro valor foi alcançado, e se aproxima do norte?), e não só a **presença** da triangulação, que pode aparecer em qualquer debate. Acrescentar à regra da proporção a **ponderação pela gravidade** e o **veto para o dano máximo e irreversível**.
+
