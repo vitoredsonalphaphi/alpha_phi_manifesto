@@ -851,3 +851,11 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 
 **Nota a T48 e T49 (05/12/2026, Entrada 451):** o instrumento deve ler a **qualidade da resolução** (o terceiro valor foi alcançado, e se aproxima do norte?), e não só a **presença** da triangulação, que pode aparecer em qualquer debate. Acrescentar à regra da proporção a **ponderação pela gravidade** e o **veto para o dano máximo e irreversível**.
 
+**Acréscimo (05/12/2026, Entrada 452), a pedido do pesquisador:**
+
+| # | Item | Tipo |
+|---|---|---|
+| **T51** | **Os precedentes da triangulação** (rascunho): uma **ficha** no **artefato** (o conteúdo da ficha não vai ao repositório; fica aqui só o ponteiro) com (a) **no alinhamento:** a IA Constitucional (Bai et al., 2022, arXiv 2212.08073; gerar, criticar, revisar) e a segurança por debate (Irving, Christiano e Amodei, 2018, arXiv 1805.00899); (b) **na filosofia:** Sócrates e Platão, Aristóteles (os *Tópicos* e a doutrina do meio), Fichte e Hegel (a "tese, antítese e síntese" como lenda quanto a Hegel, segundo Mueller, 1958; fonte secundária), Peirce (a base triádica), Popper, Habermas e Rawls; (c) **os contrapontos** (intuição, fenomenologia, análise da linguagem, meditação, tradições contemplativas). Fontes de memória a conferir nos originais. | ficha de referências, no artefato |
+
+**Nota a T51 (05/12/2026):** a hipótese a testar é a **triangulação aplicada ao processamento** em três formas: (1) a forma do discurso (T48); (2) a qualidade da resolução, com direção (T49); (3) o laço de crítica e revisão no batedor e entre as membranas (Entrada 444). Critério escrito antes na Entrada 452, seção 6: o laço com norte e qualidade da resolução deve superar o mesmo processamento sem o laço e uma linha de base simples.
+
