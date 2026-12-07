@@ -100,6 +100,8 @@ O Research Journal Alpha-Phi documenta mais de doze instâncias em que instrumen
 
 **Grade Romboédrica (Grade R)** — Ao aplicar perturbação α-φ sobre sinal digital 880Hz, emergiu espontaneamente uma malha romboédrica com ângulo θ = arctan(2) ≈ 63,43°. Identificada primeiro pela percepção estética — antes de qualquer análise formal. A estética descobriu a estrutura técnica.
 
+*(Existência da Grade R em verificação — a hipótese permanece registrada.)*
+
 **Norma Hiperbólica → φ** — Em experimento de redes neurais com arquitetura Fibonacci, a norma hiperbólica dos pesos convergiu para φ antes de qualquer dado de treinamento. A estrutura estava presente na inicialização.
 
 **Critério de Levitt** — Michael Levitt (Nobel Química 2013): *"O que me convence não é o tamanho do efeito, mas o acordo."* O mesmo critério que o Alpha-Phi usa — nomeado externamente, sem conhecimento do projeto.
