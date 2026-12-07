@@ -98,7 +98,7 @@ A consequência prática: o alinhamento não passa por regras, por constituiçõ
 
 O Research Journal Alpha-Phi documenta mais de doze instâncias em que instrumentos desenvolvidos independentemente convergiram para as mesmas estruturas φ e α — sem que essa convergência fosse o objetivo do experimento.
 
-**Grade Romboédrica (Grade R)** — Ao aplicar perturbação α-φ sobre sinal digital 880Hz, emergiu espontaneamente uma malha romboédrica com ângulo θ = arctan(2) ≈ 63,43°. Identificada primeiro pela percepção estética — antes de qualquer análise formal. A estética descobriu a estrutura técnica.
+**Grade Romboédrica (Grade R)** — Ao aplicar perturbação α-φ sobre sinal digital 880Hz, emergiu espontaneamente uma malha romboédrica com ângulo θ = arctan(2) ≈ 63,43°. O pesquisador percebeu primeiro, pela percepção estética e antes de qualquer análise formal, um padrão geométrico (uma grade de losangos) no gráfico temporal, sem conhecer o nome; "Grade Romboédrica" e o ângulo vieram depois, da estruturação feita pela IA. A estética descobriu a estrutura técnica.
 
 *(Existência da Grade R em verificação — a hipótese permanece registrada.)*
 

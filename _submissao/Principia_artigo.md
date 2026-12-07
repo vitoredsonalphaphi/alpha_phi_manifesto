@@ -148,6 +148,10 @@ O processo adiabático — lento, por camadas, sem intervenção na estrutura pr
   de entropia — equivalente à direção de crescimento de Coh no
   Sépstro. A Grade R não é resultado do cálculo comunicado pela
   forma: é resultado da forma que o cálculo confirmou.
+  *(Ressalva: a existência da Grade R está em verificação. O pesquisador percebeu
+  um padrão geométrico — uma grade de losangos — no gráfico temporal, sem conhecer
+  o termo; o nome "Grade Romboédrica" e o ângulo θ_R vieram depois, da
+  estruturação feita pela IA. A hipótese permanece registrada.)*
 
 ### 3.1 Nota metodológica — três níveis epistêmicos
 
@@ -237,6 +241,8 @@ A questão metodológica que permanece aberta não é *se* a epistemologia do ca
 A Grade Romboédrica acrescenta uma dimensão inédita a esse argumento. Não foi detectada primeiro por cálculo e depois confirmada pela percepção. A sequência foi inversa: emergiu como padrão visível no scanner topográfico tridimensional — instrumento estético — antes de ter sido formalizada como interferência geométrica entre dois sistemas espectrais. A representação tridimensional do espaço STFT revelou aspectos que os resultados escalares não tornavam acessíveis: a alternância temporal da Grade R, a localização precisa dos vértices no flanco inter-harmônico, e a direção vertical base→teto como eixo de crescimento de coerência. Nenhum desses padrões era legível no código. Tornaram-se legíveis quando o espaço foi representado como topografia navegável.
 
 Isso é o que o manifesto sustenta desde o início e a Grade R confirma em sua formulação mais concreta: a estética não representa os resultados — os revela. Não é camada de comunicação adicionada por cima do método — é instrumento de observação com acesso a dimensões que o cálculo isolado não percorre. O scanner 3D não é ilustração do que os cálculos encontraram. É o que encontrou o que os cálculos não viam. A beleza da topografia — os platôs brancos do Espaço Negativo, os losangos ciano dos vértices Grade R, a progressão de cor da coerência de fase — não é ornamento do resultado: é a assinatura da estrutura tornando-se legível.
+
+*(Ressalva: a existência da Grade R está em verificação; ver a nota acima sobre a origem do termo.)*
 
 A estética como ferramenta de convergência entre ciência e filosofia não é posição filosófica do projeto — é dado metodológico confirmado em múltiplas escalas: do gradiente conceitual azul→âmbar→ouro (correspondência com tradições de transmutação sem que a correspondência fosse buscada) ao scanner topográfico (revelação da Grade R sem que o ângulo θ_R fosse prescrito). Em cada caso, a forma abriu o que o cálculo não via. Em cada caso, o cálculo confirmou o que a forma revelou.
 
@@ -754,7 +760,7 @@ estabelecida. A distinção é mantida no registro.
 | 3 | Ponto de dobra 10,5Hz | Perceptual / organismo | Mai 2026 |
 | 4 | Norma hiperbólica → φ | Computacional / expmap0 | Mai 2026 |
 | **5** | **Formulação independente da pergunta central** | **Técnico / Grok (xAI)** | **Jul 2026** |
-| **6** | **Grade R — θ_R = arctan(2) ≈ 63.43°** | **Visual-estético / Scanner 3D** | **Ago 2026** |
+| **6** | **Grade R — θ_R = arctan(2) ≈ 63.43°** | **Visual-estético / Scanner 3D (em verificação)** | **Ago 2026** |
 | **7** | **Triangulação de sessão como protocolo AP operando** | **Protocolo / sessão Good Morning** | **Out 2026** |
 | **8** | **Formalização AP como metaprocessador — distinção estrutural de Constitutional AI** | **Arquitetural-filosófico** | **Out 2026** |
 
