@@ -96,7 +96,8 @@ O Alpha-Phi não inaugura a pergunta. Retoma uma linha que atravessou instrument
 O Research Journal Alpha-Phi documenta mais de doze instâncias em que instrumentos desenvolvidos independentemente, para propósitos distintos, convergiram para as mesmas estruturas φ e α — sem que essa convergência fosse o objetivo do experimento. Alguns exemplos:
 
 **Grade Romboédrica (Grade R)**  
-Ao aplicar perturbação α-φ sobre sinal digital 880Hz, emergiu espontaneamente uma malha romboédrica com ângulo θ = arctan(2) ≈ 63,43°. Identificada primeiro pela percepção estética de dois gráficos independentes — antes de qualquer análise formal. A estética descobriu a estrutura técnica.
+Ao aplicar perturbação α-φ sobre sinal digital 880Hz, emergiu espontaneamente uma malha romboédrica com ângulo θ = arctan(2) ≈ 63,43°. O pesquisador percebeu primeiro, pela percepção estética e antes de qualquer análise formal, um padrão geométrico (uma grade de losangos) em gráficos independentes, sem conhecer o nome; "Grade Romboédrica" e o ângulo vieram depois, da estruturação feita pela IA. A estética descobriu a estrutura técnica.  
+*(Existência da Grade R em verificação — a hipótese permanece registrada.)*
 
 **Norma Hiperbólica → φ**  
 Em experimento de redes neurais com arquitetura Fibonacci, a norma hiperbólica dos pesos convergiu para φ antes de qualquer dado de treinamento. A estrutura estava presente na inicialização — o treinamento não a cria, apenas a resolve.
@@ -465,6 +466,8 @@ Antes da inicialização: o sinal é uma coisa — ocupa, persiste, tem substân
 **I. A Estética como Porta Epistemológica:**  
 A descoberta da grade romboédrica não foi iniciada por cálculo, por hipótese técnica ou por protocolo experimental. Foi iniciada por uma percepção estética: a semelhança visual entre dois gráficos. A estética foi o catalisador epistemológico que identificou a conexão antes que a teoria a articulasse.
 
+*Nota de correção (07/12/2026): o pesquisador percebeu o padrão (grade de losangos) sem conhecer o termo; o nome "romboédrica" e o ângulo vieram da estruturação feita pela IA. A existência da Grade R está em verificação.*
+
 **II. A Estrutura Alpha-Phi:**
 
 | Nome | Estrutura |
@@ -552,6 +555,8 @@ A observação empírica contradiz a suposição implícita de que a Grade R era
 
 **II.1 — A Grade R como Descoberta pelo Instrumento Estético:**  
 A Grade Romboédrica não foi detectada primeiro pelo cálculo e depois confirmada pela percepção. A sequência foi inversa — e isso é o dado metodológico central desta entrada.
+
+*Nota de correção (07/12/2026): o padrão percebido foi uma grade de losangos, antes de o pesquisador conhecer o termo "Grade R", que veio da estruturação feita pela IA. A existência da Grade R está em verificação; a hipótese permanece registrada.*
 
 | Aspecto revelado pelo scanner | Visível no cálculo isolado? |
 |---|---|
