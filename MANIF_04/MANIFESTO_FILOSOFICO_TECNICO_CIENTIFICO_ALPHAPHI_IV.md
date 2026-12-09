@@ -5524,6 +5524,49 @@ Entradas 406 (o teste com Aristóteles), 412, 415 (a analogia que cabe em tudo),
 
 ---
 
+## Entrada 455 — 9 de dezembro de 2026
+### A preocupação de Norbert Wiener na criação da cibernética: referência, justificativa e o hiato de uso
+
+### I. Enunciado do Pesquisador
+
+> "Creio que é conveniente registrar como Entrada, com a referência e a justificativa, a apresentação da preocupação do Dr. Norbert Wiener na criação da cibernética."
+
+— Nota do pesquisador, 9 de dezembro de 2026
+
+*Nota de conteúdo:* o pesquisador trouxe, junto com o enunciado, o compilado da Muse (outro assistente) sobre ética na cibernética e na computação, resumido em II. O texto integral está com o pesquisador.
+
+### II. Compilado da Muse (resumo fiel; fonte: documento da Muse, 9 de dezembro de 2026; **não conferido por mim, salvo onde indicado**)
+
+**Tese central.** A ética nasceu junto com a computação, na cibernética dos anos 1940, e não chegou depois. Wiener formulou em 1960 (*Science*) o que hoje se chama problema do alinhamento; Stuart Russell o retomou em *Human Compatible* (2019) como "problema do Rei Midas". Segundo a Muse, a linhagem está na literatura acadêmica e quase ausente da comunicação corporativa das grandes empresas de IA.
+
+**Wiener, em datas (segundo a Muse).** *Cybernetics* (1948); "A Scientist Rebels", *Atlantic Monthly*, janeiro de 1947 (recusa a colaborar com uso militar); carta ao líder sindical Walter Reuther (1949); *The Human Use of Human Beings* (1950); "Some Moral and Technical Consequences of Automation", *Science* 131(3410):1355–1358, 6 de maio de 1960; *God and Golem, Inc.* (1964). Citação central de 1960: *"…we had better be quite sure that the purpose put into the machine is the purpose which we really desire and not merely a colorful imitation of it."* (tradução do assistente: "é melhor termos certeza de que o propósito posto na máquina é o que realmente desejamos, e não apenas uma imitação colorida dele"). Máquinas que aprendem podem desenvolver estratégias imprevistas em ritmo que desconcerta os programadores, e podemos não saber, até ser tarde, quando desligá-las.
+
+**Os 13 nomes (uma linha cada, segundo a Muse).** Wiener (condição de projeto: propósito, trabalho, uso militar); von Neumann (arquitetura e utilidade, sem ética explícita; consultor da área atômica); Shannon (informação separada do significado; a função de avaliação de 1950 como ancestral da função de recompensa); McCulloch (neurônio lógico, 1943; presidente das Macy; heterarquia); Pitts (o prodígio apagado; crédito e proteção institucional); Mead (a cibernética da cibernética, 1967: responsabilidade pela linguagem que se usa); Bateson (ecologia da mente; o efeito não intencional de otimizar uma meta isolada); von Foerster (imperativo ético: "aja sempre de modo a aumentar o número de escolhas"); Rosenblueth (primeiro autor do artigo de 1943 sobre propósito e teleologia, quase sempre citado como "Wiener"); Bigelow (a origem técnica da ideia de que corrigir um sistema rápido já é um problema de controle); McCarthy (cunhou o campo; a proposta de Dartmouth, 1955, não traz consideração ética; depois criticou a moralização vaga); Parker (primeiro código de conduta da ACM, 1973); Weizenbaum (ELIZA, 1966; decidir é computável, escolher não; há decisões que não devem ser delegadas).
+
+**As 17 instituições (resumo).** As pioneiras fecharam ou mudaram de missão (conferências Macy, 1946–1953; laboratório de von Foerster em Illinois; CPSR, dissolvida em 2013). Sobrevivem as pequenas e acadêmicas (American Society for Cybernetics, com conferência em 2026 em Ouro Preto, Brasil; IEEE SSIT e o Prêmio Norbert Wiener; código da ACM, vigente desde 2018). As criadas depois de 2016 estão ativas em 2026 com orçamentos de poucos milhões de dólares (AI Now, DAIR, Ada Lovelace, AJL, CHT, MIRI, CAIS, ARC, CHAI). Pontos que a própria Muse deixa a verificar: as datas de fechamento do laboratório de Illinois (1974, 1975 ou 1976), os laureados de 2024 e 2025 do Prêmio Wiener e a atividade recente do CHAI.
+
+**O hiato.** O texto fundador do "Superalignment" da OpenAI (5 de julho de 2023), lido pela Muse, não menciona Wiener, 1960 nem cibernética, e define o alinhamento como "fundamentalmente um problema de aprendizado de máquina". Conclusão da Muse: **não há hiato de conhecimento, há hiato de uso**: Wiener está nos livros e nas notas de rodapé, não nos comunicados. Hipóteses da Muse para o hiato (interpretação, não fato): a cisão Dartmouth contra Macy (1956); o nome "cibernética" fora de moda e politicamente incômodo; Wiener formulou o problema sem método; a prática de citar o recente; o alinhamento redefinido como problema interno ao modelo; a falta de um "Wiener institucional".
+
+**Plano de verificação proposto pela Muse.** Fases: fontes primárias dos autores; ficha de cada instituição ("viva", "dormente" ou "encerrada" por cinco critérios com evidência de 2024–2026); contagem de menções a Wiener em comunicados corporativos contra a literatura acadêmica; síntese e preservação (linha do tempo, antologia em português, "Índice Wiener" anual).
+
+### III. Estruturação (assistente)
+
+**1. A justificativa da preocupação de Wiener, em três eixos.** Pelo que consta sob a autoria dele, a preocupação não foi um alerta genérico; ela tem três componentes que se leem em 1947, 1950 e 1960: (a) **propósito:** o propósito posto na máquina precisa ser o realmente desejado, e não uma imitação dele; (b) **intervenção:** a possibilidade de intervir importa tanto quanto a de acionar, e a velocidade da máquina pode tornar a intervenção tardia; (c) **uso e poder:** a automação desloca trabalho e pode concentrar poder, e o cientista responde pelo uso do que cria.
+
+**2. Por que isso justifica a preocupação do projeto (analogias de grau 1, sem teste).** O eixo (a) corresponde ao **norte ético** e à pergunta do pesquisador sobre qual propósito se traduz; o eixo (b), à **classificação na borda descendo ao início do processamento** (batedor e previsor, Entrada 440): intervir antes, e não depois; o eixo (c), ao objetivo de traduzir a ética **também para o idioma da humanidade** (Entrada 454) e ao **mínimo universal** da Entrada 451. A Entrada 386 já registra que, em Wiener, propósito, realimentação e responsabilidade pelo uso faziam parte da técnica. O projeto pode se apresentar como uma tentativa de reinstalar essas perguntas **antes** da solução técnica, e a preocupação de Wiener é a sua referência histórica mais antiga.
+
+**3. O que está e o que não está estabelecido.** *Conferido por mim, de memória, e consistente com o que a Muse traz:* *Cybernetics* (1948), *The Human Use of Human Beings* (1950), o artigo de 1960 na *Science* e o seu teor, o primeiro código da ACM (1973), a proposta de Dartmouth (31 de agosto de 1955). *Não conferido por mim:* tudo o que depende de leitura recente de sites e relatórios (as situações das 17 instituições, a leitura do texto da OpenAI, os valores e datas de 2025 e 2026, o retorno de Christiano à direção do ARC em agosto de 2026). *Interpretação, e não fato:* as seis hipóteses sobre o hiato e a frase "hiato de uso". O Manifesto não depende delas.
+
+**4. Cuidados.** (a) Esta Entrada registra a **preocupação de Wiener como referência**, e não a verdade de cada afirmação do compilado. (b) A convergência com a Entrada 453 (a cronologia de Wiener da Muse) e com a 386 não é prova independente: parte do que o pesquisador leva a cada assistente vem do outro. (c) Nenhuma data, valor ou fonte entra em documento externo sem conferência em fonte primária.
+
+**5. Pendências.** Conferir em fonte primária o artigo de 1960 e a carta a Reuther; decidir se a cronologia de Wiener e os nomes de 1 a 3 entram na ficha T51 (precedentes); decidir se o compilado integral é guardado à parte (só a pedido).
+
+---
+*Florianópolis · 9 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+
+---
+
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
 
 *Texto aprovado pelo pesquisador em 17/11/2026. Acompanha a Página 1 das sete páginas fundadoras **sem alterá-la**; não é Entrada.*
