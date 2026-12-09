@@ -5597,6 +5597,62 @@ Entradas 406 (o teste com Aristóteles), 412, 415 (a analogia que cabe em tudo),
 
 ---
 
+## Entrada 456 — 9 de dezembro de 2026
+### Ética e estética como uma só: o precedente de Wittgenstein, von Foerster e Wiener para a estética como instrumento de tradutibilidade
+
+### I. Enunciado do Pesquisador
+
+> "A Muse, a inteligência artificial da Meta, está me orientando a respeito desses detalhes, conforme o que levei ao Claude sobre o arquivo do detalhamento dos autores e das instituições em torno do trabalho de Norbert Wiener. Trouxe também informações sobre von Foerster e o posicionamento dele a respeito da estética em relação à ética no trabalho da cibernética, creio que dentro do desenvolvimento de tecnologia. Achei muito interessante, e estamos procurando observar que outros paralelos existem e quanto essa convergência com o nosso trabalho tem de pertinência. Como você vê esse autor, ou outras questões, a seu critério, sobre o quanto a estética se afina com a ética no desenvolvimento tecnológico? Ele comenta uma estética que se refere a uma questão de ação, de atitude. Como você vê isso?
+>
+> Você comentou a frase do *Tractatus* de Wittgenstein, de que ética e estética são uma só coisa. Comente com detalhe, porque acho que aí há mais informação ainda.
+>
+> Acho que isso vira uma Entrada de justificativa: um precedente bem interessante, inclusive da época de Norbert Wiener, e uma justificativa para aquilo que o projeto procura defender. Ou seja, é recorrente. Faça uma Entrada com um destaque que lembre o quanto esse assunto respalda aquilo que o Manifesto procura apresentar como justificativa e como método, tendo a estética como instrumento de tradutibilidade."
+
+— Nota do pesquisador, 9 de dezembro de 2026
+
+*Notas de conteúdo:* "von Foster's" é Heinz von Foerster (termo ditado); o comentário do assistente sobre von Foerster e sobre o *Tractatus* está em III.
+
+> ### ★ DESTAQUE — o precedente que respalda a justificativa e o método
+>
+> A tese de que **a estética pode servir de instrumento de tradução da ética não é isolada: ela recorre**, desde a época de Wiener, em autores que não se conhecem entre si:
+> - **Wittgenstein** (*Tractatus* 6.421 e *Cadernos* de 1916): "ética e estética são uma só", como modos de ver o mundo como um todo; a ética **não se diz, mostra-se**.
+> - **Heinz von Foerster** (cibernética de segunda ordem): a ética é implícita no modo de agir; imperativo ético (aumentar as escolhas) e imperativo estético (para ver, aprender a agir).
+> - **Norbert Wiener:** a ética como condição de projeto da técnica, desde a criação da cibernética.
+> - **Kandinsky** (1911): o que a forma transmite ao receptor.
+>
+> **O que isso respalda no Manifesto:** (a) a **justificativa**: a ética não se esgota em proposições e narrativas, e o que a narrativa não diz a forma pode mostrar; (b) o **método**: a estética como instrumento de tradutibilidade, porque é o meio em que a ética se mostra.
+>
+> **O que isso não faz:** não comprova o método. É **precedente e justificativa**, e não medida: a convergência de lemas não é teste, e as teses diferem (Wittgenstein fala de **posição**, o projeto de **forma**). A validação do instrumento continua dependendo dos testes, com critério escrito antes.
+
+### II. Estruturação (assistente)
+
+**1. O precedente em quatro peças.**
+
+| Autor | Tese (de memória, a conferir na fonte) | Ponto de contato com o projeto | Diferença |
+|---|---|---|---|
+| Wittgenstein | *Tractatus* 6.42 e 6.421: a ética não pode ser dita, é transcendental, e é uma só com a estética; *Cadernos* (7/10/1916): a obra de arte é o objeto visto *sub specie aeternitatis*, e a vida boa é o mundo visto assim; 6.43: a vontade boa ou má muda os limites do mundo, não os fatos | **Mostrar contra dizer**: a forma mostra o que a narrativa não diz; a ética como modo de ver (sensibilidade, Entrada 454) | Unidade de **posição** (ver o mundo de fora), e não de estrutura; o *Tractatus* conclui que a ética não entra em proposições |
+| von Foerster | Ética implícita no agir; imperativo ético "aumente o número de escolhas"; imperativo estético "para ver, aprenda a agir"; observador dentro do sistema | Atitude que expande (Entrada 412); continuidade e mínimo universal (451); rotulador como parte do sistema (437, 438 e 442) | "Aumentar escolhas" é formal (quais, para quem?); não propõe instrumento de medida |
+| Wiener | Propósito posto na máquina, possibilidade de intervir, responsabilidade pelo uso (Entrada 455) | Norte ético, previsor na borda, ética para o idioma da humanidade | Formulou o problema, não um método |
+| Kandinsky | O que a forma transmite ao receptor (1911) | A pergunta originária do projeto; estética como emissão de sensação | Instrumentação precária à época |
+
+Candidatos a mais precedentes, ainda não lidos: Bateson ("o padrão que conecta"), Maturana (ética e reconhecimento do outro), Christopher Alexander (linguagens de padrões).
+
+**2. O que a "recorrência" acrescenta, e seu limite.** Recorrer em autores independentes mostra que a ideia **não é ad hoc**, e dá ao projeto uma genealogia e uma fonte de críticas. Recorrência não é verdade: a ideia pode recorrer por ser sedutora. Por isso entra como **precedente**, e não como comprovação.
+
+**3. Três contribuições do precedente à justificativa.** (a) **Mostrar contra dizer** explica por que a estética traduz melhor a ética do que a descrição verbal. (b) **Ética no modo de agir** reforça que o objetivo é conduta, e não só classificação (eixo dual; Entrada 454). (c) **A recompensa na própria ação** (*Tractatus* 6.422) liga-se à cautela com o *reward hacking* (T24): se o "bom" depende de recompensa externa, pode ser fabricado sem ser vivido.
+
+**4. Tensões a manter à vista.** (a) *Traduzir contra mostrar*: o instrumento traduz a **harmonia** da ética em estrutura, e não a define; se for lido como definição de ética, contradiz o próprio Wittgenstein. (b) *Lema contra método.* (c) O *Tractatus* é do primeiro Wittgenstein; ele recusou depois muito dele, e há leituras opostas do livro (uma em que o indizível é real, outra em que é absurdo a dissolver). (d) A convergência com os textos da Muse e do assistente não é prova independente: parte do material circulou entre eles.
+
+**5. Estado das fontes.** De memória e **a conferir em fonte primária**: *Tractatus* 6.4 a 6.522 e 7; *Cadernos 1914–1916* (7/10/1916); *Conferência sobre Ética*; von Foerster, "Ethics and Second-Order Cybernetics" (1991/1992); Wiener 1960. O resumo da Muse (Entrada 455) não foi conferido pelo assistente.
+
+**6. Pendências.** Ler as fontes primárias; decidir se a ficha T51 (precedentes) recebe Wittgenstein, von Foerster e Wiener (só se o pesquisador pedir); decidir se o destaque entra em algum documento de apresentação (a decisão é dele; nada é alterado).
+
+---
+*Florianópolis · 9 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+
+---
+
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
 
 *Texto aprovado pelo pesquisador em 17/11/2026. Acompanha a Página 1 das sete páginas fundadoras **sem alterá-la**; não é Entrada.*
