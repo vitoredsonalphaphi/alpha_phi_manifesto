@@ -5518,6 +5518,36 @@ Entradas 406 (o teste com Aristóteles), 412, 415 (a analogia que cabe em tudo),
 
 **5. Pendências.** (a) Os ajustes de tom 1 a 9 da Entrada 453 (nada alterado). (b) Conferir a notícia sobre a empresa de tecnologia. (c) Definir a variável da sensibilidade e o rotulador. (d) Decidir se a sensibilidade vira item da Agenda da Ponte (T52, só se ele pedir).
 
+### Nota — Luca Pacioli e a Divina Proporção (resposta do assistente, 9 de dezembro de 2026; acrescentada a pedido do pesquisador)
+
+*Base: memória do assistente, confirmada em parte por busca em 9 de dezembro de 2026 (fontes ao fim). Não é conferência em fonte primária.*
+
+**Quem era e o que escreveu.** Luca Pacioli foi frade franciscano e matemático. Escreveu *De Divina Proportione* na corte de Milão, nos anos 1490, e o livro foi impresso em Veneza em 1509. Ele **não criou** a razão áurea: Euclides já a tratava como "razão extrema e média", séculos antes. A contribuição de Pacioli é o **nome**, "divina", e o argumento por trás do nome.
+
+**As cinco razões para chamá-la de "divina"** (capítulo 5, de memória e consistente com o que a busca mostrou):
+1. **Unicidade:** como Deus é um só, a razão é uma só.
+2. **Trindade:** ela é definida por três grandezas (três segmentos).
+3. **Incompreensibilidade:** é irracional, não se expressa por um número inteiro nem por fração, assim como Deus não se define por palavras.
+4. **Invariabilidade e onipresença:** a razão se mantém a mesma em qualquer escala (a ideia de autossimilaridade).
+5. **O dodecaedro:** só se constrói com ela, e o dodecaedro, na tradição platônica, representava a quintessência (o céu).
+
+**O que mais está no livro.**
+- Estrutura em três partes. A terceira é uma tradução italiana do tratado de Piero della Francesca sobre os sólidos regulares, sem dar o crédito a ele, segundo a busca. De memória, Vasari acusou Pacioli de plágio.
+- Os sólidos regulares: a razão aparece na construção deles.
+- Aplicações: arquitetura, proporção do corpo humano e das letras (alfabeto romano).
+- O papel de Leonardo: ele fez as ilustrações dos sólidos enquanto morava com Pacioli e tinha aulas de matemática com ele. A contagem das figuras varia nas fontes (60 numa, 87 noutra), possivelmente por contar manuscrito e impresso de forma diferente. Não verificado.
+
+**Ressalva para o projeto.** A ideia comum de que Leonardo "usou a Divina Proporção" na Mona Lisa ou no Homem Vitruviano é muito repetida e **mal documentada**. O que está comprovado é a colaboração dele com Pacioli nos sólidos. Convém não apoiar nada do Manifesto nessa associação sem uma fonte primária. A expressão "Divina Proporção associada a Leonardo da Vinci", usada no enunciado acima, é correta como associação, e a autoria do livro é de Pacioli.
+
+**Ponte com o que o projeto já escreveu (analogia de grau 1, sem teste).** As razões 3 e 4 de Pacioli (irracionalidade e invariância de escala) lembram as propriedades que o projeto atribui ao φ (padrão que nunca se repete mas é autossimilar, Entrada 213). É coincidência de ideias, e não prova. Vale como nota de precedente.
+
+**Fontes consultadas em 9 de dezembro de 2026:**
+- [Divina proportione (Wikipedia)](https://Www.wikipedia.org/wiki/Divina_proportione)
+- [Luca Pacioli (Linda Hall Library)](https://www.lindahall.org/about/news/scientist-of-the-day/luca-pacioli/)
+- [Mathematical Association of America](https://www.maa.org/book/export/html/116817)
+- [Springer, capítulo sobre a obra](https://link.springer.com/chapter/10.1007/978-3-319-90449-8_11)
+- [Divina proportione (ICAEW)](https://icaew.com/library/library-collection/historical-accounting-literature/highlights-of-the-collection/divina-proportione)
+
 ---
 *Florianópolis · 9 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
