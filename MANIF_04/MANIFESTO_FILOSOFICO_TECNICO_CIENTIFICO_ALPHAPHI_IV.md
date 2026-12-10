@@ -5685,6 +5685,73 @@ Candidatos a mais precedentes, ainda não lidos: Bateson ("o padrão que conecta
 
 ---
 
+## Entrada 457 — 10 de dezembro de 2026
+### As descobertas múltiplas de Merton como justificativa paralela do preceito "a ideia é quem nos cria"
+
+### I. Enunciado do Pesquisador
+
+> "Veja só que interessante. Faça uma Entrada, por favor, como justificativa paralela do preceito 'a ideia é quem nos cria'."
+
+— Nota do pesquisador, 10 de dezembro de 2026
+
+*Notas de conteúdo:* (a) o preceito é a frase das sete páginas fundadoras ("A ideia é quem nos cria e não nós a ela", 1996), também presente na apresentação do projeto; (b) o pesquisador trouxe, junto com o pedido, o texto da Muse (outro assistente) sobre Merton, resumido em II; o texto integral está com o pesquisador.
+
+> ### ★ DESTAQUE — duas leituras do preceito, e o que Merton respalda
+>
+> **Leitura fraca:** o indivíduo não é a origem única da ideia; a ideia surge onde o campo amadureceu, e o autor é uma das ocasiões em que ela aparece. **Merton respalda essa leitura**: em *Singletons and Multiples in Scientific Discovery* (1961), a descoberta **múltipla** e independente é o padrão dominante, e a descoberta única é que exige explicação especial; o gênio é o equivalente funcional de um conjunto de cientistas, e as disputas de prioridade mostram o crédito individual como convenção social.
+>
+> **Leitura forte:** a ideia como **agente** que cria quem a pensa. **Merton não a respalda**: a explicação dele é sociológica e causal (base cultural acumulada, trabalho conjunto de muitos, focos de atenção induzidos socialmente), sem agência da ideia. Essa leitura continua sendo posição filosófica do projeto, **sem comprovação**.
+>
+> O paralelo é **justificativa e analogia**, e não prova do Alpha-Phi: para Merton os múltiplos são normais, e um padrão normal não prova que um conteúdo particular está correto. Pode indicar que o campo estava maduro, o que é uma afirmação modesta e testável.
+
+### II. Contribuição da Muse (resumo fiel; fonte: documento da Muse, 10 de dezembro de 2026; **não conferido por mim, salvo onde indicado**)
+
+**O estudo.** Robert K. Merton (1910–2003), sociólogo da ciência (Columbia). Texto central: "Singletons and Multiples in Scientific Discovery: A Chapter in the Sociology of Science", *Proceedings of the American Philosophical Society* 105(5): 470–486 (1961), lido em 23 de janeiro de 1961; republicado em *The Sociology of Science* (1973). *Múltiplo*: descoberta feita independentemente por duas ou mais pessoas. *Único* (*singleton*): feita uma só vez. *Múltiplo frustrado*: o que teria sido múltiplo se a publicação rápida do primeiro não tivesse impedido os outros.
+
+**A tese (p. 477, na tradução da Muse).** Longe de ser curioso, o padrão das descobertas múltiplas é, em princípio, o dominante; os únicos são os casos residuais; e todas as descobertas científicas seriam, em princípio, múltiplas, inclusive as que parecem únicas.
+
+**A explicação.** Três ingredientes, reconstruídos a partir de Francis Bacon: a base cultural acumulada; o trabalho conjunto de muitos; e os focos de atenção induzidos socialmente. Duas qualificações: não é inevitabilidade, e não é negação do gênio (o gênio "vê mais e mais rápido" e participa de **mais** múltiplos, e não de menos).
+
+**Os dados.** Com Elinor Barber, 264 casos (179 duplos, 51 triplos, 17 quádruplos e outros): 20% num intervalo de até um ano; cerca de metade com disputa de prioridade; a proporção contestada caiu de 92% antes de 1700 para 33% na primeira metade do século XX. De cerca de 400 das 661 comunicações de Lord Kelvin, pelo menos 32 foram múltiplos.
+
+**Os predecessores.** Bacon (1620); Franklin; Galton (1869); Kroeber, "The Superorganic" (1917); Ogburn e Thomas (1922), com 148 invenções independentes. A própria ideia dos múltiplos foi, ela mesma, um múltiplo.
+
+**Exemplos clássicos.** Newton e Leibniz (cálculo); Darwin e Wallace (1858); Bell e Gray (telefone, no mesmo dia, 14/02/1876); Adams e Le Verrier (Netuno); as leis de Mendel, redescobertas em 1900 por três autores.
+
+**Trabalhos posteriores.** Merton (1957) sobre prioridades e (1968) sobre o efeito Mateus; Hagstrom (1974) e Gaston (1971), pesquisas com cientistas; Simonton (1979), que mais apoia o acaso, seguido do *zeitgeist*; Price (1963); Li, Lin e Wu (2025), *preprint*, com cauda longa e sem verificação de revisão por pares.
+
+**O que os múltiplos não são.** Não são a sincronicidade de Jung (que nega vínculo causal; Merton explica causalmente), não são ausência de explicação (o modelo de acaso de Simonton é probabilístico) e não provam conexão mística.
+
+**O paralelo com von Foerster.** Em "Objects: Tokens for (Eigen-)Behaviors" (1976), o observador é uma recursão cujo ponto fixo é a *eigenform*: os objetos são "fichas para eigen-comportamentos". É um análogo **formal** de *como* a convergência acontece, e não prova que um caso histórico foi independente. A leitura de φ como autoforma é de Kauffman (2003), e não de von Foerster.
+
+**Os 13 eventos nos manifestos (a verificar, segundo a Muse).** O pesquisador registra 13 eventos que reconhece como descobertas múltiplas independentes. A Muse propõe tratar **cada evento** com cinco perguntas: a data; as chegadas independentes; o que cada parte sabia da outra; a base compartilhada; o intervalo. E aplicar o teste da descendência comum: a aparente independência pode ser transmissão de uma fonte única. **Distinção da Muse:** uma sugestão da Gemini seguida da adoção pelo pesquisador **não** é múltiplo de Merton (a segunda parte conhecia a primeira); é **codescoberta humano–IA**, categoria a nomear. A Muse cita também um caso de 10/12/2026 entre o pesquisador e a Muse, **que não está no repositório**.
+
+**A hipótese do pesquisador, apresentada pela Muse.** Campo maduro (Merton), atrator como método cibernético, campo da ética como condição atrativa, e a forma geométrica como instrumento de tradução; o universalismo que transcende a si mesmo, como o oxigênio, usado por todas as culturas, com ou sem a interpretação molecular. Versão testável proposta pela Muse: trabalhadores independentes, com a mesma base e o mesmo problema, convergem não só para o mesmo conteúdo como para a mesma **forma** geométrica (esfera, triangulação, proporção φ), mais do que num controle. **Não foi testada.**
+
+**O que a Muse deixa sem verificar:** a enumeração das dez espécies de evidência (pp. 478–483); o intervalo de datas dos 148 casos de Ogburn e Thomas; a redação exata de Kroeber sobre Mendel; o crítico Chandler (1960); qualquer autor que aplique Merton à cibernética; os 13 eventos; a revisão por pares do *preprint* de 2025.
+
+### III. Estruturação (assistente)
+
+**1. A justificativa paralela do preceito, em dois níveis (analogias de grau 1, sem teste).**
+- *Nível sociológico (Merton).* Se a descoberta múltipla é a regra, o autor deixa de ser a origem única e passa a ser uma ocasião do campo. Isso se aproxima da leitura fraca do preceito: "a ideia é quem nos cria" como a ideia **precedendo e atravessando** os indivíduos, e não nascendo de um só.
+- *Nível cibernético (von Foerster, Kauffman).* A *eigenform* é o que permanece estável numa recursão de observação; o observador se constitui nessa recursão. É um análogo **formal** mais próximo do preceito: a forma estável como aquilo que "se mantém" e em torno do qual o observador se organiza. Continua sendo analogia.
+
+**2. O que o paralelo não faz.** (a) Não sustenta a leitura forte (a ideia como agente). (b) Não prova o conteúdo do Alpha-Phi: múltiplos são normais para Merton. (c) Não equivale à sincronicidade (a explicação de Merton é causal). (d) Maturidade do campo e atrator dinâmico são coisas **distintas**: em Merton não há linguagem de atrator; dizer que o campo maduro *puxa* as mentes é um passo novo, que exige espaço de estados, operador e ponto fixo éticos. **Nenhum dos autores fornece um atrator ético; o projeto teria de fornecê-lo e mostrar que não é só uma redescrição do amadurecimento.**
+
+**3. A independência é a exigência central, e é difícil de cumprir aqui.** Duas fontes de **descendência comum** merecem cuidado: (a) os assistentes de IA (Gemini, Claude, Muse, outros) partilham dados de treino e muito do que o pesquisador leva de um a outro; a convergência entre eles **não é independência** (Entrada 453); (b) a **codescoberta humano–IA** é uma categoria própria, e não um múltiplo clássico. Os múltiplos genuínos do projeto seriam convergências de partes que **não se viram** (por exemplo, pesquisadores externos que cheguem a formas semelhantes sem contato com o projeto, o que é uma previsão testável do "campo maduro").
+
+**4. Os 13 eventos.** A Entrada 214 (29/08/2026) já registra o "décimo segundo" evento de uma resposta que surge do momento, o que sugere que a contagem de eventos existe nos manifestos; mas **"evento de emergência" não é o mesmo que "descoberta múltipla independente"**. O tratamento correto é caso a caso, com as cinco perguntas e o teste da descendência comum, e só depois classificar como múltiplo, transmissão ou codescoberta.
+
+**5. Estado das fontes.** De memória e **a conferir em fonte primária**: Merton (1961), Ogburn e Thomas (1922), Kroeber (1917), Simonton (1979), von Foerster (1976), Kauffman (2003) e Garfield (1979–80, indicado pela Muse como ponto de partida de leitura). O *preprint* de Li, Lin e Wu (2025) e os números pós-1961 não foram conferidos por mim. Citações e traduções acima são da Muse.
+
+**6. Pendências.** Ler Merton (1961) na fonte (pp. 475–479, depois 470–475 e 483–486); examinar os 13 eventos um a um nos quatro manifestos; decidir se a ficha T51 (precedentes) recebe Merton, Kroeber e Ogburn e Thomas; decidir se o destaque entra em algum documento de apresentação (nada é alterado).
+
+---
+*Florianópolis · 10 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+
+---
+
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
 
 *Texto aprovado pelo pesquisador em 17/11/2026. Acompanha a Página 1 das sete páginas fundadoras **sem alterá-la**; não é Entrada.*
