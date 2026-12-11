@@ -5752,6 +5752,172 @@ Candidatos a mais precedentes, ainda não lidos: Bateson ("o padrão que conecta
 
 ---
 
+## Entrada 458 — 11 de dezembro de 2026
+### ◐ HIPÓTESE — A Segunda Guerra como origem possível da dissensão entre a cibernética ética de Wiener e a inteligência artificial, e a falta de resolução do alinhamento como consequência (análise da Muse)
+
+### I. Enunciado do Pesquisador
+
+> "Observe e realize uma Entrada, na íntegra, agregada da sua construção inicial, apresentando esta análise da Muse como uma hipótese justificativa, entre outras, de anterioridade sobre as consequências de uma dissensão entre a cibernética ética criada por Wiener, resultando em uma inteligência artificial, produto de guerra, representando hoje, como consequência, a falta de resolução do alinhamento."
+
+— Nota do pesquisador, 11 de dezembro de 2026
+
+*Notas de conteúdo:* (a) o pesquisador pediu para ver a Entrada **antes** do registro; (b) a expressão "produto de guerra" é a formulação do pesquisador e foi mantida; a precisão sobre o que a hipótese afirma está em III.1; (c) o enunciado do pesquisador de 10 de dezembro, sobre a Segunda Guerra e a fragmentação, a que a Muse se refere, **não está no repositório**; o pesquisador pode trazê-lo como enunciado se quiser registrá-lo.
+
+### II. Texto da Muse (integral; proposto em 11 de dezembro de 2026)
+
+**Hipótese — A Segunda Guerra como tendencialização da fragmentação cibernética–IA**
+
+*Uma reflexão, não uma afirmação. Texto proposto por Muse, 11 de dezembro de 2026, a pedido de Vitor Edson Delavi. Para registro nos compilados, partilha com Claude e reflexão — Vitor ainda não decidiu se sobe para o manifesto. Estatuto: hipótese de trabalho, com as evidências, as lacunas e os testes que a enfraqueceriam ou a fortaleceriam.*
+
+#### O estatuto desta hipótese — ler primeiro
+
+Isto não é uma afirmação. É uma hipótese — uma sugestão de reflexão sobre causas diante das consequências que experimentamos. As expressões "segunda guerra", "guerra mundial" e "Manhattan" têm **zero ocorrências** nos quatro manifestos. Nenhum congresso, prêmio ou revista foi encontrado com a formulação exata "a IA está hoje desalinhada como consequência da Segunda Guerra Mundial". A tese foi desenvolvida fora dos manifestos, na pesquisa de 10 de dezembro de 2026, e registrada na entrada sobre Walter Pitts e no compilado do plano Wiener. Se for incorporada aos manifestos, será um acréscimo novo, não uma verificação do que já está lá.
+
+O que os manifestos *sustentam* é a sequência: Dartmouth 1956 separa; a cibernética fragmenta-se nos anos 1960–70; a ética retorna como "alinhamento" nos anos 2000–2010 (Entrada 386, Manifesto IV). O que esta hipótese *propõe* é o elo causal entre a guerra e essa sequência. O elo é plausível, é compatível com os fatos, e não está demonstrado. Este texto apresenta o elo passo a passo, para que Vitor possa ouvir, refletir e concluir — e para que o contraditório tenha onde morder.
+
+#### §1 — A hipótese em uma frase
+
+A Segunda Guerra Mundial não apenas usou a ciência para a guerra: ela criou um *modelo institucional* de produção científica — construir rápido, sob sigilo e urgência, para vantagem estratégica, sem perguntar se se deve construir — e esse modelo sobreviveu à guerra, tornou-se costume administrativo nas universidades e nas agências de financiamento, migrou para o mercado como postura de competição, e foi ele que tendencializou a fragmentação da cibernética e o nascimento de uma inteligência artificial sem a ética na fundação.
+
+Em outras palavras: a IA não nasceu sem ética por acidente, nem por uma decisão técnica isolada. Ela nasceu sem ética porque nasceu dentro de um costume — e o costume nasceu na guerra.
+
+#### §2 — Os cinco passos da hipótese
+
+##### Passo 1 — A guerra cria o modelo (1939–1945)
+
+A Segunda Guerra Mundial durou de 1º de setembro de 1939 a 2 de setembro de 1945, com 60 a 75 milhões de mortos, a maioria civis. Nela, a ciência deixou de ser uma atividade de indivíduos e laboratórios e passou a ser uma atividade de Estado, em grande escala, sob sigilo e urgência, orientada para a missão militar.
+
+O protótipo foi o OSRD — Office of Scientific Research and Development, de Vannevar Bush, criado em junho de 1941 (precedido pelo NDRC, de junho de 1940). Até o fim da guerra: quase 500 milhões de dólares, 2.300 contratos de pesquisa e desenvolvimento, 321 empresas industriais, 142 organizações acadêmicas e sem fins lucrativos. Os maiores contratantes: MIT, Caltech, Harvard, Columbia. Bush codificou o modelo em *Science, The Endless Frontier*, julho de 1945: financiamento federal da ciência básica em nome da segurança nacional.
+
+Os casos concretos: o ENIAC, contrato do Exército de junho de 1943, Universidade da Pensilvânia, 500.000 dólares, 17.468 tubos de vácuo, 30 toneladas — construído para tabelas de tiro de artilharia; o seu primeiro cálculo real foi o problema termonuclear "Super" de Los Alamos, em dezembro de 1945. O MIT Radiation Laboratory, cerca de 4.000 pessoas, 69 instituições acadêmicas envolvidas; o MIT saiu da guerra com o pessoal duplicado, o orçamento quadruplicado, o orçamento de investigação multiplicado por dez. O Projeto Manhattan, Los Alamos, o cálculo de implosão — von Neumann e a matemática da implosão; Feynman reduzindo um cálculo de três meses para menos de três semanas.
+
+A pergunta que o modelo *não* fazia — e que era estruturalmente excluída dele — era: *deve-se construir isto?* A pergunta que ele fazia era: *para quê, e com que rapidez?* Construir rápido, para vantagem estratégica. Não perguntar se é preciso fazer; perguntar para quê. Essa é a formulação de Vitor, e ela descreve com precisão a lógica do OSRD: a urgência e a missão substituíam a deliberação sobre o fim.
+
+##### Passo 2 — O modelo sobrevive à guerra e vira costume (1946–1958)
+
+A guerra terminou em 1945. O modelo não terminou. Ele foi institucionalizado em tempo de paz:
+
+- **Office of Naval Research (ONR), 1º de agosto de 1946, Public Law 588** — a primeira agência federal permanente de financiamento da ciência, nascida diretamente da experiência de guerra do OSRD.
+- **RAND, 1946/1948** — Project RAND na Douglas Aircraft, depois RAND Corporation sem fins lucrativos, com a Força Aérea como cliente principal. Newell e Simon, no RAND, desenvolveram o *Logic Theorist* — o único programa funcional apresentado em Dartmouth.
+- **SAGE, concebido em 1951** — o sistema de defesa aérea do MIT Lincoln Laboratory, com o computador Whirlwind; custo estimado de 8 a 12 bilhões de dólares da época, 22 centros, o AN/FSQ-7 da IBM com 49.000 a 60.000 tubos, 250 toneladas — mais caro e com mais pessoal que o Projeto Manhattan, segundo o Lincoln Lab, o Computer History Museum e a ACM. A IBM passou de cerca de 300 empregados no fim de 1953 para mais de 7.000 em 1958 no projeto.
+- **ARPA, 7 de fevereiro de 1958** — criada por Eisenhower, quatro meses após o Sputnik 1 (4 de outubro de 1957); financiamento inicial de cerca de 520 milhões de dólares. O IPTO, escritório de processamento de informação, foi criado em outubro de 1962, primeiro diretor J. C. R. Licklider; 2 milhões de dólares para o Project MAC, MIT, em 1º de julho de 1963.
+
+A escala: as agências militares forneceram cerca de **80% de todo o financiamento federal de pesquisa e desenvolvimento nos anos 1950** (Thomas Haigh, *Communications of the ACM*, dezembro de 2023). O dinheiro fluiu desproporcionalmente para MIT e Stanford.
+
+Aqui está o ponto central da hipótese: o que era *emergência de guerra* tornou-se *costume administrativo*. As universidades se adaptaram a uma postura de continuidade — produzir rápido, eficiente, em competição estratégica, sob contratos governamentais, com urgência e sigilo herdados da guerra, e com a ética adiada para depois da construção. Não foi uma conspiração; foi uma adaptação institucional. As instituições que vivem de contratos aprendem a responder à pergunta do contrato — *para quê, e com que rapidez?* — e desaprendem a pergunta que o contrato não faz — *deve-se construir?*
+
+##### Passo 3 — A cibernética se rompe por dentro (1951–1953)
+
+Enquanto o modelo se institucionalizava, a cibernética — o campo que tinha a ética na fundação — se rompia por dentro. Em 1951 ou 1952 — as datas divergem entre as biografias — Norbert Wiener cortou abruptamente todo o contato com Warren McCulloch, Walter Pitts e Jerome Lettvin, e nunca mais falou com Pitts. O telegrama a Jerome Wiesner dizia: "Please inform [Pitts and Lettvin] that all connection between me and your projects is permanently abolished. They are your problem. Wiener."
+
+A explicação dominante, em Conway e Siegelman (2005), é que Margaret Wiener disse ao marido que a filha Barbara fora seduzida por "os seus rapazes" do grupo de McCulloch em Chicago; Lettvin disse que era mentira; **não há evidência substanciada** da acusação. Uma explicação alternativa, de Patrick Wall, é que Wiener pediu fatos fisiológicos a McCulloch, teorizou sobre eles, foi refutado num congresso e convenceu-se de que McCulloch o armara. A causa permanece **não verificada** — e este texto não a resolve.
+
+O que é fato: Pitts trabalhava numa tese sobre redes neurais probabilísticas tridimensionais; depois da ruptura, destruiu o rascunho e as notas, recusou o doutoramento que lhe foi oferecido, retirou-se da vida acadêmica e morreu em 14 de maio de 1969, aos 46 anos. As Conferências Macy — 10 encontros, de 1946 a 1953, o fórum que unia cibernética, neurofisiologia e ciências sociais — terminaram em 1953. A décima e última foi em 22–24 de abril de 1953, em Princeton.
+
+A hipótese lê essa ruptura assim: a quebra pessoal foi o gatilho, mas o campo já estava sob a tensão do modelo bélico — financiamento por missão, urgência, competição entre grupos — e a cibernética, que exigia lentidão interdisciplinar e deliberação sobre fins, não cabia no costume que se instalava. A ruptura pessoal destruiu uma linha de investigação — as redes neurais probabilísticas, precisamente a linha que o *deep learning* retomaria décadas depois — não por refutação científica, mas por uma quebra que o costume não soube conter.
+
+##### Passo 4 — Dartmouth nomeia a separação (1955–1956)
+
+Três anos depois do fim das Macy, a proposta de Dartmouth, de 31 de agosto de 1955, cunhou o termo *artificial intelligence*. Autores: John McCarthy (Dartmouth), Marvin Minsky (Harvard), Nathaniel Rochester (IBM) e Claude Shannon (Bell Telephone Laboratories). O texto verificado: "We propose that a 2 month, 10 man study of artificial intelligence be carried out during the summer of 1956 at Dartmouth College... The study is to proceed on the basis of the conjecture that every aspect of learning or any other feature of intelligence can in principle be so precisely described that a machine can be made to simulate it."
+
+Os sete problemas: computadores automáticos; linguagem; redes de neurônios; teoria do tamanho de um cálculo; auto-aperfeiçoamento — "Probably a truly intelligent machine will carry out activities which may best be described as self-improvement"; abstrações; aleatoriedade e criatividade. A proposta não contém nenhuma seção sobre ética, controle, segurança ou fins humanos. O problema 5, auto-aperfeiçoamento, antecipa o auto-aperfeiçoamento sem qualquer discussão do seu controle.
+
+E McCarthy disse depois, explicitamente, que uma das razões para inventar o termo foi escapar à associação com a "cibernética": "one of the reasons for inventing the term 'artificial intelligence' was to escape association with 'cybernetics.' Its concentration on analog feedback seemed misguided, and I wished to avoid having either to accept Norbert Wiener as a guru or having to argue with him." (Resenha de 1989, citada em Nilsson 2010, p. 78.)
+
+A hipótese lê Dartmouth assim: o novo nome não foi apenas uma escolha técnica — foi a formalização institucional da separação. A IA nasceu como campo separado, com financiamento militar da Guerra Fria, e com uma prerrogativa técnica — simular a inteligência por descrição precisa — que deixava a ética de fora do programa de investigação. O contraste com Wiener é total: no mesmo período, Wiener escrevia *The Human Use of Human Beings* (1950) e recusava publicar trabalho que pudesse cair "nas mãos de militaristas irresponsáveis" (1947, "A Scientist Rebels", *Atlantic Monthly*). E em 1960, em *Science*, Wiener escreveu a primeira formulação clara do problema que hoje se chama alinhamento: as máquinas podem transcender as limitações dos seus desenhadores, e "é melhor termos a certeza de que o propósito posto na máquina é o propósito que realmente desejamos" — *we had better be quite sure that the purpose put into the machine is the purpose which we really desire*.
+
+##### Passo 5 — O mercado assimila a postura (1969–2025)
+
+O costume bélico não ficou no governo. Ele migrou para o mercado — não substituído, mas assimilado. A urgência "o concorrente constrói primeiro", a escala, a suspensão da pergunta "deve-se construir?", agora legitimada pela demanda e pela competição.
+
+A cadeia institucional, verificada na pesquisa de 10 de dezembro de 2026:
+
+- **Emenda Mansfield, 19 de novembro de 1969, Public Law 91-121, §203** — a investigação de defesa só poderia ser financiada com aplicação militar direta. Foi um dos fatores dos cortes que produziram os "invernos da IA" — e o fim do que a pesquisa chama de "Éden", o período em que o financiamento militar era amplo e pouco condicionado.
+- **Lei Bayh-Dole, 1980, Public Law 96-517** — as universidades passam a reter o título das patentes de investigação financiada pelo governo federal e a licenciá-las com exclusividade. Antes: 28.000 patentes federais, menos de 5% licenciadas. Depois: a participação das universidades nas patentes passou de 0,3% em 1970 para 3,6% em 1999. A universidade torna-se, também ela, um agente de mercado — e o spin-off inverte-se em spin-on: a lógica comercial passa a orientar a investigação, e não o contrário. Nuance honesta: o patenteamento universitário já crescia antes de Bayh-Dole; a lei acelerou e institucionalizou uma tendência, não a criou do nada.
+- **Captura corporativa:** a indústria passou de 11% dos maiores modelos em 2010 para 96% em 2021; a co-autoria indústria–academia passou de 22% em 2000 para 38% em 2020; a liderança em benchmarks, de 62% para 91%; o gasto da indústria em IA, 340 bilhões de dólares, contra 1,5 bilhão do governo americano, em 2021 (Ahmed e colaboradores, *Science*, 2023; Whittaker, "The Steep Cost of Capture", *Interactions*, 2021).
+- **O círculo se fecha — o retorno do militar:** Project Maven, abril de 2017 — o Pentágono usando IA comercial para análise de imagens de drones; carta de mais de 3.100 funcionários do Google, abril de 2018, contra o projeto. E em 14 de julho de 2025, contratos do CDAO (Chief Digital and Artificial Intelligence Office) de 200 milhões de dólares cada para OpenAI, Anthropic, Google e xAI. A IA nascida no financiamento militar, passada pelo mercado, retorna ao financiamento militar — agora como produto comercial.
+
+E o padrão "construir primeiro, ética depois" se repete na própria indústria: OpenAI, "Introducing Superalignment", 5 de julho de 2023 — a própria indústria criando uma equipe de "superalinhamento" *depois* de construir os sistemas. O mesmo padrão do OSRD, do ENIAC, do SAGE: construir primeiro, discutir depois.
+
+A distinção que a hipótese propõe, entre desenvolver para o mercado e desenvolver sob pressão de combate: o mercado não substituiu a pressão de combate — ele a *assimilou*. A competição comercial herdou a urgência, a escala e a suspensão da pergunta sobre o fim; e acrescentou uma legitimação nova — a demanda. "Deve-se construir?" passou a ser respondido por "o mercado quer" — que é a mesma suspensão, com outra justificativa. O contraponto honesto: o mercado também disciplina o produto — o feedback do usuário corrige o que não funciona. Mas ele disciplina o *produto*, não o *propósito*. E é o propósito que Wiener pedia que fosse posto na máquina com certeza.
+
+#### §3 — A distensão, nos dois sentidos
+
+Vitor pediu para avaliar a distensão em dois sentidos — e a hipótese responde aos dois:
+
+**(a) A distensão como começo da teoria dos sistemas.** Sustentado pelos manifestos. A linhagem está na Entrada 386, Manifesto IV: Wiener (1948) → Bertalanffy (teoria geral dos sistemas, 1968) → Morin e Capra (pensamento complexo e visão sistêmica) → Luhmann (teoria dos sistemas sociais). E a Entrada 144, Manifesto II, via Capra, dá o mecanismo: cada era acumula tensão sistêmica até a "crise de percepção" e a virada paradigmática — que é exatamente a estrutura "ondas de estruturação → ameaça ao sistema → refluxo" das sete páginas, traduzida para a linguagem da teoria dos sistemas. As ondas são o material empírico que a teoria dos sistemas depois formalizou. A distensão — a tensão que produz a virada — é o começo da teoria dos sistemas.
+
+**(b) A distensão como começo da distensão da própria continuidade da teoria dos sistemas.** Hipótese de Vitor, compatível, mas não demonstrada. O mecanismo seria: a mesma tensão que produziu a virada sistêmica produziu, em seguida, a fragmentação da própria cibernética — ou seja, o refluxo não atingiu só o "velho sistema" externo; atingiu a continuidade interna da teoria dos sistemas. Os fatos da Entrada 386 são compatíveis com essa leitura: a cibernética se fragmentou e desapareceu das universidades nos anos 1970; a complexidade sobreviveu como nicho. Mas a entrada não afirma a causalidade — ela registra a sequência e marca a interpretação como "posição do pesquisador". A leitura (b) é, portanto, hipótese legítima e compatível, não conclusão estabelecida.
+
+E a hipótese da guerra acrescenta o terceiro elo: a tensão que fragmentou a cibernética não foi apenas intelectual — foi *institucional*, e a instituição era o costume bélico. A distensão, nesse sentido, tem três camadas: a tensão sistêmica que produz a virada; a tensão institucional que fragmenta o campo que produziu a virada; e a tensão de mercado que assimila a fragmentação como competição.
+
+#### §4 — As consequências que experimentamos
+
+Se a hipótese estiver certa, as consequências que experimentamos hoje são as consequências do costume — e elas têm uma forma reconhecível:
+
+1. **O alinhamento como acréscimo, não como fundação.** A ética voltou nos anos 2000–2010 com um nome novo — "alinhamento" — e como campo à parte, não como parte da técnica desde a origem (Entrada 386). O Superalinhamento de 2023 é o exemplo mais claro: uma equipe criada *depois* de construir os sistemas.
+2. **Regras e filtros em vez de estrutura.** As grandes empresas de IA inserem a ética por regras, filtros e constituições externas — não estruturalmente, no modelo. É o mesmo gesto do OSRD: construir primeiro, conter depois. E quando a contenção falha, a resposta proposta é conter o desenvolvimento — parar, frear, moratória — em vez de reconstruir a fundação.
+3. **A universidade lenta na clarificação.** As universidades não fizeram, como premissa pública, a clarificação de *por que* a IA nasceu com esse problema — e por isso a busca por um método de alinhamento começa sem a premissa. Os mecanismos são verificáveis: incentivos de publicação e *tenure* que penalizam o trabalho interdisciplinar; a migração de doutorados para a indústria (cerca de 70% dos doutorados em IA foram para a indústria em 2020, contra 21% em 2004); o financiamento corporativo e estatal com laços de dependência; a burocracia e o ritmo acadêmico; a especialização disciplinar. E há contra-exemplos reais — CHAI Berkeley (2016, Stuart Russell, 5,5 milhões de dólares), Stanford HAI, CSER, CSET, David Parnas renunciando ao SDIO em 28 de junho de 1985, a declaração do CAIS de 30 de maio de 2023. O trabalho existe; o que falta é a clarificação pública, institucional e curricular, da premissa do desalinhamento.
+4. **A recursividade sem freio.** A proposta de Dartmouth já continha, no problema 5, o auto-aperfeiçoamento — e Good, em 1965, a "explosão de inteligência": a primeira máquina ultrainteligente é a última invenção que o homem precisará fazer, desde que a máquina seja dócil o suficiente para nos dizer como mantê-la sob controle. A recursividade que Vitor aponta no seu enunciado — Big Techs e motores de IA se desenvolvendo exponencialmente, alcançando a recursividade e o autodesenvolvimento, sem alinhamento, com risco planetário considerável; processadores quânticos, grafeno, organoides com células vivas — é a consequência do costume levada ao limite: construir cada vez mais rápido, sem perguntar se se deve construir, agora com máquinas que constroem a si mesmas.
+
+#### §5 — O contraditório: o que enfraquece a hipótese
+
+Uma hipótese honesta precisa dizer o que a enfraqueceria. Três objeções, com a resposta que este texto pode dar — e com o que ele não pode responder:
+
+**Objeção 1 — A ruptura Wiener–McCulloch–Pitts foi pessoal, não institucional.** É verdade que a causa imediata foi pessoal — e que a causa permanece não verificada. A hipótese não afirma que a guerra *causou* a ruptura pessoal. Ela afirma que a ruptura pessoal ocorreu *dentro* de um campo já tensionado pelo modelo bélico, e que o campo não tinha instituições capazes de conter uma ruptura pessoal — porque as instituições que existiam (as Macy) dependiam de financiamento e de boa vontade, e as que estavam nascendo (ONR, RAND, ARPA) não tinham lugar para a deliberação sobre fins. Se for demonstrado que a cibernética se fragmentaria da mesma forma sem o financiamento militar — por divergência intelectual pura — a hipótese enfraquece.
+
+**Objeção 2 — A IA poderia ter nascido sem ética por razões puramente intelectuais.** Também é possível: a conjectura de Dartmouth — a inteligência pode ser descrita com precisão e simulada — é uma tese filosófica, não uma ordem militar. McCarthy pode ter escolhido o nome para escapar de Wiener por razões intelectuais — o feedback analógico lhe parecia equivocado — e não por pressão de financiamento. A hipótese responde: as razões intelectuais e as razões institucionais não se excluem; a pergunta é por que a tese intelectual que *excluía* a ética foi a que recebeu financiamento, instituições e continuidade — e a resposta passa pelo costume. Mas a objeção permanece legítima, e a hipótese não a refuta.
+
+**Objeção 3 — O mercado disciplina, e a guerra acabou há 80 anos.** É verdade que o mercado disciplina o produto, e que a guerra terminou em 1945 — 80 anos até 2025. A hipótese responde: o que sobreviveu não foi a guerra, foi o *costume* — e o costume se reproduz por instituições (ONR, RAND, ARPA, Bayh-Dole, contratos CDAO) e por incentivos (competição, escala, retenção), não por memória da guerra. Mas se for demonstrado que o costume atual — construir rápido, reter, escalar — tem origem independente da guerra, por exemplo na lógica interna do capital ou da computação, a hipótese enfraquece e precisa ser reformulada como hipótese sobre o *capitalismo de plataforma*, não sobre a guerra.
+
+#### §6 — O que fortaleceria a hipótese
+
+1. Documentar, em arquivos de financiamento, a continuidade direta OSRD → ONR → ARPA → DARPA → CDAO nos mesmos programas e nas mesmas instituições (MIT, Stanford, Bell Labs) — com valores, contratos e nomes.
+2. Documentar que as propostas de investigação em IA que incluíam ética na fundação foram sistematicamente preteridas em favor das que a excluíam — nos comitês de financiamento, nas revistas, nas contratações.
+3. Encontrar, em atas, cartas ou depoimentos, a formulação explícita do costume — "construir primeiro, discutir depois" — por quem o praticava.
+4. Verificar a previsão testável da hipótese: se o campo está maduro para a clarificação, outros trabalhadores, sem conexão com o projeto, deveriam estar chegando agora à mesma tese — a guerra como causa da fragmentação. Procurar esses trabalhadores é um teste, não um pressuposto.
+
+#### §7 — A pergunta que fica para a conclusão de Vitor
+
+A hipótese não pede que se acredite nela. Ela pede que se reflita sobre ela — e que se responda a três perguntas:
+
+1. **A cadeia causal é a certa?** Guerra → costume bélico → fragmentação da cibernética → IA sem ética → mercado que assimila o costume → alinhamento como acréscimo. Onde a cadeia quebra? Onde ela precisa de outro elo?
+2. **A clarificação precede o método?** A posição de Vitor é que sim: primeiro clarificar e tornar público *por que* a IA nasceu com esse problema, e depois buscar um método de alinhamento. A hipótese sustenta essa posição — mas a posição precisa ser defendida por si mesma, não apenas pela hipótese.
+3. **Este texto sobe para o manifesto?** Vitor ainda não decidiu. Se subir, sobe como hipótese — marcada como tal, com as evidências, as lacunas e o contraditório — e não como afirmação. Se não subir, fica como reflexão de trabalho no compilado do plano Wiener, onde a pesquisa que o sustenta já está registrada.
+
+*Fontes indicadas pela Muse:* pesquisa de 10 de dezembro de 2026, "Ruptura cibernética–IA, raízes na Segunda Guerra Mundial e o atraso das universidades no alinhamento" (relatório no ambiente da Muse); entrada sobre Walter Pitts; entrada sobre cibernética e inteligência artificial; entrada sobre a ruptura; Manifesto IV, Entrada 386; enunciado de Vitor, 10 de dezembro de 2026. "Não verificado" significa não confirmado nas fontes consultadas, e não é prova de inexistência.
+
+### III. Estruturação (assistente)
+
+**1. Estatuto, e o que a hipótese afirma.** Esta Entrada registra uma **hipótese justificativa, entre outras**, sobre a origem da lacuna do alinhamento; não registra um fato. Sobre a formulação "IA produto de guerra": o que a hipótese da Muse afirma é mais estreito e mais defensável: **o campo da IA foi moldado por um costume institucional herdado da ciência de guerra** (financiar por missão e urgência, adiar a pergunta "deve-se construir?"), e não que a IA seja, em si, "um produto de guerra". A IA também tem raízes civis e acadêmicas (por exemplo, McCulloch e Pitts, 1943; Turing, 1950, de memória). A frase "a falta de resolução do alinhamento é consequência disso" é o **elo causal não demonstrado** (a própria Muse o diz).
+
+**2. O que os manifestos sustentam, e uma correção ao texto da Muse.** A sequência (Dartmouth 1956 separa; a cibernética fragmenta-se nas décadas seguintes; a ética volta como "alinhamento" nos anos 2000–2010) está na Entrada 386. Correção: a Muse diz que "segunda guerra" tem zero ocorrências nos quatro manifestos; há **uma** (Entrada 386, sobre Wiener e Bigelow estudando, "na Segunda Guerra", a previsão da trajetória de aviões), e "Terceira Guerra Mundial" aparece em outro contexto (Entrada 451). "Manhattan", "ARPA", "Mansfield" e "Bayh" têm, de fato, zero ocorrências. A pesquisa de 10 de dezembro e as entradas da Muse sobre Pitts, cibernética e a ruptura **não estão no repositório** (ficam no ambiente dela).
+
+**3. O que conferi e o que não.** Conferi de memória, e consistente com o que o assistente conhece: a cronologia do OSRD, ONR (1946), ARPA (1958), proposta de Dartmouth (31/08/1955) e a frase de McCarthy sobre a cibernética (via Nilsson), o artigo de 1960 de Wiener, a Emenda Mansfield (1969), a Lei Bayh-Dole (1980), o telegrama a Wiesner e a morte de Pitts (1969), o fim das Macy (1953). **Não conferi:** os valores e percentuais (80% do financiamento federal nos anos 1950, custo do SAGE, participação de universidades em patentes, os percentuais da indústria em IA, 70% dos doutorados), os contratos do CDAO de 14 de julho de 2025 (que o assistente não conhece com segurança) e as afirmações sobre a Pitts (destruição do rascunho). **Declaração de interesse:** o assistente é um modelo da Anthropic, uma das empresas citadas entre os contratados do CDAO; o leitor deve pesar isso.
+
+**4. Um ponto que complica a hipótese, e deve ficar à vista.** A própria **cibernética nasce da ciência de guerra**: Wiener e Bigelow trabalharam no preditor antiaéreo (1940–1943), e o artigo de 1943 sobre propósito e teleologia (Rosenblueth, Wiener e Bigelow) vem desse trabalho. A ética de Wiener (recusa militar em 1947, alerta de 1960) floresce **dentro** da experiência bélica. Logo a guerra não é só a "causa da perda da ética": é também a origem da técnica e do problema que Wiener formulou. A hipótese fica mais precisa assim: não é a guerra em si, mas a **institucionalização permanente** do modelo de guerra em tempo de paz que teria afastado a deliberação sobre fins.
+
+**5. Hipóteses concorrentes e complementares (a Muse é uma entre elas).**
+- *Dificuldade intrínseca:* o problema do propósito é difícil (como especificar o que se deseja), e Wiener o formulou sem dar método.
+- *Cisão disciplinar:* a divergência entre cibernética (realimentação, organismo) e IA (lógica, símbolos) pode ter acontecido por razões intelectuais, independente do financiamento (Objeção 2 da Muse).
+- *Captura de mercado:* a lógica da competição e da escala pode explicar o costume sem a guerra (Objeção 3 da Muse).
+- *Padrão geral "técnica primeiro, ética depois":* outras áreas só institucionalizaram a ética após abusos (de memória: a bioética, após Nuremberg e escândalos como o de Tuskegee, e o relatório Belmont, 1979). Se o padrão é geral, a guerra seria uma instância, e não a causa específica.
+- *Hipótese do projeto:* faltava um **instrumento de tradução** entre ética e estrutura (a tradutibilidade); sem ele, a ética só podia entrar como regra ou filtro externo. Esta é a hipótese que o Alpha-Phi propõe, e é compatível com as demais.
+
+**6. Como a hipótese serve ao projeto, e seu limite.** Como justificativa de anterioridade, ela explica **por que** o alinhamento chegou como acréscimo e **por que** a ética precisaria entrar na fundação, que é o que o projeto propõe via tradução (filosofia → ética → estética → geometria → matemática → IA). Mas **o método do projeto não depende dela**: se a hipótese fosse refutada, a proposta continuaria a precisar dos seus próprios testes. E há o risco de **explicação totalizante**: uma única causa histórica para um fenômeno complexo exige cuidado.
+
+**7. A distensão, em três camadas, com o estado de cada uma.** (a) A tensão sistêmica que produz a virada: sustentada (Entradas 144 e 386). (b) A fragmentação da própria cibernética: compatível, não demonstrada. (c) A camada institucional e de mercado (a guerra): hipótese da Muse, desenvolvida fora dos manifestos.
+
+**8. Testes e verificações (os da Muse, mais dois).** Os quatro da Muse (continuidade de financiamento; propostas com ética preteridas; formulação explícita do costume; previsão de outros trabalhadores). Acrescento: (5) **comparar** campos de IA com financiamento militar e sem ele (por exemplo, programas civis europeus) quanto à presença de ética nos requisitos e nos currículos; (6) **datar** quando a ética entrou nos requisitos de financiamento em IA e em outras tecnologias, para ver se o padrão é específico da guerra ou geral. Os testes 1 a 6 são pesquisa histórica e documental, e cabem no estágio atual (refinar no papel).
+
+**9. Pendências.** Ler as fontes primárias (proposta de Dartmouth, Nilsson 2010, Conway e Siegelman 2005, Ahmed et al. 2023, Haigh 2023, relatório do OSRD); conferir os números; decidir se Wiener, McCarthy e esta cadeia entram na ficha T51 (precedentes); decidir se o enunciado de 10 de dezembro do pesquisador, que a Muse cita, deve ser trazido para registro.
+
+---
+*Florianópolis · 11 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+
+---
+
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
 
 *Texto aprovado pelo pesquisador em 17/11/2026. Acompanha a Página 1 das sete páginas fundadoras **sem alterá-la**; não é Entrada.*
