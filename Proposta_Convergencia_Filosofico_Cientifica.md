@@ -21,6 +21,8 @@ A diferença entre Kandinsky e o Alpha-Phi não é intuição versus instrumenta
 
 Em 1996, o pesquisador Vitor Edson Delavi iniciou a estruturação das sete páginas, citando entre outros, sobre: estrutura fina (α), proporção áurea (φ), Kandinsky, e a frase que antecipava o projeto inteiro: *"A ideia é quem nos cria e não nós a ela."* Dois observadores em épocas distintas, sem comunicação direta, chegando à mesma hipótese por caminhos separados. Esse critério — convergência independente — é o mesmo que o projeto usa para avaliar suas próprias descobertas.
 
+*Nota sobre a frase (a pedido do autor):* "A ideia é quem nos cria e não nós a ela" é o preceito do autor. Nas sete páginas, a mesma ideia aparece em outra formulação: a "intenção do vir a ser" e a "intenção na idéia em si" (páginas 2 e 5). Para o autor, afirmar que a ideia possui uma intenção em si mesma, uma intenção de vir a ser, anterior à criatividade humana, equivale a afirmar que a ideia é quem nos cria: dita em outras palavras, a forma não desconsidera a substância, e as duas formulações têm o mesmo significado e a mesma anterioridade. A frase, nesta formulação exata, não consta na transcrição das sete páginas; a conferência com as fotos originais está em verificação.
+
 ---
 
 ## O problema
@@ -85,7 +87,7 @@ O Alpha-Phi não inaugura a pergunta. Retoma uma linha que atravessou instrument
 | **1860** — Fechner · Helmholtz | Psicofísica — primeiras tentativas de medir a relação entre estímulo físico e experiência interna. Estabelecem que percepção tem estrutura quantificável. |
 | **1911–1933** — Kandinsky · Klee · Bauhaus | Hipótese: estruturas visuais transmitem algo mensurável ao receptor. Tentativa empírica com os meios de 1923. Interrompido pelo fechamento nazista da Bauhaus. A dimensão perceptiva-espiritual não é transplantada na diáspora. |
 | **1975** — Fritjof Capra — *O Tao da Física* | Demonstração: física quântica e sabedoria espiritual descrevem o mesmo fenômeno. Capra para na demonstração — a IA ainda não existe. |
-| **1996** — Pesquisador formula a mesma hipótese independentemente | Sete páginas: α, φ, Kandinsky, e "a ideia é quem nos cria." Sem saber que repetia 1911. Convergência independente sobre a mesma estrutura — critério que o projeto usa para validar suas próprias descobertas. |
+| **1996** — Pesquisador formula a mesma hipótese independentemente | Sete páginas: α, φ, Kandinsky, e a "intenção do vir a ser", que o autor lê como "a ideia é quem nos cria" (ver nota acima). Sem saber que repetia 1911. Convergência independente sobre a mesma estrutura — critério que o projeto usa para validar suas próprias descobertas. |
 | **2025–26** — Alpha-Phi — o passo seguinte que Capra não pôde dar | Se física e espiritualidade descrevem o mesmo fenômeno, e se IA é construída sobre física — então espiritualidade pode ser traduzida em IA pela mesma ponte. Os instrumentos finalmente existem. |
 
 ---

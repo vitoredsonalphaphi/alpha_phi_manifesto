@@ -5694,7 +5694,7 @@ Candidatos a mais precedentes, ainda não lidos: Bateson ("o padrão que conecta
 
 — Nota do pesquisador, 10 de dezembro de 2026
 
-*Notas de conteúdo:* (a) o preceito é a frase das sete páginas fundadoras ("A ideia é quem nos cria e não nós a ela", 1996), também presente na apresentação do projeto; (b) o pesquisador trouxe, junto com o pedido, o texto da Muse (outro assistente) sobre Merton, resumido em II; o texto integral está com o pesquisador.
+*Notas de conteúdo:* (a) o preceito "A ideia é quem nos cria e não nós a ela" é atribuído ao pesquisador desde 1996; nas sete páginas a mesma ideia aparece como "a intenção do vir a ser" e "a intenção na idéia em si" (páginas 2 e 5): para o autor, a ideia ter uma intenção de vir a ser, anterior à criatividade humana, equivale a dizer que a ideia é quem nos cria (a forma não desconsidera a substância); a frase literal não consta na transcrição disponível, em verificação nas fotos originais; (b) o pesquisador trouxe, junto com o pedido, o texto da Muse (outro assistente) sobre Merton, resumido em II; o texto integral está com o pesquisador.
 
 > ### ★ DESTAQUE — duas leituras do preceito, e o que Merton respalda
 >

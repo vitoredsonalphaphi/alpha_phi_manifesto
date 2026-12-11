@@ -29,6 +29,8 @@ A diferença entre Kandinsky e o Alpha-Phi não é intuição versus instrumenta
 
 Em 1996, o pesquisador Vitor Edson Delavi iniciou a estruturação das sete páginas, citando entre outros, sobre: estrutura fina (α), proporção áurea (φ), Kandinsky, e a frase que antecipava o projeto inteiro: *"A ideia é quem nos cria e não nós a ela."* Dois observadores em épocas distintas, sem comunicação direta, chegando à mesma hipótese por caminhos separados. Esse critério — convergência independente — é o mesmo que o projeto usa para avaliar suas próprias descobertas.
 
+*Nota sobre a frase (a pedido do autor):* "A ideia é quem nos cria e não nós a ela" é o preceito do autor. Nas sete páginas, a mesma ideia aparece em outra formulação: a "intenção do vir a ser" e a "intenção na idéia em si" (páginas 2 e 5). Para o autor, afirmar que a ideia possui uma intenção em si mesma, uma intenção de vir a ser, anterior à criatividade humana, equivale a afirmar que a ideia é quem nos cria: dita em outras palavras, a forma não desconsidera a substância, e as duas formulações têm o mesmo significado e a mesma anterioridade. A frase, nesta formulação exata, não consta na transcrição das sete páginas; a conferência com as fotos originais está em verificação.
+
 ---
 
 ## O problema
@@ -88,7 +90,7 @@ A consequência prática: o alinhamento não passa por regras, por constituiçõ
 | **1911–1933** — Kandinsky · Klee · Bauhaus | Hipótese: estruturas visuais transmitem algo mensurável ao receptor. Interrompido pelo fechamento nazista da Bauhaus. |
 | **1943–1964** — Norbert Wiener · cibernética · Conferências Macy | O propósito ganha forma técnica (a realimentação), e a mesma lei vale no animal, na máquina e na sociedade: uma das raízes da teoria dos sistemas, sobre a qual Capra e Morin construirão a visão sistêmica. Em 1960, Wiener adverte que o propósito posto na máquina deve ser o realmente desejado: uma das primeiras formulações do problema do alinhamento. A IA nasce em 1956 separada dessa raiz. |
 | **1975** — Fritjof Capra — *O Tao da Física* | Demonstração: física quântica e sabedoria espiritual descrevem o mesmo fenômeno. Capra para — a IA ainda não existe. |
-| **1996** — Pesquisador formula a mesma hipótese independentemente | Sete páginas (criação em 2018): α, φ, Kandinsky, e "a ideia é quem nos cria." Convergência independente sobre a mesma estrutura. |
+| **1996** — Pesquisador formula a mesma hipótese independentemente | Sete páginas (criação em 2018): α, φ, Kandinsky, e a "intenção do vir a ser", que o autor lê como "a ideia é quem nos cria" (ver nota acima). Convergência independente sobre a mesma estrutura. |
 | **2025–26** — Alpha-Phi | Se a física e a filosofia descrevem estruturas convergentes, e a IA é construída sobre física — então grandezas filosóficas, a ética em primeiro lugar, podem ser traduzidas em IA pela mesma ponte: da filosofia à ética, à estética, à geometria, à matemática e à técnica. Os instrumentos finalmente existem. |
 
 ---
