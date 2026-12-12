@@ -56,6 +56,7 @@ T2 (a ordem do instrumento de tradução e do repositório); T14 (fala cortada);
 1. Ler a Diretriz (seção 6) e **este arquivo**.
 2. Dizer em cinco linhas o estágio e a finalidade, **incluindo o eixo dual (seção 1)**, para o pesquisador conferir.
 3. Perguntar por onde retomar, **mantendo o eixo e as órbitas**; não abrir assunto novo sem a linha "como se liga ao eixo".
+4. **(12/12/2026) Quando voltar ao instrumento de tradução, a PRIMEIRA atividade é o item "O método antes dos textos"** (Agenda da Ponte, final do arquivo): escrever no papel a especificação do instrumento v0 (a mecânica, com o armazenamento de texto bruto e a captação), antes de escolher os 10 a 15 textos; o item está em stand-by por bifurcação para a frente dos precedentes (Wiener, cibernética, hipótese da guerra).
 
 ---
 *Florianópolis · 29 de novembro de 2026 · Sessão Good Morning*
