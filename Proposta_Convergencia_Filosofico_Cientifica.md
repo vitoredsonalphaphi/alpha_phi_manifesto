@@ -342,7 +342,7 @@ Um sistema em campo harmônico não pode, por definição, otimizar contra aquil
 **A posição de Capra na linhagem e o que vem depois:**  
 O caminho de Capra: Física Quântica → Espiritualidade. A direção é da precisão científica em direção à validação das tradições místicas.
 
-O caminho do Alpha-Phi: Filosofia → Estética → Geometria → Matemática → IA. A direção é inversa — parte das grandezas filosóficas que o trabalho de Capra correlaciona com a física, e as traduz progressivamente até a linguagem técnica que a inteligência artificial efetivamente processa.
+O caminho do Alpha-Phi: Filosofia → Ética → Estética → Geometria → Matemática → IA. A direção é inversa — parte das grandezas filosóficas que o trabalho de Capra correlaciona com a física, e as traduz progressivamente até a linguagem técnica que a inteligência artificial efetivamente processa.
 
 Não é uma contradição com Capra — é uma extensão. Capra estabeleceu a equivalência Física↔Espiritualidade. O Alpha-Phi usa essa equivalência como ponto de partida para dar o passo seguinte: Filosofia↔IA, pela mesma ponte física.
 

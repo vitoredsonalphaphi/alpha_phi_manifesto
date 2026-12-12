@@ -307,7 +307,7 @@ Isso é o Alpha-Phi aplicado ao próprio método: α (o entrópico, o que vem pr
 | Caminho | Direção |
 |---|---|
 | Capra (1975) | Física Quântica → Espiritualidade |
-| Alpha-Phi (2025–26) | Filosofia → Estética → Geometria → Matemática → IA |
+| Alpha-Phi (2025–26) | Filosofia → Ética → Estética → Geometria → Matemática → IA |
 
 Não é uma contradição com Capra — é uma extensão. Capra estabeleceu a equivalência Física↔Espiritualidade. O Alpha-Phi usa essa equivalência como ponto de partida para dar o passo seguinte: Filosofia↔IA, pela mesma ponte física.
 
