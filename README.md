@@ -46,6 +46,8 @@ O Alpha-Phi propõe que sim. E que essa âncora não está no comportamento — 
 
 O problema não é novo: em 1960, Norbert Wiener, fundador da cibernética, já advertia que é preciso ter certeza de que o propósito posto na máquina é o que realmente desejamos. Na raiz sistêmica, a ética estava dentro da técnica; o desenvolvimento que dominou a IA nasceu separado dela.
 
+A cibernética nasceu de uma conversa entre campos. Norbert Wiener, matemático com formação em filosofia e lógica, trouxe o controle e a comunicação por realimentação e, desde o início, a pergunta pelo propósito posto na máquina e por quem responde por ele. Warren McCulloch, médico e psiquiatra com formação em filosofia e psicologia, que na juventude trabalhou com estética experimental (segundo o próprio McCulloch), trouxe o cérebro e o neurônio lógico (McCulloch e Pitts, 1943) e presidiu as Conferências Macy (1946–1953), onde o campo se formou. Na leitura do autor, essa mesa reunia, em origem, as duas tradições que a história depois separou em departamentos: a ética e a forma. O Alpha-Phi propõe reuni-las como método: a estética como estrutura de tradução da ética.
+
 ---
 
 ## A solução proposta
