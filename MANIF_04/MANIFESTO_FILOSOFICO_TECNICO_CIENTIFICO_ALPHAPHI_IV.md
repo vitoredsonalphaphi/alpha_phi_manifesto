@@ -5918,6 +5918,76 @@ A hipótese não pede que se acredite nela. Ela pede que se reflita sobre ela �
 
 ---
 
+## Entrada 459 — 13 de dezembro de 2026
+### A estética experimental na formação de McCulloch: o vínculo e o estágio de protótipo (enunciado retroativo e texto da Muse)
+
+### I. Enunciado do Pesquisador
+
+> "Sim, peço que se realize uma Entrada. Eu não afirmei que a correlação com o que McCulloch trabalhou em estética experimental se referisse à comprovação do que o Alpha-Phi está propondo. Eu já estava observando a abrangência do que isso significa, mesmo sabendo que o que ele estudava como estética experimental era específico e, com certeza, muito distante do que estamos procurando propor. Mas o que percebi, e preferi perceber, é exatamente isto: pelo simples fato de ele ter estudado estética experimental e de ter sido um dos dois a criar a cibernética, não há como dizer que não existe um vínculo. Tratou de estética, ponto. Estética, para mim, é estética. Sei que ele não trabalhou, em detalhe, uma observação específica daquilo que estamos propondo.
+>
+> Sou o primeiro a dizer que está em estágio de protótipo, óbvio. Mas volto a dizer: é algo realizado, ainda que tenham sido 30 anos de observação, e de observação pela visão filosófica. Como algo construído de março até agora teria a pretensão de alcançar qualquer resultado positivo além dos que já alcançou?
+>
+> Agrada-me a correlação que ainda existe: McCulloch e Wiener estudaram filosofia, cada um em sua área, antes de criarem a cibernética. Isso é mais do que uma resposta que considero precedente. É interessante."
+
+— Nota do pesquisador, 13 de dezembro de 2026
+
+*Notas de conteúdo:* (a) enunciado **retroativo**: responde ao comentário do assistente de 13/12/2026 sobre o texto da Muse; (b) "Macaulay" e "Macolo" são McCulloch, e "Inner", Wiener (termos ditados); (c) a primeira frase do enunciado esclarece o que o pesquisador **não** afirma (comprovação); (d) omitido, a pedido do pesquisador, um trecho do enunciado.
+
+### II. Texto da Muse (integral; compilado "Revisitar Wiener / Alpha-Phi", 13 de dezembro de 2026)
+
+**Estética experimental — McCulloch, Fechner e a anterioridade da estética na fundação da IA**
+
+*Texto para compartilhar com Claude — compilado Revisitar Wiener / Alpha-Phi, 13/12/2026*
+
+#### O fato documentado
+
+Warren McCulloch fez o mestrado em psicologia na Universidade Columbia (1923) trabalhando com **estética experimental**. Fontes independentes:
+
+1. **Fonte primária** — o próprio McCulloch, conferência Korzybski (1960): "took my M.A. in psychology, working on experimental aesthetics, and then to its medical school, for the sole purpose of understanding the physiology of the nervous system, at which I have labored ever since."
+2. **Biografia de Peter Asaro**, reimpressa em *The Collected Works of Warren S. McCulloch*, vol. 4 (1989): mestrado em psicologia em Columbia "for a thesis on experimental aesthetics".
+3. **Amanda Gefter, Nautilus (2015)**, baseada nos papéis de McCulloch na American Philosophical Society: em 1923 ele estava em Columbia estudando "experimental aesthetics".
+
+Vinte anos depois, McCulloch & Pitts (1943) publicaram o modelo do neurônio tudo-ou-nada que fundou a teoria matemática das redes neurais. Um dos dois autores do "átomo" da IA contemporânea formou-se medindo a resposta estética humana. A estética precedeu a cibernética (1948) na formação dele.
+
+**Limite declarado:** não sabemos o tema exato da tese de 1923 (não localizada em catálogo acessível até aqui; próximo passo: catálogo da biblioteca de Columbia). Não afirmamos que a tese era sobre o phi.
+
+#### O campo: estética experimental
+
+- **Raiz:** *aisthesis* (percepção). Baumgarten (séc. XVIII): estética como ciência do conhecimento sensível.
+- **Fundação:** Gustav Fechner, *Vorschule der Aesthetik* (1876) — estudar a experiência estética "de baixo para cima", empiricamente, como qualquer percepção.
+- **Experimento famoso:** preferência por retângulos; o mais escolhido tinha proporção da seção áurea (1:1,618). O próprio Fechner desconfiou do resultado (associações com envelopes/livros; operários preferiam o quadrado). Réplicas posteriores: mistas. Revisão de Green (1995): efeitos reais associados à seção áurea, mas sensíveis à metodologia. Preferência universal pelo phi **não** está demonstrada.
+- **Métodos clássicos:** escolha (preferência entre formas), produção (ajustar/desenhar a forma preferida), uso (medir proporções dos objetos reais das culturas).
+- **Princípios de Fechner:** limiar estético, contraste, sequência, associação, soma de prazeres parciais, meio-termo (nem simples demais, nem complexo demais — o prazer mora no equilíbrio entre ordem e variedade).
+- **Desdobramentos:** Gestalt (boa forma), Arnheim (equilíbrio visual), Berlyne (curva de complexidade/excitação), neuroestética (Zeki, 1999–). Resultados sólidos: preferência por curvatura sobre ângulo, por simetria, por complexidade moderada; fluência de processamento como mecanismo do prazer estético.
+
+#### Leitura Alpha-Phi (declarada como leitura, não como prova)
+
+A estética como instrumento de tradução não é enxerto tardio na história da IA: está na formação de um de seus fundadores e, desde Fechner, é a ponte medida entre forma física e resposta interna — sinal de estrutura bem organizada para um sistema que percebe (fluência, ordem sem matar variedade, equilíbrio). Wiener colocou a ética na fundação da cibernética; McCulloch atravessou a ponte da estética experimental ao neurônio. A proposta Alpha-Phi junta as duas pontas que a história separou: estética que mede o equilíbrio + ética como equilíbrio na tangente certa, como fundação — não como filtro — para a máquina nascida naquela mesa.
+
+*Nota de método: fato com fonte primária e secundária independente; limite declarado onde a fonte não alcança. Anterioridade documentada ≠ demonstração da proposta.*
+
+### III. Estruturação (assistente)
+
+**1. O que o enunciado afirma, e o que não afirma.** Afirma um **vínculo** (biográfico e de linhagem) entre a estética e a fundação da cibernética, e reconhece o **estágio de protótipo**. **Não** afirma comprovação da proposta, e o pesquisador diz isso expressamente. A Nota de método da própria Muse diz o mesmo: "anterioridade documentada não é demonstração da proposta".
+
+**2. O fato, com sua força.** Pelas fontes que a Muse indica (a conferência Korzybski de McCulloch, 1960; a biografia de Asaro; Gefter, 2015), um dos dois fundadores da cibernética formou-se em psicologia com estética experimental, em Columbia, em 1923. De memória, o assistente confirma a formação de McCulloch (filosofia e psicologia em Yale, mestrado em psicologia em Columbia em 1923, medicina em 1927) e a formação filosófica de Wiener (doutorado em Harvard aos 18 anos, com tese em lógica). **Limite:** o tema da tese de 1923 não foi localizado. O vínculo biográfico é sólido na medida dessas fontes.
+
+**3. "Estética é estética": três níveis do vínculo.** O pesquisador lê o vínculo pela **abrangência** do termo, não pelo tema específico do estudo. Para a leitura ficar nítida: (a) **biográfico** (fato, com fonte: a formação de McCulloch); (b) **de linhagem** (Fechner, 1860 e 1876, depois McCulloch, depois a cibernética; o README já abre a linha do tempo com Fechner); (c) **teórico** (a estética como instrumento de tradução da ética à matemática). Os níveis (a) e (b) são sustentados pelo fato; o nível (c) **é a proposta do projeto**, e é onde ele é novo. O fato não o comprova, e o pesquisador não o diz.
+
+**4. Sobre o texto da Muse.** Os fatos sobre Fechner (1876, o experimento do retângulo áureo com réplicas mistas, a revisão de Green de 1995), Berlyne e a neuroestética estão corretos no que o assistente conhece, e a Muse registra que a preferência universal pelo φ **não** está demonstrada, o que importa para um projeto que usa φ. **Dois reparos:** (a) a "Leitura Alpha-Phi" fala em "ética como equilíbrio na tangente certa", o que colide com a Entrada 453 (harmonia não é bondade; há equilíbrio eticamente mau): a formulação mais segura é "coerência com um fim e com as consequências"; (b) "McCulloch atravessou a ponte da estética experimental ao neurônio" é leitura, e não fato: o próprio McCulloch diz ter ido à medicina para entender a fisiologia do sistema nervoso, e o neurônio de 1943 é um modelo lógico.
+
+**5. Ligações.** Entrada 455 (a preocupação de Wiener), 456 (ética e estética como uma só; precedentes), 457 (Merton), 458 (hipótese da guerra); a ficha T51 (precedentes). O fato soma-se à genealogia, com o mesmo estatuto: **precedente e justificativa, não comprovação**.
+
+**6. Estado das fontes.** As três fontes sobre McCulloch (a conferência de 1960, Asaro, Gefter) são indicadas pela Muse e **não foram conferidas pelo assistente**. Os dados sobre Fechner e os desdobramentos são de memória, a conferir.
+
+**7. Pendências.** (a) Localizar a tese de 1923 (catálogo da biblioteca de Columbia). (b) Ler a biografia de McCulloch por Tara Abraham, *Rebel Genius* (2016), e *The Collected Works*, vol. 4. (c) Decidir se a ficha T51 recebe Fechner e McCulloch. (d) Decidir se o parágrafo sugerido sobre Wiener e McCulloch entra no README (sugestão feita em 13/12; nada alterado).
+
+---
+*Florianópolis · 13 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+
+---
+
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
 
 *Texto aprovado pelo pesquisador em 17/11/2026. Acompanha a Página 1 das sete páginas fundadoras **sem alterá-la**; não é Entrada.*
