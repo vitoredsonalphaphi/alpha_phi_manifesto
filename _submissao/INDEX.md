@@ -17,7 +17,7 @@
 | `abrir PRINCIPIA` | Abstract + estrutura para revista Principia UFSC | `_submissao/Principia_artigo.md` |
 | `abrir OBJETIVO_PRINCIPIA` | Entrada 37 do Journal — material completo para o artigo Principia | `RESEARCH_JOURNAL.md` → Entrada 37 |
 | `abrir ARXIV` | Draft artigo arXiv (já existe) | `paper_arxiv_draft.md` |
-| `abrir ARXIV_EN` | Abstract inglês + carta endorser + post X | `AlphaPhi_arXiv_PDO.md` |
+| `abrir ARXIV_EN` | Abstract inglês + carta endorser + post X | `AlphaPhi_arXiv_PDO.md — abstract inglês + carta endorser + post X` *(o nome real do arquivo na raiz inclui o texto depois do travessão; criado em 01/04/2026)* |
 | `abrir MANIFESTO PDF` | Manifesto completo em PDF | `MANIFESTO_ALPHAPHI_COMPLETO.pdf` |
 | `abrir JOURNAL PDF` | Research Journal completo em PDF | `RESEARCH_JOURNAL_COMPLETO.pdf` |
 | `abrir ANTERIORIDADE PDF` | Documento de anterioridade 2019–2025 | `Anterioridade_AlphaPhi_2019_2025.pdf` |
