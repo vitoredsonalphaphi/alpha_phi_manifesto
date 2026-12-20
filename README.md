@@ -7,7 +7,7 @@
 **→ Acesso direto aos quatro Manifestos:**
 [Volume I](MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI.md) · [Volume II](MANIF_02_COMPILADO.md) · [Volume III](https://github.com/vitoredsonalphaphi/alpha_phi_manifesto/blob/claude/good-morning-N6f3S/MANIF_03/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_III.md) · [Volume IV — ativo](https://github.com/vitoredsonalphaphi/alpha_phi_manifesto/blob/claude/good-morning-N6f3S/MANIF_04/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_IV.md) · [Índice completo](MANIFESTOS_ACESSO.md)
 
-**Contato:** vitoredsondelavi44@gmail.com
+**Contato:** vitoredsondelavi44 arroba gmail ponto com
 
 ---
 
