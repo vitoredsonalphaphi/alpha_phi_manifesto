@@ -381,3 +381,15 @@ Nasceram da tela. O código foi o substrato que encontraram depois.
 
 *Transcrição realizada em 21 de abril de 2026.*
 *github.com/vitoredsonalphaphi/alpha_phi_manifesto*
+
+---
+
+## Nota de correção (21 de dezembro de 2026)
+
+Acrescentada a pedido do autor. Nenhuma palavra da transcrição acima foi alterada.
+
+Na Página 5 (linhas 268 a 270 desta transcrição), o trecho "a modernidade não existirá, a humanidade não existirá, se não houver a arte, a única que possui condições de nós lembrar, que somos humanos" é, segundo o autor, no manuscrito original: "a modernidade não existirá se não houver humanidade, a humanidade não existirá se não houver arte, a única que possui condições de nós lembrar, que somos humanos".
+
+A correção é indicação do autor, de 21/12/2026. As fotos originais não foram reconferidas nesta data. A transcrição acima permanece como foi feita em 21 de abril de 2026.
+
+*Vitor Edson Delavi · Claude · Florianópolis · 21 de dezembro de 2026*
