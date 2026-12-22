@@ -1,12 +1,12 @@
 # Organograma da Ponte [f ○ c] — arquivo de dados (fonte). A imagem é gerada por gerar_organograma.py.
-# Rascunho v0 · 10/10/2026 · v1 em 30/10/2026 (ramos 7 e 8) · aguarda revisão do pesquisador.
+# Rascunho v0 · 10/10/2026 · v1 em 30/10/2026 (ramos 7 e 8) · v1.1 em 22/12/2026 (ramo 7: posição e movimento; topográfico da semântica) · aguarda revisão do pesquisador.
 # Status permitidos: demonstrado · em_uso · reauditar · parcial · hipotese · nao_demonstrado · refutado · aberto
 # Forma (triangulação): mediador · terceira_via · dialetica · ciclo
 meta:
   titulo: "A Ponte [f ○ c]"
   subtitulo: "Tradutibilidade: ética → estética <> geometria → matemática → IA"
-  versao: "v1 (rascunho)"
-  data: "2026-10-31"
+  versao: "v1.1 (rascunho)"
+  data: "2026-12-22"
 nos:
   - {id: raiz, titulo: "A Ponte [f ○ c]  (nome: \"ponto e asterisco\", grafia a confirmar)", status: hipotese, nota: "f = filosofia (origem), c = ciência, com a IA dentro de c. <> = convergência/ligação com tradução nos dois sentidos. Plano de Pesquisa v0.1."}
 
@@ -78,6 +78,9 @@ nos:
   - {id: t_p3, pai: t_pecas, titulo: "Laplace: o centro legítimo é a média de toda a superfície", status: hipotese, fonte: "E356–358"}
   - {id: t_p4, pai: t_pecas, titulo: "A semântica como geometria (trigonometria, análise, cálculo)", status: aberto, fonte: "Ponte, agenda ***", nota: "A estudar em detalhe."}
   - {id: t_p5, pai: t_pecas, titulo: "A aproximação gradativa: gradativo na formação, decisivo na resolução", status: hipotese, fonte: "Ponte, agenda ***", nota: "A gradação da força do atrator falhou (Etapa SA); a do cultivo do campo funcionou."}
+  - {id: t_p6, pai: t_pecas, titulo: "Posição e movimento: a semântica (proximidade) e a triangulação (movimento do significado) como duas camadas, acopladas à esfera na expressão e na recepção", status: hipotese, fonte: "E463 a E465", nota: "Analogia de grau 1. Só a triangulação foi testada (E406); o elo com a esfera não tem teste."}
+  - {id: t_topo, pai: t_pecas, titulo: "O topográfico da semântica: instrumento paralelo para observar o espaço dos significados (posição e, depois, a trajetória do texto)", status: hipotese, fonte: "E466; instrumentos/FICHA_Topografico_da_Semantica.md", nota: "Proposta (22/12/2026). Não é o Scanner Topográfico AP, que lê sinal e é canônico. Nada construído nem testado."}
+  - {id: t_topo_t, pai: t_topo, titulo: "Teste: as frases de uma triangulação ocupam regiões ou direções próprias da esfera? (sorteios de controle, mais de um modelo de vetores)", status: aberto, fonte: "nota aditiva à E465", nota: "Não executado; critério de êxito e de falha a escrever antes."}
 
   - {id: regua, pai: raiz, titulo: "8. A régua própria da Rede AP (24/10/2026)", status: em_uso}
   - {id: r_din, pai: regua, titulo: "A dinâmica do campo como prioridade: toda adaptação é segundo estágio", status: em_uso, fonte: "E370"}
