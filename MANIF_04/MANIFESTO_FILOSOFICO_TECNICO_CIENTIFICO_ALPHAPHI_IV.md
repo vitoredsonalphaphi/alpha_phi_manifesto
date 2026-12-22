@@ -6303,6 +6303,26 @@ A estética como instrumento de tradução não é enxerto tardio na história d
 
 ---
 
+### Nota aditiva à Entrada 465 — 22 de dezembro de 2026
+
+*Acrescentada a pedido do pesquisador, depois de ele perguntar se existe um teste para a possibilidade de a camada da triangulação ser uma extensão da forma esférica da semântica (outra "frequência" de significado). Nada acima foi alterado. Proposta do assistente, ainda não decisão.*
+
+**Segundo teste possível.** O item 5 da Entrada compara a medida de posição com a de movimento. Este outro pergunta se a triangulação está **inscrita na forma** da semântica.
+
+1. **Material:** os mesmos textos da Entrada 406 (Aristóteles, *Ética a Nicômaco*, II, 6, e o controle descritivo).
+2. **Procedimento:** transformar cada frase em vetor, normalizado (a esfera), e verificar se as frases que entram em triângulos ocupam regiões ou direções características, em vez de se espalharem ao acaso.
+3. **Controle e hipótese nula:** sortear muitas vezes conjuntos de frases do mesmo tamanho (como o embaralhamento da Entrada 406) e comparar a organização observada com a dos sorteios.
+4. **Critério escrito antes:** o que contaria como confirmação (por exemplo, as frases de uma mesma triangulação mais próximas entre si, ou numa direção comum, do que a maioria dos sorteios) e o que contaria como falha (indistinguível dos sorteios).
+5. **Mais de um modelo de vetores**, para não depender das peculiaridades de um só.
+
+**Limites.**
+- A amostra é pequena (27 frases, 9 delas em triângulos, na Entrada 406), com baixo poder.
+- A anisotropia dos vetores (de memória, a conferir) pode produzir "regiões" sem relação com a triangulação; o controle por sorteio deve cobrir isso.
+- Um resultado positivo mostraria **uma relação entre as camadas**, e não que a triangulação seja "outra frequência" de significado: isso seria interpretação, num degrau acima do teste.
+- Não foi rodado; nenhum número novo. No estágio atual (refinar o instrumento antes de rodar testes numéricos), a decisão pendente é só se entra na agenda da Ponte.
+
+---
+
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
 
 *Texto aprovado pelo pesquisador em 17/11/2026. Acompanha a Página 1 das sete páginas fundadoras **sem alterá-la**; não é Entrada.*
