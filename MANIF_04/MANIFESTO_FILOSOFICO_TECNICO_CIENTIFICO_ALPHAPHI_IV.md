@@ -6360,6 +6360,52 @@ A estética como instrumento de tradução não é enxerto tardio na história d
 
 ---
 
+## Entrada 467 — 22 de dezembro de 2026
+### O organograma como esquema funcional: da ficha com entrada, saída e teto à pré-mecanização, na esfera
+
+*Fonte: conversa de voz de 22/12/2026, transcrita por reconhecimento de fala; enunciados revistos só na forma, a conferir pelo pesquisador. Continua as Entradas 463 a 466. O levantamento de ferramentas é preliminar, de fontes secundárias.*
+
+### I. Enunciado do Pesquisador
+
+> "Como foi construído o scanner topográfico? Eu tive a ideia, sugeri para você, detalhei, e você foi lá e fez. Depois que a esfera topográfica surgiu, eu tive a ideia, sugeri, detalhei, e você migrou o scanner topográfico para a esfera."
+
+> "Se o organograma se refere ao registro de várias fases, inclusive da distribuição da mecânica do próprio instrumento, é como se já estivéssemos estipulando determinados aspectos, determinados detalhes de cada ferramenta, de cada mecânica do instrumento de tradução. E talvez já estejamos estipulando os seus âmbitos na esfera e a maneira como se correlacionam. Mas ainda não temos a maneira de fazer isso, porque estamos ambos tateando no escuro. Estamos indo em rumo, mas já é alguma coisa. Então penso que, se houvesse uma ferramenta referente ao organograma propriamente dito, a ponto de perceber intuitivamente aonde queremos chegar, talvez até por um prompt, e por isso citei o topográfico, se construiria uma objetividade, e, através dessa objetividade e do que já existe de registro no organograma, o programa poderia construir o movimento de como fazer cada parte do organograma se interconectar e operacionalizar. Ou seja, transformar o organograma na função e na mecânica propriamente dita do processamento de tradução."
+
+> "É vago, é abstrato: não sabemos como queremos construir esse instrumento, nem eu nem você. Por exemplo, as IAs geradoras de vídeo recebem apenas um prompt, e têm todo o instrumento de saber como montar as cenas, a distribuição, a mecânica de como vai funcionar cada personagem, o ambiente, a luz, as falas, e operacionalizam isso. Não deixam uma pedra falando enquanto o personagem deveria estar falando, não deixam uma flor voando no lugar do passarinho e o passarinho nadando no lugar do peixe. Elas já têm uma pré-função estipulada para saber como fazer cada movimento e cada especificação. Deveria haver algo assim para organizar os organogramas e operacionalizá-los para cada função. É pedir demais, na verdade."
+
+> "Há ferramentas, principalmente financeiras, como o aplicativo do Pix: quando você vai gastando, ele vai registrando onde gastou. É quase uma mecânica como essa, só que, no sentido do organograma, para a função que as fichas do organograma se predispõem. De acordo com cada fase de saturação, entre aspas, elas sabem qual é o próximo nível para onde migrar, conforme cada teto, por exemplo, de cada pasta. É uma pré-mecanização. Mas não é a planilha: é o organograma na esfera."
+
+— Nota do pesquisador, 22 de dezembro de 2026
+
+*Notas de conteúdo:* "marca de dados", na fala do pedido de registro, ficou ambígua; a Entrada vai marcada como hipótese.
+
+### II. Estruturação
+
+**1. A hipótese, em síntese fiel.** O organograma deixaria de ser um desenho do estado e passaria a ser o **esquema funcional** do instrumento de tradução: cada ficha carregaria a sua regra (o que recebe, até onde vai, para onde passa quando atinge o seu teto), e uma ferramenta, guiada por um objetivo escrito em prompt, montaria como as peças se interconectam e operam, **no organograma da esfera**.
+
+**2. O método do scanner, que a hipótese repete.** O Registro do Scanner α-φ (13/06/2026) mostra o caminho: uma observação fundadora do pesquisador (a pré-função que observa antes de agir), a matemática do assistente aplicada em fases de refinamento, a nomeação, e a clarificação do domínio certo por exclusão (a semântica de pesos não é frequência). A Agenda da Ponte de 12/12/2026 diz o mesmo do instrumento de tradução: a mecânica antes dos textos. A diferença, que o pesquisador marca, é que aqui **ainda não se sabe como construir**.
+
+**3. O que o organograma já tem e o que falta.**
+- Já tem: as peças e as ligações (organograma da Ponte, v1.1, 71 nós; organograma da esfera v2, seis cascas de 33.059 pontos, 107 nós, com a regra de posição: casca = camada, longitude = pilar, latitude = estágio); as fichas de instrumentos, que já trazem entradas, saídas e critério de falha (`Ponte/instrumentos/`); o revezamento entre cinco cascas do artefato Cinco Esferas.
+- Falta: o organograma hoje é **leitura do estado, e não função** (a própria regra do organograma diz que nenhum valor é calculado). Falta dizer, para cada nó, o que recebe, o que entrega, o **teto** e o **destino**.
+
+**4. As analogias, com o grau de cada uma.**
+- *Geradores de vídeo:* funcionam porque aprenderam, com muitos exemplos, o que cada coisa faz. Aqui não existe um gerador treinado para isso; o comportamento de cada peça teria de ser escrito, peça por peça (raciocínio do assistente).
+- *Teto e migração* (planilha, Pix): é o mecanismo de capacidade e passagem. Nas redes de Petri, um lugar tem capacidade e uma transição que a ultrapassaria é desativada; a passagem para o nível seguinte exige uma ligação definida ([Petri Nets, FAQ da Universidade de Bielefeld](https://www.techfak.uni-bielefeld.de/~mchen/BioPNML/Intro/pnfaq.html); [referência da Universidade Humboldt](https://www2.informatik.hu-berlin.de/lehrstuhle/automaten/ina/node22.html)). Máquinas de estados e diagramas de estados (Harel) são o parente computacional (de memória, não pesquisado).
+- *Ferramentas de nós:* editores em que cada nó tem entradas e saídas e o diagrama executa como fluxo (ComfyUI, n8n, Flowise; LangGraph em código; Node-RED). Em todas, **cada nó precisa de função definida por alguém**; nenhuma sabe sozinha o que o organograma significa ([IBM, o que é o LangFlow](https://www.ibm.com/think/topics/langflow); [comparação Flowise, n8n e LangGraph](https://dev.to/jovan_chan_9500711396d4e6/flowise-vs-n8n-vs-langgraph-2026-5cnb)). Busca preliminar; não verifiquei a fundo se alguma serve.
+
+**5. Limites.** Hipótese de grau 1; abstrata, como o próprio pesquisador diz. O desenho não vira lei por operar: o organograma continua leitura do estado, e o pesquisador decide status e estrutura. Estágio atual: refinar o instrumento antes de instrumentalizar; esta Entrada não constrói nem testa nada, e não altera nenhum canônico (Scanner AP, ECO BEEP 880, campo esférico da Rede AP).
+
+**6. Primeiro experimento, no papel (proposta do assistente, não decisão).** De baixo para cima, com **uma peça só**: escolher a mais madura, escrever a sua ficha com entrada, saída, teto e destino, e ver se ela opera sozinha antes de ligar a segunda. Qual peça: o pesquisador decide.
+
+**7. Pendências.** Conferir o enunciado (veio de fala transcrita); escolher a primeira peça; decidir se o levantamento de ferramentas se aprofunda; decidir se isto entra na agenda da Ponte e na Agenda Geral.
+
+---
+*Florianópolis · 22 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+
+---
+
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
 
 *Texto aprovado pelo pesquisador em 17/11/2026. Acompanha a Página 1 das sete páginas fundadoras **sem alterá-la**; não é Entrada.*
