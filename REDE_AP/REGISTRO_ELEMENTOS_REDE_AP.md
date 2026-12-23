@@ -211,3 +211,34 @@ Cada elemento com **o que deve fazer**, **o teste da própria grade (sem rede e 
 
 ---
 *Florianópolis · 22 de outubro de 2026 · Rede AP · Vitor Edson Delavi · Claude*
+
+---
+
+## Parte VI — Peças posteriores a 22/10/2026 (acrescentadas em 23/12/2026, a pedido do pesquisador)
+
+**O que é:** o registro de elementos parou em 22/10/2026. As peças abaixo vieram depois (novembro e dezembro), estão descritas nas Entradas indicadas do Manifesto 04, e **nenhuma foi testada dentro da Rede AP**. Os status são **propostos, cogitados ou instrumentos**; a leitura de cada uma é a do registro, de grau 1. Só adição: nada acima foi alterado.
+
+| # | Elemento | Origem | Status |
+|---|---|---|---|
+| P07 | A ética como mecânica (a abstenção contrai, a atitude expande em cinco estágios) | Entrada 412 | PROPOSTO (analogia de grau 1) |
+| P08 | O repositório do consenso como referência consultada (não é o atrator) | Entradas 424 e 437 | PROPOSTO, em revisão |
+| P09 | O norte ético como afinidade com a coerência ética, e o rotulador como parâmetro | Entradas 433 e 437 | PROPOSTO |
+| P10 | A membrana dual azul e vermelha, que alterna de posição pelo resultado da classificação | Entradas 439 e 441 | PROPOSTO |
+| P11 | O batedor ético: a pré-função na entrada, com a seleção no início do processamento | Entrada 440 (fichas T35 e T36) | PROPOSTO |
+| P12 | O previsor retrocausal, lido como consulta a um prior | Entradas 429 e 440 | PROPOSTO (interpretação) |
+| P13 | Os dois sentidos do previsor: o neurônio busca uma pré-observação, e o previsor vem do atrator | Entradas 440 e 470 | COGITADO, não estabelecido |
+| P14 | O α dinâmico como regulador ligado ao que o eco mede (a parte dinâmica de P01), no molde do agente do ECO BEEP | Entradas 469 e 470 | PROPOSTO, hipótese a considerar |
+| P15 | A coerência por casca como medida (já existe em `sepstro`, Grade v2) e, como hipótese, um regulador por casca | Entradas 469 e 470 | MEDIDA existente; regulador PROPOSTO |
+| P16 | As cinco esferas em revezamento, como forma comum de emissão e recepção | Entrada 463 | PROPOSTO |
+| P17 | Duas camadas: a semântica como posição e a triangulação como movimento | Entradas 464 e 465 | PROPOSTO |
+| P18 | O topográfico da semântica, como instrumento paralelo | Entrada 466 | INSTRUMENTO |
+| P19 | O organograma como esquema funcional (entrada, saída, teto e destino) | Entrada 467 | INSTRUMENTO |
+| P20 | O Phantom como sinal portador, para a Rede AP (a ideia lembrada pelo pesquisador em 23/12/2026) | Entrada 401 (descartado como portador do índice); E11 (como fundo, testado negativo) | HIPÓTESE do pesquisador; **sem registro encontrado para a Rede AP**, a conferir |
+| P21 | A reprojeção como expansão da borda: o limite detectado, a esfera cresce e o α ancora a condição de expansão | E10 (regra de resolução e gatilho, canônico); Etapa RP; agenda da Rede AP; Entradas 45 e 46 do Research Journal | LIGAÇÃO PROPOSTA (hipótese); a ferramenta existe e foi testada (preserva o formado, sem ganho de memória) |
+
+**Nota (23/12/2026):** ancorar e regular, no α, **podem ser a mesma função com outro nome**: o item P01 já os junta ("função de âncora: regulação de conjunto"), e em maio de 2026 o ancoramento vem antes da expansão e a sustenta (Research Journal, Entradas 45 e 46). A diferença a manter visível: em abril o α era **variável** (a coerência escalava as ativações) e em maio passou a **constante invariante**. É interpretação, a confirmar.
+
+**O circuito original** ("o eco mede, o α regula, a rede processa", Journal, Entrada 8, abril de 2026), na Rede AP: o previsor mede; o α ancora de duas formas passivas (o fundo do campo, E06, e o centro como média, `centro_alfa`); a rede processa (campo cultivado, memória de Hebb). **Falta** o α atuando como regulador ligado ao que o eco mede (P01, parte dinâmica; P14).
+
+---
+*Florianópolis · 23 de dezembro de 2026 · Rede AP · Vitor Edson Delavi · Claude*
