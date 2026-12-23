@@ -6535,6 +6535,64 @@ A estética como instrumento de tradução não é enxerto tardio na história d
 
 ---
 
+## Entrada 470 — 23 de dezembro de 2026
+### O previsor nos dois sentidos (o do neurônio e o do atrator): o que há na literatura e o que há de parecido na mecanização do ECO BEEP 880
+
+*Fonte: mensagens do pesquisador de 23/12/2026 (voz e texto); enunciados revistos só na forma, a conferir pelo pesquisador. A literatura é de memória, com duas referências conferidas agora (Rao e Ballard, 1999; Arditi e outros, 2024). A leitura do ECO BEEP 880 e da Grade Esférica v2 é de código e de registro, só da mecanização; nada foi executado, e nada foi rodado na Rede AP.*
+
+### I. Enunciado do Pesquisador
+
+> "Foi visto em algum momento aplicar a mesma lógica do ECO BEEP nos neurônios?"
+
+> "Eu estava lembrando de duas coisas. Sobre o movimento do previsor: o previsor em cada um dos neurônios, é isso? Ou algo parecido, mas que faz uma convergência entre o previsor que vem, que é ferramenta do atrator, do campo do atrator, e o previsor do neurônio. Lembro que não foi estabelecido, mas foi cogitado e ficou registrado em entrada, sobre dois sentidos: um em que o próprio neurônio busca uma informação, uma pré-observação, para saber do seu processamento; e o previsor, que também faz isso, mas de forma retrocausal, no sentido do atrator para os neurônios que estão para ser processados."
+
+> "Comente sobre isso: você falou que já existe algo na literatura nesse sentido, que já tem uma função que faz algo assim, ou parecido. E comente também se essa mecânica tem alguma coisa similar no ECO BEEP 880, independentemente da questão do áudio. Verifique apenas a mecanização, mesmo sabendo que os dados de semântica não são frequência."
+
+> "Por banda, no ECO BEEP, seria como cogitar por casca na Rede AP?"
+
+> "Unidades por escala ou coerência por grupo: elas já têm essa propriedade na Rede AP?"
+
+> "Faça a entrada dessa verificação, dessa correlação: o meu enunciado, a minha especulação e a sua estruturação, com essas explicações."
+
+— Nota do pesquisador, 23 de dezembro de 2026
+
+*Notas de conteúdo:* "por banda na convencional" foi lido como "por banda no ECO BEEP", e "na P" como "na AP" (termos ditados).
+
+### II. Estruturação
+
+**1. Onde os dois sentidos estão registrados.** Na Entrada 440 (25/11/2026): o previsor, no neurônio, prevê por antecipação o campo de que vai se valer; e fica em aberto se o atrator e o previsor, por retrocausalidade, também definem o início do processamento. A estruturação da 440 pede distinguir o atrator (o mecanismo), o previsor (que consulta o repositório) e a pré-função (a classificação na entrada). A retrocausalidade é lida como consulta a um prior (Entrada 429). Do lado do neurônio, o registro da Rede AP tem o previsor (E18), o batedor (E19) e a estrutura de êxito no neurônio (E24, só proposta).
+
+**2. Os dois sentidos, em síntese.** (a) O **neurônio busca uma pré-observação** para orientar o seu próprio processamento. (b) O **previsor, a partir do atrator**, age de forma retrocausal sobre os neurônios que vão ser processados. Foram cogitados, e não estabelecidos.
+
+**3. Literatura (de memória, grau 1).**
+- **O sentido (b) tem parente direto na codificação preditiva** (Rao e Ballard, 1999, *Nature Neuroscience*): as áreas superiores mandam previsões para baixo, e as conexões para cima carregam o erro residual. *Conferido.* O comentário de Friston registra que a hipótese ainda não foi confirmada empiricamente.
+- **A pré-função de entrada** tem parentes: classificadores de entrada, instruções que condicionam a geração, deliberação antes de responder e verificação de uma ação antes de executar (de memória). Na interpretabilidade, a recusa é mediada por uma direção interna (Arditi e outros, 2024, NeurIPS; arXiv 2406.11717). *Conferido.*
+- **Mencionados na conversa, só de memória:** a teoria da ressonância adaptativa, de Grossberg (expectativa de cima para baixo), as redes de Hopfield modernas (atratores) e as redes com portas (*gating*).
+- **O sentido (a)** tem parente menos claro; não achei uma correspondência direta.
+
+**4. O ECO BEEP 880, só na mecanização (leitura do código).**
+- *Parecido:* a coerência de cada banda é medida **antes** de modular (pré-observação); o passo anterior entra como *prior* do seguinte (`coh_mem`, peso 1/φ, zero no primeiro passo); o resultado de uma rodada (as coerências finais) vira o β que inicia a rodada seguinte; e há uma regra-alvo escrita (`β_alvo = φ^(3·coerência relativa)`, com teto φ³).
+- *Diferente:* não há repositório externo de referência (o único "valor" é a própria coerência); não há classificação binária; não há fluxo descendente do topo para as unidades; a retrocausalidade ali é só realimentação entre ciclos, estritamente causal; é por banda, e não por neurônio.
+- *Leitura:* é realimentação e prior do passado, e não antecipação do que ainda vai ser processado.
+
+**5. Já se aplicou a lógica do eco nos neurônios?** Em parte, e nunca neurônio a neurônio com a cascata e o agente: o eco como porta da camada oculta (Journal, Entrada 8: G_gate +2,30% e G_dual +3,25% sobre 93,90%); o Scanner α-φ lendo as ativações antes do treino (junho de 2026: 0 de 10 adequados, porque pesos semânticos não são frequências); o "eco do dado" na Rede AP, origem do previsor (E13 e E18). Não li todos os arquivos.
+
+**6. "Por banda" e "por casca": o que a Rede AP já tem (Grade Esférica v2, canônica desde 22/10/2026).**
+- *Unidades por escala: já têm, por construção.* As cascas estão em proporção áurea, `r = φ^(−k)`, k de 0 a 6, com um número de Fibonacci de pontos em cada uma (610, 233, 89, 34, 13, 5 e 2), com a mesma densidade por área (G3, cumprido). Os estágios de pontos são encaixados (34, 55, 89, 144, 233, 377, 610), com células de Voronoi por escala e aninhamento médio de 0,82 (G6). Cada casca resolve só os graus que o seu número de pontos permite.
+- *Coerência por grupo: a função existe, e a conservação foi testada por casca.* `sepstro(c, grau)` calcula, por casca, `Coh = 1 − Entr`, com a entropia normalizada da energia pelos **graus harmônicos**. É a mesma conta de coerência do ECO BEEP (`1 − entropia normalizada`), sobre os graus harmônicos em vez de bandas de frequência. A energia se conserva em cada casca com erro de cerca de 0,6% a 1,0%, pesando cada ponto pela área da sua célula (G8', cumprido).
+- *O que ainda não existe:* essa coerência existe como **medida**, e não regula o processamento. O registro não mostra um β por casca nem uma memória 1/φ entre passos da casca, que é o que o ECO BEEP tem.
+- *Ressalva de vocabulário:* "casca" tem mais de um uso no projeto (as sete cascas da grade, as seis cascas do organograma, as cinco esferas em revezamento). A propriedade acima é a das cascas da grade, que são um raio com um conjunto de pontos, e não uma camada que processa. A analogia com a banda vale nessas duas propriedades, e não no resto.
+
+**7. Limites.** Entrada interpretativa; literatura de memória, com duas referências conferidas; nada executado; a leitura da Grade v2 é de código e de registro.
+
+**8. Pendências.** Conferir as demais fontes (Grossberg, Hopfield moderna, os classificadores de entrada, as redes com portas); decidir se os dois sentidos do previsor viram uma ficha em `Ponte/instrumentos/`; decidir se um regulador por casca, no molde do agente do ECO BEEP, entra como hipótese a considerar; relacionar tudo às ferramentas da Rede AP só depois de concluída a observação do ECO BEEP, em conjunto.
+
+---
+*Florianópolis · 23 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+
+---
+
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
 
 *Texto aprovado pelo pesquisador em 17/11/2026. Acompanha a Página 1 das sete páginas fundadoras **sem alterá-la**; não é Entrada.*
