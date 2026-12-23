@@ -6406,6 +6406,78 @@ A estética como instrumento de tradução não é enxerto tardio na história d
 
 ---
 
+## Entrada 468 — 23 de dezembro de 2026
+### A biomimética na tecnologia digital: da inspiração biológica ao modelo, e a distinção entre o humano e os outros organismos como referência
+
+*Fonte: conversa de voz de 23/12/2026, transcrita por reconhecimento de fala; enunciados revistos só na forma, a conferir pelo pesquisador. A primeira explicação (a área) veio do assistente de voz; a lista detalhada foi elaborada de memória pelo assistente, **sem fonte primária conferida**. Autores e datas são os que o assistente recorda.*
+
+### I. Enunciado do Pesquisador
+
+> "Eu vou pedir uma lista, um apanhado, um compilado. Primeiro, cite a área a que se refere, por exemplo, a lógica de Wiener ter usado o cérebro humano para se inspirar e realizar a rede neural, construir a rede neural, de acordo com a estrutura, pelo menos a princípio, sobre um certo parâmetro, de acordo com a estrutura do orgânico. Qual é a área que se refere a esse tipo de construtividade?"
+
+> "Eu quero uma lista de todos os setores que foram construídos com base na biomimética."
+
+> "A pergunta que eu tinha feito, e desculpe, eu não tinha estipulado: eu gostaria de saber o que foi construído na tecnologia, no digital, sobre essa estrutura de biomimética."
+
+> "Eu quero que você faça uma distinção, uma lista distinta: o que foi criado com base na biomimética tendo o humano como referência, e o que foi criado tendo outros organismos como referência."
+
+> "Detalhe cada um dos itens: traga uma explanação com mais detalhes sobre como foi a correlação do original, biológico, e como foi a migração para a construção do modelo da tecnologia. De cada um deles."
+
+> "Eu peço que você faça a entrada sobre este tópico, porque você trouxe primeiro a explicação sobre biomimética. E depois sobre a lista das conquistas através da biomimética, mas só sobre a construção na tecnologia, não na aviação, nem em outros setores, velcro, essas coisas não: só o que foi utilizado através da biomimética na tecnologia, e a distinção dos humanos e de outras fontes."
+
+— Nota do pesquisador, 23 de dezembro de 2026
+
+*Notas de conteúdo:* a atribuição a Wiener é do pesquisador; a correção está em II.1. O pesquisador disse que o recorte "só o digital" não estava estipulado na primeira pergunta.
+
+### II. Estruturação
+
+**1. A área, e uma correção de atribuição (de memória, a conferir).** A área mais ampla é a **biomimética**, ou computação bioinspirada: construir tecnologia a partir da estrutura e do comportamento dos seres vivos. Dentro dela, o que o pesquisador descreve se chama **conexionismo**, com a neurociência computacional e a computação neuromórfica por perto. **Norbert Wiener é o pai da cibernética** (controle e comunicação em máquinas e organismos), que inspirou o campo (as Conferências Macy, coordenadas por McCulloch, reuniram Wiener, von Neumann, Bateson e outros; ver a Entrada em que elas aparecem). Mas a **primeira rede neural artificial** foi de **McCulloch e Pitts (1943)**, e depois veio o perceptron de Rosenblatt (1958).
+
+**2. O recorte.** Só a tecnologia digital. Ficam fora a aviação, os materiais, a arquitetura, a medicina e a energia, e os objetos físicos (velcro, tintas autolimpantes). A navegação de robôs por insetos está na fronteira (é controle por software).
+
+**3. Com o ser humano como referência** (original biológico, regra abstraída, modelo digital).
+
+| Item | Original biológico | Modelo digital |
+|---|---|---|
+| Redes neurais e aprendizado profundo | neurônio: soma de sinais, dispara acima de um limiar; sinapses mudam com o uso | McCulloch e Pitts (1943), neurônio formal; Hebb (1949), reforço das conexões usadas juntas; perceptron, Rosenblatt (1958); camadas e retropropagação, Rumelhart, Hinton e Williams (1986) |
+| Redes convolucionais | Hubel e Wiesel (anos 1950 e 60, Nobel de 1981): células do córtex visual do gato que respondem a bordas locais, em hierarquia | Neocognitron, Fukushima (1980); LeCun (1989), com retropropagação: campos locais, mesmo filtro em toda a imagem, *pooling* |
+| Mecanismos de atenção | atenção cognitiva: seleciona o que importa | Bahdanau e outros (2014), na tradução; Transformer (2017). Ligação mais **conceitual** do que anatômica |
+| Chips neuromórficos | pulsos, paralelismo, memória e cálculo juntos, baixo consumo | Carver Mead (fim dos anos 1980, o termo); TrueNorth da IBM (2014); Loihi da Intel (2017) |
+| Sistemas imunológicos artificiais | o sistema imune distingue o próprio do estranho (seleção negativa, seleção clonal) | seleção negativa, Forrest e outros (1994); CLONALG, de Castro e Von Zuben (início dos anos 2000) |
+| Reconhecimento de fala e de imagem | cóclea (escala mel, Stevens e outros, 1937) e retina (contraste, bordas) | MFCC (fala); filtros de bordas e de Gabor (imagem); a inspiração está no **primeiro estágio** |
+
+**4. Com outros organismos como referência.**
+
+| Item | Original biológico | Modelo digital |
+|---|---|---|
+| Colônia de formigas | feromônio reforça os caminhos curtos e evapora (Deneubourg e outros, 1990) | Dorigo (1992): formigas virtuais num grafo, matriz de feromônio |
+| Enxame de partículas | bandos e cardumes por regras locais (boids, Reynolds, 1987) | Kennedy e Eberhart (1995): posição e velocidade, atraídas pelo melhor próprio e do grupo |
+| Abelhas e vaga-lumes | divisão de trabalho e dança; brilho que atrai | Karaboga (2005); Yang (2008) |
+| Busca do cuco | parasitismo de ninhos e voos de Lévy | Yang e Deb (2009) |
+| Morcegos e lobos-cinzentos | ecolocalização; hierarquia e caça da matilha | Yang (2010); Mirjalili e outros (2014) |
+| Forrageamento de bactérias | quimiotaxia da *E. coli* | Passino (2002) |
+| Fungo gosma (*Physarum*) | resolve labirinto (Nakagaki e outros, 2000); refaz a rede ferroviária de Tóquio (Tero e outros, 2010) | modelo de otimização de redes: os tubos de mais fluxo engrossam |
+| Navegação de robôs por insetos | formigas do deserto integram o caminho e usam luz polarizada (Wehner); abelhas usam fluxo óptico (Srinivasan) | controle de pequenos robôs e drones |
+
+**No meio:** os **algoritmos genéticos** (Holland, anos 1960 e 1975), inspirados na evolução das espécies em geral, e não num organismo só: população, aptidão, seleção, cruzamento, mutação.
+
+**5. Leitura do assistente (proposta, grau 1; não é consenso da área).**
+- **O padrão da migração** é o mesmo em todos: observar o original, **abstrair a regra**, formalizar como modelo ou algoritmo.
+- **A distinção** que a lista sugere: o que tem o humano como referência importa sobretudo a **arquitetura e a representação** (como representar e aprender); o que tem outros organismos importa sobretudo a **regra de comportamento para busca e otimização**.
+- **Graus de fidelidade:** alto nas redes neurais, nas convolucionais e nos chips neuromórficos; conceitual na atenção; **metáfora** nas metaheurísticas de animais. Há crítica conhecida de que muitos algoritmos de abelhas, vaga-lumes, cuco, morcegos e lobos são a mesma matemática com nomes diferentes (Sörensen, 2015).
+
+**6. Ligação com o projeto (hipótese, grau 1).** O caminho (observar, abstrair a regra, formalizar em fases) é o método que o pesquisador descreve para o Scanner α-φ e para o instrumento de tradução (Agenda da Ponte, 12/12/2026). Na Rede AP, o **previsor** nasceu da codificação preditiva (E344, no organograma), princípio da neurociência (de memória, a conferir). A Rede AP, porém, não foi desenhada como cópia de um organismo.
+
+**7. Limites.** Autores e datas de memória; nenhuma fonte primária conferida; a lista foi feita em conversa, sem busca na web. É entrada interpretativa; nenhum resultado experimental.
+
+**8. Pendências.** Conferir as fontes; decidir se isto vira ficha de precedentes em `Ponte/fundamentacao/`; decidir se a ligação do item 6 se aprofunda.
+
+---
+*Florianópolis · 23 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+
+---
+
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
 
 *Texto aprovado pelo pesquisador em 17/11/2026. Acompanha a Página 1 das sete páginas fundadoras **sem alterá-la**; não é Entrada.*
