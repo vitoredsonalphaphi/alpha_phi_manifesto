@@ -880,3 +880,16 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 - (c) Escrever **previsão de êxito e de falha** na conversa antes de qualquer execução; nada vai ao repositório antes do ciclo completo (regra de resultados).
 
 **Ligações:** Entrada 406 (único canal testado), Entrada 417 (estágio), Entradas 433 a 438 (norte ético e rotulador como parâmetro), 440 (batedor), T2, T6 a T10, T19 e T20, T28 a T36, T47, T48. Pendência de decisão do pesquisador: o tamanho do conjunto inicial; de onde vêm os textos; se este enunciado vira Entrada.
+
+## *** O Perceptron como precedente do instrumento de tradução: percepção, forma e rotulador (28/12/2026)
+
+*Acréscimo a pedido do pesquisador; sem Entrada nova na agenda (a Entrada é a 475 do Manifesto 04). Rascunho para refletir, sem teste, sem código e sem números. Fatos históricos de memória, a conferir; ver a Entrada 475 para o que foi confirmado em busca.*
+
+**T52. O Perceptron como precedente (a frente dos precedentes).** O pesquisador pediu o "caminho das pedras" que levou ao Perceptron. O caminho, como foi contado (de memória): a anatomia (neurônios como células separadas, a sinapse como intervalo), a lógica (o neurônio tudo ou nada, 1943), o aprendizado (a conexão que se fortalece, 1949) e a **percepção** (Rosenblatt, 1958, que costura as três e acrescenta a correção pelo erro).
+- **A leitura dele (hipótese, grau 1):** a tríade **indivíduo, campo e forma**; a "forma" como "terceiro valor"; "estética" no sentido de **percepção da forma** (aisthesis), e não de arte ou beleza. Formulação que se sustenta: a rede neural digital nasceu da tentativa de reproduzir a percepção de formas num ambiente, com lógica e aprendizado como instrumentos; a percepção foi uma das raízes, e não a única.
+- **O paralelo de método (analogia, grau 1):** Rosenblatt traduziu uma pergunta qualitativa em matemática; o AlphaFi quer traduzir a ética em forma perceptível pela cadeia (filosofia, ética, estética, geometria, matemática, IA).
+- **A pergunta aberta (o rotulador):** o Perceptron aprendeu porque alguém dizia "é A, não é A". Na ética, quem diz? Já está nas Entradas 437 e 438 (o rotulador como parâmetro). A proposta dele: o **medidor de alfa refinado** como "outra lupa" sobre o mesmo viés.
+- **O que decidir:** se o Perceptron entra como precedente na fundamentação, ao lado dos precedentes cibernéticos (Wiener, McCulloch), dentro da frente dos precedentes que está em stand-by (ver "O método antes dos textos", 12/12/2026).
+- **Obras a ler (confirmadas em busca em 28/12):** Rosenblatt (1958), *Psychological Review* 65(6); o relatório de 1957 do Cornell Aeronautical Laboratory; Rosenblatt (1962), *Principles of Neurodynamics*; Olazaran (1993), ensaio sobre a controvérsia. O artigo de Olazaran de 1996 não foi verificado.
+
+**Ligações:** Entradas 475, 217, 437 e 438, 440 e 470; T47 a T51; "O método antes dos textos".

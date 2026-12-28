@@ -677,5 +677,22 @@ A frase "φ na disposição dos pontos não melhorou a memória em três testes"
 
 ---
 
+### *** Acréscimo (28/12/2026): o Perceptron como linha de base e o teste pequeno
+
+*Acréscimo a pedido do pesquisador; rascunho para refletir, **só no papel**: sem código, sem execução e sem números (estágio de refinar o instrumento; regra de resultados). Origem: Entrada 475 do Manifesto 04.*
+
+**T53. O Perceptron/MLP como a rede convencional de comparação e o teste pequeno da classificação na borda.**
+- (a) **Linha de base.** Para a classificação na borda (a membrana dual azul e vermelha), a rede convencional de comparação é um Perceptron/MLP (a Diretriz já prevê o MLP para classificação). Antes de qualquer teste, escrever a tarefa, o conjunto de rótulos e **quem rotula** (o rotulador é um parâmetro; no protótipo, o pesquisador).
+- (b) **O viés e o α (hipótese, grau 1).** O viés do Perceptron é o deslocamento da decisão; a Entrada 271 já fala em "bias α". Teste a escrever: viés livre contra viés fixado em α (ou o α dinâmico, P01), em tarefa igual.
+- (c) **A hipótese das ramificações em Fibonacci.** Proposta do pesquisador: "é A / não é A" ramificado em muitas camadas, em números de Fibonacci. **Critério de êxito, escrito antes:** em tarefa igual e com o **mesmo número de parâmetros**, a rede com camadas em Fibonacci supera as de outros tamanhos (controles: tamanhos aleatórios e geométricos não áureos). **Critério de falha:** empata ou perde. Os números do protótipo de 2018 não foram auditados e não valem como prova.
+- (d) **A regra delta local (Etapa LA)** como descendente da regra de correção por erro do Perceptron (de memória, a conferir).
+- (e) **O terceiro valor (hipótese, grau 1).** O caso que um classificador linear de uma camada não separa pode ter relação com o âmbito neutro e o "terceiro valor" da membrana dual; só se a tarefa tiver três âmbitos.
+- (f) **"Outra lupa" (hipótese, grau 1).** O medidor de α refinado como outra lente sobre o mesmo viés de decidir "é A / não é A".
+- (g) **Os dois sentidos.** O caminho direto (da multiplicidade à decisão única) e o inverso (o erro, da saída às raízes, a retropropagação) como analogia dos "dois sentidos" do previsor (Entradas 440 e 470); analogia, grau 1.
+
+**Ligações:** Entradas 475, 473 (o degrau como limiar), 437 e 438 (rotulador), 440 e 470; T52 (Agenda da Ponte); Diretriz, seções 3.1 e 5.
+
+---
+
 *Vitor Edson Delavi · Florianópolis · Sessão Good Morning*
 *Criada em 23 de setembro de 2026 · atualizada em 8 de outubro de 2026*
