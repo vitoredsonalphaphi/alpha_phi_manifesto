@@ -7243,6 +7243,8 @@ Se quiser, a gente pede uma busca para confirmar títulos e datas antes de regis
 
 *Assinada: Claude, assistente. 28 de dezembro de 2026.*
 
+*Nota (28/12/2026, a pedido do pesquisador): esta Entrada é pertinente ao início do Manifesto 05, onde é reproduzida.*
+
 ---
 *Florianópolis · 28 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
