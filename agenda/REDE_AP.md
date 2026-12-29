@@ -728,6 +728,10 @@ A frase "φ na disposição dos pontos não melhorou a memória em três testes"
 
 **Pendências do pesquisador:** decidir o que gira (linha D); qual "cinco" (linha F); e se a ideia dos dois estágios de rotação vira Entrada. A reformulação dos critérios de êxito e de falha no modo formal (a opção 3) fica para depois.
 
+#### T54.2. O que a Rede AP recebe e processa (definição de trabalho, rascunho de 29/12/2026; grau 1)
+
+Estabelece, em rascunho **não canônico** e revisável por versão, que a Rede AP, vista como instrumento neutro e já pronta, **recebe informação e processa a forma dela** (o dado, a forma extraída pelo tradutor e a classificação na borda); que "neutra" vale **quanto ao conteúdo** (hipótese) e **não quanto à estrutura** (carrega geometria própria e um fim, o alinhamento); e que, por isso, **não se compara com a convencional como produto inteiro**, mas **tarefa a tarefa** e pela régua própria. Documento: `Ponte/fundamentacao/rede_ap_o_que_recebe_e_processa_definicao_de_trabalho_rascunho.md`. **Decisão do pesquisador:** se vira canônico.
+
 ---
 
 *Vitor Edson Delavi · Florianópolis · Sessão Good Morning*
