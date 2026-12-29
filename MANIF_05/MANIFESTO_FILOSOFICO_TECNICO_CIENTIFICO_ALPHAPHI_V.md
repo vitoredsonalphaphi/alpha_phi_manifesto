@@ -262,3 +262,43 @@ As Entradas novas deste ciclo começam em **477**.
 *Florianópolis · 29 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
 ---
+
+## Entrada 480 — 29 de dezembro de 2026
+### O isomorfismo entre a série técnica e a série filosófica, a operacionalização da rotação e a ética implementada por regras
+
+### I. Enunciado do Pesquisador
+
+> "Se essa questão das rotações for identificada, então pode ser operacionalizada também.
+>
+> Inclusive o parâmetro isomórfico. Porque não é só a questão do desenvolvimento técnico entre provocação, dialética e resultado, mas uma questão isomórfica entre um desenvolvimento técnico durante as décadas e um desenvolvimento filosófico também, no mínimo, mesmo que tardio, no mínimo como ferramenta, como objeto de observação.
+>
+> É interessante que, mesmo na análise da falta da ética, porque não se tem...
+>
+> Não se tem notícia de que, durante essas décadas de desenvolvimento, mesmo no refinamento depois do Perceptron, na implementação da rede neural, tenha havido... não se tem notícia de. Tanto é que o próprio alinhamento, a necessidade do alinhamento de hoje, demonstra isso: não se tem notícia da implementação; ou, melhor dizendo, tem-se notícia apenas de tentativas de implementação de questões éticas, como, por exemplo, a Constitutional AI da Anthropic, a mais recente, no sentido dessa implementação, mas por regras, conforme o que foi visto."
+
+— Nota do pesquisador, 29 de dezembro de 2026
+
+*Notas de conteúdo: "institucional AI da Anthropic" foi lido como "Constitutional AI da Anthropic"; duas falas ficaram interrompidas e foram mantidas como ditas. Ficam de fora as interjeições e as instruções de registro.*
+
+### II. Estruturação
+
+*Leitura do assistente; graus marcados; o pesquisador decide.*
+
+**1. Operacionalizar a rotação.** Se as fases e o ângulo por ciclo puderem ser identificados por critérios que **outra pessoa repita**, a espiral deixa de ser metáfora e passa a ser **testável**, e talvez a **antecipar o próximo ponto de provocação**. Sem critérios escritos antes, ela só descreve o passado (os critérios da Entrada 479 valem aqui). **Hipótese, grau 1.** O cálculo preliminar sobre a série técnica está no artefato privado do pesquisador, aguarda a auditoria adversarial, e **nenhum número dele entra nesta Entrada**.
+
+**2. O parâmetro isomórfico: duas séries.** Além da série **técnica** (provocação, resposta, síntese ao longo das décadas), haveria uma série **filosófica**; a pergunta é se **as fases se correspondem, mesmo com defasagem, na mesma ordem**. Se a filosofia responde tarde, mas sempre na mesma ordem, isso é **indício** de isomorfismo, e não prova. **O que ainda falta:** a lista da série filosófica **não existe**, e os critérios de seleção dos eventos precisam ser **fixados antes de olhar os dados**. Candidatos, **de memória, a conferir**: as conferências Macy (1946 a 1953) e Wiener (1950 e 1960); Weizenbaum (1976); Bostrom (2014); Russell (2019). A lista é proposta do assistente e o pesquisador a revê (o rotulador é um parâmetro, Entrada 437).
+
+**3. A ética "implementada" só por regras.** O pesquisador afirma que **não há notícia de uma implementação da ética na raiz** da rede neural, apenas de **tentativas por regras**, e cita a Constitutional AI, "a mais recente". *De memória, a conferir:* o RLHF e a Constitutional AI (Anthropic, 2022) são métodos de treinamento que usam **preferências humanas ou princípios escritos**, isto é, **regras ou preferências externas** ao processamento; a Entrada 380 já os comparou à proposta AlphaPhi. **Cuidados:** (a) "não se tem notícia" é uma **afirmação de ausência**, difícil de provar; o que se pode dizer é que **eu não conheço** uma implementação na raiz; (b) "a mais recente" **não foi conferido**; (c) que a necessidade atual de alinhamento "demonstre" a ausência é uma **inferência compatível**, mas também seria compatível com falhas de implementação; (d) **viés declarado:** o assistente é um modelo da Anthropic, e o pesquisador deve pesar o que eu disser sobre esse ponto (Entrada 442); a concordância de uma IA não é evidência.
+
+**4. A ligação com a espiral.** A "falta da ética" implementada é, na visão larga do organograma, o **ciclo 4**: a ética volta como provocação (o alinhamento como demanda) e **a síntese está em aberto**. É a **mesma coisa dita pelo pesquisador** na Entrada 479 (a ética como provocação do ciclo seguinte). **Grau 1.**
+
+**5. O que não está estabelecido.** Que as duas séries sejam isomórficas; que a rotação exista; que a ética na raiz (ou a estética) seja o que falta. O que se tem é uma **hipótese com um caminho de teste escrito antes**.
+
+**6. Próximo passo possível, sem execução.** Escrever no papel os critérios de seleção da série filosófica, **antes** de buscar os eventos; e fazer a **auditoria adversarial** do cálculo da série técnica (por exemplo, com a lista alternativa do próprio pesquisador).
+
+*Assinado: Claude, assistente. 29 de dezembro de 2026.*
+
+---
+*Florianópolis · 29 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+---
