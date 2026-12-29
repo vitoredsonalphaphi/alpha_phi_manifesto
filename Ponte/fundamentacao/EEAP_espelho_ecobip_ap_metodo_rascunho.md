@@ -50,5 +50,25 @@ Cada item recebe um de quatro rótulos: **comparável**, **parcialmente compará
 **E. Por onde começar (proposta).** Pela **linha D** (a rotação), aplicando **A** e **B** num primeiro exercício **só no papel**, com o scanner em leitura.
 
 ---
+
+## Caderno de observações (início em 29/12/2026)
+**O que é.** Anotação datada de cada observação, **no seu estágio**, para destilar depois e demonstrar. **Não é Entrada e não é canônico.** O pesquisador decide quando e como registrar.
+
+### Diretriz do EEAP (palavra do pesquisador, 29/12/2026)
+**O objetivo do método é implementar na Rede AP o que existe de estruturação no EcoBIP.** A razão dada: o EcoBIP trabalha com **entropia e expansão** (a entropia de α, agnóstica, representada por 1/3; a expansão em Fibonacci), a mesma expansão da Rede AP; as sementes implementadas na Rede AP seriam inseridas **na mesma estrutura, com a mesma forma** e a mesma orientação do atrator. *(A parte de "entropia de α agnóstica, 1/3" é o α\* = 1/3 do EcoBIP, que não é a constante α = 1/137.)*
+
+### Observação 1 (29/12/2026): o Exercício 1, a linha D (só no papel; grau 1)
+**Resultado:** a rotação é **parcialmente comparável**: **comparável** na escala em φ (bandas no EcoBIP, cascas na Rede AP); **parcialmente comparável** na natureza da forma e no resultado a observar; **a definir** na operação (pesar uma parte e preservar outra), na ordem dos passos (o "cinco") e na extensão a outros substratos. **Dados lidos:** no EcoBIP, o neutro é **estrutural, por construção** (a fase de todas as frequências e 31 frequências fora das bandas, 30 abaixo de 20 Hz e a do limite superior); modula-se a magnitude de 33 045 frequências distintas; os 33 059 pontos do scanner contam 14 frequências duas vezes (as bordas das bandas); o scanner mostra a Rotação e a Energia, e **não a fase**. **Ponto crítico:** na Rede AP, o neutro seria **semântico** (rotulado na borda), e não estrutural.
+
+### Observação 2 (29/12/2026): o classificador como estrutura de envelope (conveniência apontada pelo pesquisador; grau 1, sem teste)
+**Forma:** ganho do item i = 1 + **wᵢ** · c · φ^β · cos(2π·nᵢ/φ), em que **wᵢ** é a saída do classificador da borda (0 para o neutro; 1 para o que é objeto de análise ética; valores intermediários para um peso suave), c é a coerência e β a regulação do agente, **como no EcoBIP**.
+**A conveniência, em cinco pontos:** **(1)** o classificador e o envelope viram **um só mecanismo**, e não dois; **(2)** o **neutro passa intacto por construção** (com wᵢ = 0, o ganho é 1), como a fase no EcoBIP; **(3)** a forma (o cosseno), a força (a coerência) e a regulação (β) **já existem** no EcoBIP; **(4)** um **peso suave** ameniza o erro de classificação; **(5)** a comparação com o EcoBIP passa a ser **exata**, porque o coeficiente da coerência no EcoBIP faz o papel que o wᵢ faria.
+**O que modular (a escolher):** de preferência **os pesos da dinâmica** (o ganho do neurônio, a força do previsor, o peso do fundo), que mantêm o **dado neutro intacto**; não os dados.
+**Cuidados:** **(a)** a classificação na borda hoje é **binária** (ética ou não ética; o "tons depois" ainda não existe), então wᵢ seria **0 ou 1** no início, e o **âmbito neutro** da membrana dual (a regra do vermelho) **é decisão do pesquisador, ainda aberta**; **(b)** a qualidade da separação depende **inteira do classificador**, e o critério dele deve ser **fixado antes**; observar **o que acontece com um item classificado errado**; **(c)** a rotação é a linha com a correspondência mais fraca, e a **Etapa EB** (a estrutura do EcoBIP no previsor) **não se sustentou**; **(d)** o EcoBIP limita o ganho a pelo menos 0,05, e o neutro **não pode** ser atenuado; **(e)** que a Rede AP **precise** do envelope é **questão aberta**: ela funciona sem ele; ele é necessário para a **diretriz** do método.
+
+### Observação 3 (29/12/2026): a ordem de trabalho
+Seguir pela **linha B** (as bandas em φ e as cascas, já presentes na Rede AP) e depois pela **C** (a coerência por banda e o Sépstro por casca), **uma de cada vez**, aplicando o **critério de classificação** e o **critério de avaliação**; a **linha D** (o envelope) **por último**. A Entrada com este conjunto **fica para depois**, quando o pesquisador decidir.
+
+---
 *Florianópolis · 29 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*

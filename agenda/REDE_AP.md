@@ -740,6 +740,8 @@ O **EEAP** é o método de continuidade: pôr o EcoBIP **ao lado** da Rede AP, *
 
 **Versão 2 do EEAP (29/12/2026, tarde):** antes de qualquer critério de êxito e falha (que "queima etapas"), vêm dois critérios **anteriores e que não são testes**: o **critério de classificação** (o que conta como neutro) e o **critério de avaliação** (o que é comparável entre o EcoBIP e a Rede AP, e o tradutor), com a forma tratada **nos mesmos moldes do EcoBIP**. O passo "traduzir para o número" fica adiado até depois deles. Ver a "Versão 2" no documento do EEAP.
 
+**Caderno de observações do EEAP (29/12/2026):** anotação datada, no seu estágio, de cada observação (não é Entrada nem canônico): a diretriz do método (implementar na Rede AP o que existe de estruturação no EcoBIP); o Exercício 1 (a linha D, parcialmente comparável); o classificador como estrutura de envelope (a forma única apontada pelo pesquisador, grau 1); e a ordem de trabalho (linhas B e C, depois D). Está no documento do EEAP.
+
 ---
 
 *Vitor Edson Delavi · Florianópolis · Sessão Good Morning*
