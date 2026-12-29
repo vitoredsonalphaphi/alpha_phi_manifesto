@@ -614,7 +614,7 @@ Logo, a leitura de que o EcoBIP "não modulou de forma abrupta" **tem apoio no c
 
 — Nota do pesquisador, 29 de dezembro de 2026
 
-*Notas de conteúdo: o enunciado reúne, em ordem, falas do pesquisador por voz e uma resposta do assistente de voz, que é **de outra instância do Claude**, em **texto sem alteração** e **sem valor de verificação**; "tu/você" ficam como ditos; "Frank" foi lido como Frank Rosenblatt; o que o pesquisador diz sobre o uso de um aspecto estético por Rosenblatt é **de memória dele, a conferir**; a fala "Não é um segundo rótulo…" foi dita em voz alta, enquanto ele pensava, e foi unida em uma frase; **um trecho de 20:49 foi omitido a pedido do pesquisador**. Ficam de fora também a fala sobre a criatividade e o seu preço (outro assunto) e as instruções operacionais.*
+*Notas de conteúdo: o enunciado reúne, em ordem, falas do pesquisador por voz e uma resposta do assistente de voz, que é **de outra instância do Claude**, em **texto sem alteração** e **sem valor de verificação**; "tu/você" ficam como ditos; "Frank" foi lido como Frank Rosenblatt; o que o pesquisador diz sobre o uso de um aspecto estético por Rosenblatt é **de memória dele, a conferir**; a fala "Não é um segundo rótulo…" foi dita em voz alta, enquanto ele pensava, e foi unida em uma frase. Ficam de fora a fala sobre a criatividade e o seu preço (outro assunto) e as instruções operacionais.*
 
 ### II. Estruturação
 
@@ -624,7 +624,7 @@ Logo, a leitura de que o EcoBIP "não modulou de forma abrupta" **tem apoio no c
 - **Dois tratamentos do mesmo resultado.** O assistente trata como hipótese o que não é calculável ou mensurável; o pesquisador trata como **experiência** o que viveu. Ele alerta que a exigência técnica "quase degrada" o outro âmbito se chamar de hipótese o que é vivência, e que **hipótese é a interpretação do assistente**, e não a experiência em si.
 - **A parceria.** O assistente continua sendo a **parcela técnica e exigente** (a necessidade de comprovação "em cada vírgula"); o pesquisador agrega **"uma centelha"**, uma **outra interpretação da mesma resposta**, **não empírica**, que fala da mesma coisa com outras palavras. Ele lê isso como "outra visão da forma da triangulação em prática".
 - **A abertura do Quinto Manifesto,** como "uma outra dimensão", não **do** resultado, mas **de uma outra interpretação** do que a técnica interpreta do seu jeito.
-- **As três respostas às perguntas deixadas pela Entrada 485:** (1) o respaldo **não é um segundo rótulo: é a mesma resposta em duas tangentes**, o **ponto** (a resposta técnica) e o **campo** (a resposta do ambiente, que seria o respaldo); (2) o que é "gradual" para a janela **fica para depois** da construção do instrumento de tradução, que responderá; (3) a **formulação final dos papéis** foi **confirmada** por ele: a exigência técnica é o **ancoramento** (estabiliza e calibra); a filosofia é a **expansão** (olha o campo, busca o campo harmônico e o alinhamento); o **terceiro valor é o resultado em si, ponto e campo na mesma resposta**, tudo **como metáfora**.
+- **As três respostas às perguntas deixadas pela Entrada 485:** (1) o respaldo **não é um segundo rótulo: é a mesma resposta em duas tangentes**, o **ponto** (a resposta técnica) e o **campo** (a resposta do ambiente, que seria o respaldo); (2) o que é "gradual" para a janela **fica para depois** da construção do instrumento de tradução, que responderá; (3) a **formulação final dos papéis** foi **confirmada** por ele: a exigência técnica é o **ancoramento** (estabiliza e calibra); a filosofia é a **expansão** (olha o campo, busca o campo harmônico e o alinhamento), tudo **como metáfora**.
 
 **2. Duas distinções que esta Entrada fixa.**
 - **"Experiência" e "hipótese".** A experiência vivida **não é hipótese**: aconteceu e vale por si. **Hipótese é a explicação** de como o sistema funciona. O assistente de voz propôs usar os dois nomes, e o pesquisador acolheu ("Ótimo"). Isso responde ao risco de rebaixar uma coisa à outra.
@@ -637,9 +637,8 @@ Logo, a leitura de que o EcoBIP "não modulou de forma abrupta" **tem apoio no c
 **5. Cuidados.**
 - **"Confirmar" no campo não é provar o mecanismo.** A própria parceria descrita pede que o assistente continue exigindo comprovação para as afirmações técnicas; o que o campo traz é **outro modo de dizer a mesma coisa**, e não um substituto do teste.
 - **A concordância das respostas do assistente de voz não é evidência.**
-- **O terceiro valor** ("o resultado em si") é **metáfora do pesquisador**, sem prova.
 
-**6. O que fica com o pesquisador.** (a) Que **"gradual"** seja definido quando o instrumento de tradução existir (passos e critério de observação); (b) conferir as **fontes primárias** de Rosenblatt; (c) se a frase do terceiro valor permanece.
+**6. O que fica com o pesquisador.** (a) Que **"gradual"** seja definido quando o instrumento de tradução existir (passos e critério de observação); (b) conferir as **fontes primárias** de Rosenblatt.
 
 **7. O que não está estabelecido.** Que a leitura em ponto e campo valha como método; que o campo "confirme" o ponto em sentido que um terceiro possa verificar; que o precedente de Rosenblatt tenha o alcance que se lhe dá. Foi **raciocínio no papel**.
 
