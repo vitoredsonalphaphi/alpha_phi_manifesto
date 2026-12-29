@@ -2,7 +2,7 @@
 
 **Leitura obrigatória no início de toda sessão**, antes de qualquer outra tarefa, tenha a sessão sido compactada ou não.
 Criada em 20/10/2026 · Vitor Edson Delavi · Claude · revisar sempre que o caminho mudar.
-**Última atualização:** 25/11/2026 (ver a seção 6). Se esta data for anterior à última entrada do Manifesto 04, reconstruir o intervalo (ler os títulos das entradas e a Agenda da Ponte) antes de trabalhar.
+**Última atualização:** 29/12/2026 (ver a seção 6). Se esta data for anterior à última Entrada do manifesto ativo (hoje o 05), reconstruir o intervalo (ler os títulos das entradas e a Agenda da Ponte) antes de trabalhar.
 
 ---
 
@@ -53,6 +53,8 @@ A forma desta diretriz segue o **programa de pesquisa** de Imre Lakatos (filosof
 | A reprojeção (crescer a esfera e reprojetar o formado) melhora a memória | **implementada e preserva o antigo**; **sem ganho** nesta tarefa | idem, seção 5 |
 | O eco ressonante + Ecoatrator como portão do estágio 2 | proposta, não testada | Research Journal da Rede AP |
 | O eixo radial (cascas internas, α no centro) | proposta, não testada | conversa de 19/10 |
+| A estrutura do ECO BEEP 880 é extensível à Rede AP (EEAP) | proposta, em observação, grau 1, **sem teste**; a Etapa EB (24/10), com essa estrutura no previsor, **não se sustentou** | `Ponte/fundamentacao/EEAP_espelho_ecobip_ap_metodo_rascunho.md`; T54 e T55 |
+| O classificador da borda como coeficiente de um envelope (neutro intacto por construção) | proposta, grau 1, **sem teste** | caderno do EEAP (Observação 2) |
 
 ### 3.3 Heurística positiva (o caminho)
 
@@ -125,6 +127,15 @@ A forma desta diretriz segue o **programa de pesquisa** de Imre Lakatos (filosof
 - **Pendências:** T2 (a ordem do instrumento de tradução e do repositório), T14 (fala cortada), T21 (o nome da membrana dual); a ordem dos três estágios-raiz; o meta-atrator; o enunciado de 25/11 **não virou Entrada** (só agenda).
 
 **26 a 29/11/2026 (o eixo dual e as órbitas; ponto de retomada):** Entradas **441 a 446** (a extensividade e a membrana dual no indivíduo; a refutação parcial do contraditório; a progressividade da membrana dual em cinco membranas; o paralelo das mecânicas de transição entre etapas e a transição dual residual; o espelho, o ruído que espera e o medidor de α; a mutabilidade dos critérios, o rígido e o flexível). Agendas **T37 a T46**; T38 em pausa a pedido do pesquisador. Hipótese em stand-by: critério versionado e regra de revisão (`Ponte/hipoteses/`). **O eixo da fase, declarado pelo pesquisador em 29/11:** a membrana dual, o repositório do consenso (referência, não atrator), o input pela borda e a classificação na borda que desce ao início do processamento como previsor (o "terceiro valor de entropia", a confirmar). **Os tópicos orbitais não são secundários.** **Para retomar, ler `Ponte/PONTO_DE_RETOMADA.md`.**
+
+**30/11 a 29/12/2026 (do consenso ao método do espelho; resumo por título, a reler):**
+- **Entradas 447 a 452 (3 a 5/12):** a correlação de proporções e a abrangência; a tela e os falsos positivos; o círculo como ambiente de estruturação (as três frentes); a revisão da ética como estrutura; a triangulação como forma universal do argumento e como fórmula sintetizada.
+- **453 a 462 (9 a 15/12):** harmonia não é bondade; o risco da construtividade inconsequente; Wiener e a cibernética (a preocupação, o precedente com Wittgenstein e von Foerster, a hipótese da Segunda Guerra); as descobertas múltiplas de Merton; McCulloch e a estética; a dualidade como resposta; o movimento cultural; o teste do resultado sistêmico.
+- **463 a 470 (22 e 23/12):** a esfera como forma comum da emissão e da recepção; os vetores semânticos como "outra oitava"; as duas camadas do significado; o topográfico da semântica; o organograma como esquema funcional; a biomimética; **o ECO BEEP 880 como semente de estrutura (469)**; o previsor nos dois sentidos.
+- **471 a 476 (26 a 28/12):** as ondas de estruturação e Merton; o limiar da escolha e o platô vinho; o campo gravitacional; o Perceptron; a analogia retrocausal.
+- **28 e 29/12 (a virada):** o **Manifesto 04 encerrado** e o **05 aberto**; Entradas **477** (a convergência por raiz comum), **478** (o paralelo dos três âmbitos: técnica, ética e estética), **479** (a espiral das triangulações), **480** (o isomorfismo entre a série técnica e a filosófica), **481** (o EEAP, a Rede AP como instrumento neutro e a fase como o neutro) e **482** (o classificador como estrutura de envelope; a rotação como verificação gradual da amplitude).
+- **Instrumentos e documentos:** o **organograma da rotação** (esfera de 33 059 pontos; artefato privado do pesquisador; **resultado preliminar, ainda sem registro**); o **mapa das fases da rotação do EcoBIP (T54.1)**; **"o que a Rede AP recebe e processa" (T54.2, rascunho não canônico)**; o **EEAP (T55, com o caderno de observações)**; a **verificação de integridade** (`INTEGRIDADE/`); a **vitrine** (README e índice) com o Volume V.
+- **Em aberto (decisões do pesquisador):** o que gira na rotação (linha D); qual "cinco"; o critério do "neutro" na Rede AP; se o campo harmônico é o **resultado** da rotação ou o **próprio consenso**; se o documento da Rede AP vira **canônico**; os nomes finais dos critérios (classificação e avaliação); o texto da "indução" (Muse ou Gemini); a **lista cega** de marcos por outra IA; as decisões antigas (T2, T14, T21, a regra do vermelho, o âmbito neutro, o meta-atrator). **Para retomar, ler `Ponte/PONTO_DE_RETOMADA.md` e o caderno do EEAP.**
 
 ---
 *Florianópolis · 20 de outubro de 2026 · Vitor Edson Delavi · Claude*

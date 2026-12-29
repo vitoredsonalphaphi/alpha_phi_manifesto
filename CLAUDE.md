@@ -12,9 +12,9 @@
 
 ---
 
-## PANORAMA — o estágio em que estamos (atualizar a cada sessão · última atualização: 25/11/2026)
+## PANORAMA — o estágio em que estamos (atualizar a cada sessão · última atualização: 29/12/2026)
 
-*Entra automaticamente em toda sessão, inclusive depois de compactada. É um resumo; o detalhe está na Diretriz (seção 6) e no Manifesto 04.*
+*Entra automaticamente em toda sessão, inclusive depois de compactada. É um resumo; o detalhe está na Diretriz (seção 6) e nos Manifestos 04 (encerrado) e 05 (ativo).*
 
 - **Missão:** instrumento de tradutibilidade (filosofia → ética → estética → geometria → matemática → IA) na esfera da Rede AP, pela triangulação (e + x + t = 1).
 - **Irrevogável (declarado pelo pesquisador, Entrada 414):** o núcleo duro da Diretriz 3.1, a estrutura α–φ (atrator agnóstico), o ECO BEEP 880, a triangulação e o esquema da cadeia. **Todo o resto é revisável** (por versão, sem apagar o anterior, critério de "melhor" escrito antes).
@@ -25,10 +25,14 @@
 - **Escopo do estágio (16/11/2026):** o estágio atual é **refinar o instrumento de tradução** (ética → estética → geometria; fichas, semântica, triangulação), **anterior** a instrumentalizar a Rede AP ou a rodar testes numéricos. Se um pedido puder ser lido de mais de um jeito (por exemplo, "testa" como verificar o método ou como rodar código), confirmar em **uma linha** antes de qualquer trabalho pesado.
 - **Fase de busca de analogias (pesquisador, 22/12/2026):** quando o pesquisador junta exemplos e analogias entre substratos, ele está **procurando meios para, depois, justificar o projeto**; não está afirmando que cada exemplo é consequência direta ou justificativa. Não cobrar prova nem tratar cada exemplo como justificativa antes da hora. **Continua obrigatório** marcar o grau de cada degrau (física estabelecida, analogia, hipótese) e as fontes de memória "a conferir", e não tomar a concordância da IA como evidência.
 - **Norte ético (Entradas 433 a 435; prioridade na Agenda da Ponte):** a direção em que cresce a afinidade com o campo do consenso; o referencial é a aproximação, em qualquer grau plural; **rascunho em refinamento antes de virar lei**. **O rotulador é um parâmetro** (o pesquisador no protótipo; depois corpus e painel); o consenso real é um segundo estágio (Entradas 437 e 438).
-- **Distribuição em rascunho (25/11/2026):** o **campo harmônico dourado** (irrevogável, declaração do pesquisador) na superfície; logo abaixo a **membrana dual** azul e vermelha, que alterna de posição conforme o resultado da classificação; abaixo, as **membranas intermediárias aninhadas**. O repositório do consenso é referência consultada, **não é o atrator**. O índice **T1 a T26** está nas agendas da Ponte e da Rede AP: ler antes de trabalhar nisso.
+- **Distribuição em rascunho (25/11/2026):** o **campo harmônico dourado** (irrevogável, declaração do pesquisador) na superfície; logo abaixo a **membrana dual** azul e vermelha, que alterna de posição conforme o resultado da classificação; abaixo, as **membranas intermediárias aninhadas**. O repositório do consenso é referência consultada, **não é o atrator**. O índice **T1 a T55** está nas agendas da Ponte e da Rede AP: ler antes de trabalhar nisso.
 - **Organogramas e inventário:** 3D (107 nós) e v2 (33 059 pontos), artefatos privados do pesquisador; inventário da Rede AP em três listas em `Ponte/fundamentacao/`. Esfera do campo harmônico: artefato privado.
 - **Vocabulário:** dizer **"membranas"** (intermediárias, aninhadas), e não "cascas". **Em andamento:** o desambiguador de sentidos (stand-by) e o piloto da projeção ao campo (aguarda a avaliação).
 - **Retomada (29/11/2026):** ler também `Ponte/PONTO_DE_RETOMADA.md`. **Eixo da fase:** a membrana dual, o repositório do consenso (referência, não atrator), o input pela borda e a classificação na borda descendo ao início do processamento como previsor. Os tópicos orbitais (T1 a T46) **não são secundários**; um assunto novo se liga ao eixo em uma linha.
+- **Manifestos (29/12/2026):** o **Manifesto 04 foi encerrado** (Entradas 366 a 476, com a conclusão-síntese e o fecho assinado; o texto da Abertura do 05 aparece nos dois). O **Manifesto 05** está **aberto**, em `MANIF_05/`, **a partir da Entrada 477**; a página inicial do GitHub (README e índice) já o lista. **Entradas novas vão para o 05.**
+- **Espelho EcoBIP-AP (EEAP):** método de continuidade, rascunho **não canônico**, em `Ponte/fundamentacao/EEAP_espelho_ecobip_ap_metodo_rascunho.md` (com o caderno de observações) e nos itens T54, T54.1, T54.2 e T55 de `agenda/REDE_AP.md`. **Ordem dos critérios: classificação, avaliação (comparabilidade) e só então êxito e falha.** **Objetivo declarado pelo pesquisador:** implementar na Rede AP o que existe de estruturação no EcoBIP.
+- **Integridade (29/12/2026):** `bash INTEGRIDADE/verificar.sh` confere por hash os Manifestos I a IV, os compilados do 02 e do 03 e os arquivos canônicos, e exige que o 05 **só cresça**; roda a cada push (GitHub Actions) e todo dia, a partir da `main`. **Mudar a base só com o ok do pesquisador**, com registro em `INTEGRIDADE/LOG.md`.
+- **Hook de início de sessão:** `.claude/hooks/lembrete_diretriz.sh` imprime o lembrete (ler a Diretriz e o Ponto de Retomada, a última Entrada, os maiores T, a integridade).
 - **Ao começar a sessão:** depois de ler a Diretriz, dizer em cinco linhas o estágio atual e a finalidade do que está em curso, para o pesquisador conferir.
 
 ---
@@ -58,8 +62,8 @@ Formato obrigatório de cada entrada:
 *Vitor Edson Delavi · Claude*
 ```
 
-Arquivo de destino: `MANIF_04/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_IV.md` (a partir da Entrada 366, 23/10/2026; o Manifesto 03 termina na Entrada 365, seguida de "Trinta Anos de Empenho" e da Entrada 251)
-Commit após cada entrada. Push ao final da sessão ou quando solicitado.
+Arquivo de destino: `MANIF_05/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_V.md` (a partir da **Entrada 477**, 28/12/2026; o Manifesto 04 termina na Entrada 476, com a conclusão e o fecho; o 03 termina na Entrada 365, seguida de "Trinta Anos de Empenho" e da Entrada 251)
+Commit após cada entrada (antes do commit, rodar `bash INTEGRIDADE/verificar.sh`, que deve dar OK). Push ao final da sessão ou quando solicitado.
 
 ---
 
@@ -93,6 +97,12 @@ No final de `MANIF_03/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_III.md`:
 2. **"Trinta Anos de Empenho"** (o Percurso do Pesquisador, texto integral) é sempre a **penúltima**.
 3. Toda entrada nova entra **antes** do Percurso, nunca depois dele nem entre ele e a 251.
 4. O resumo "Anexo — O Percurso do Pesquisador" fica só no README; **não** vai para o Manifesto 03.
+
+---
+
+### Ordem no Manifesto 04 (28/12/2026)
+
+O Manifesto 04 está **encerrado**: depois do fecho assinado **não se acrescenta nada**. As entradas novas vão para o Manifesto 05 (a regra de ordem do 03 continua valendo para o 03).
 
 ---
 
@@ -139,7 +149,8 @@ Só quando o assunto for a **construção do instrumento de tradução** (regra 
 
 | Arquivo | Função |
 |---|---|
-| `MANIF_04/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_IV.md` | Manifesto ativo — entradas 366+ (desde 23/10/2026) |
+| `MANIF_05/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_V.md` | Manifesto ativo — entradas 477+ (desde 28/12/2026) |
+| `MANIF_04/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_IV.md` | Manifesto 04 — entradas 366–476 (encerrado em 28/12/2026; conclusão e fecho assinado) |
 | `MANIF_03/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_III.md` | Manifesto 03 — entradas 145–365 (encerrado em 23/10/2026; regra de ordem abaixo preservada) |
 | `MANIF_02/CATALOGO_INSTRUMENTOS.md` | Catálogo de ferramentas com glossário |
 | `MANIF_02/ORQUESTRACAO_ALPHA_PHI.md` | Protocolo de seleção de ferramentas |
@@ -148,6 +159,8 @@ Só quando o assunto for a **construção do instrumento de tradução** (regra 
 | `AlphaPhi_Mandala_Holografica.html` | Visualização interativa |
 | `_submissao/Principia_artigo.md` | Artigo para submissão UFSC |
 | `MANIF_02/phi_attractor_network.py` | PhiAttractorNetwork (rede central) |
+| `INTEGRIDADE/verificar.sh` | Verificação de integridade dos manifestos e dos canônicos (só leitura; base de 28/12/2026) |
+| `Ponte/fundamentacao/EEAP_espelho_ecobip_ap_metodo_rascunho.md` | Espelho EcoBIP-AP (EEAP): método e caderno de observações (rascunho não canônico) |
 
 ---
 
