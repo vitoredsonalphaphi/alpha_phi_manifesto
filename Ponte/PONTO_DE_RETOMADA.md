@@ -39,6 +39,7 @@ A diretriz prioritária desta fase é o **eixo dual**, formado por quatro peças
 | Desambiguador de sentidos (stand-by): peso, ruído, entropia, puxão | `Ponte/instrumentos/FICHA_Desambiguador_de_Sentidos.md`; T19, T20, T36 |
 | Teste das cores (canal cromático) | aguarda os dois textos do Gemini; previsões de êxito e de falha já escritas na conversa; **nada executado** |
 | Norte ético: refinar antes de virar lei | Entradas 433 a 435; Agenda da Ponte |
+| **EEAP, o Espelho EcoBIP-AP**: o EcoBIP ao lado da Rede AP, fase a fase (29/12/2026; rascunho; começar pela linha D, a rotação) | T54.1 e T55 em `agenda/REDE_AP.md`; `Ponte/fundamentacao/EEAP_espelho_ecobip_ap_metodo_rascunho.md`; scanner canônico em só leitura |
 | Índice T1 a T46 | `Ponte/AGENDA_PONTE.md` e `agenda/REDE_AP.md` |
 
 ## 4. Decisões abertas do pesquisador

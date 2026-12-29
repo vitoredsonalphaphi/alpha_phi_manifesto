@@ -728,9 +728,15 @@ A frase "φ na disposição dos pontos não melhorou a memória em três testes"
 
 **Pendências do pesquisador:** decidir o que gira (linha D); qual "cinco" (linha F); e se a ideia dos dois estágios de rotação vira Entrada. A reformulação dos critérios de êxito e de falha no modo formal (a opção 3) fica para depois.
 
+**Nota de correção (29/12/2026, depois de rever o scanner canônico).** O "cos(longitude)" da linha D vale quando o índice é o **índice áureo i da Grade Esférica** (os pontos dispostos pelo ângulo áureo). No **scanner canônico do ECO BEEP 880 na esfera (EE1)**, o "n" é a **posição ao redor do anel, em ordem de longitude**, e a rotação aparece como **textura de período φ² ≈ 2,618 pontos** em cada anel (conferido por código: o pico do envelope fica em 0,382 ciclos por ponto). São duas montagens diferentes; a identidade algébrica continua certa para o índice áureo. O scanner já tem a vista "Rotação" (o log do envelope) e a vista "Energia"; **não tem vista de fase**.
+
 #### T54.2. O que a Rede AP recebe e processa (definição de trabalho, rascunho de 29/12/2026; grau 1)
 
 Estabelece, em rascunho **não canônico** e revisável por versão, que a Rede AP, vista como instrumento neutro e já pronta, **recebe informação e processa a forma dela** (o dado, a forma extraída pelo tradutor e a classificação na borda); que "neutra" vale **quanto ao conteúdo** (hipótese) e **não quanto à estrutura** (carrega geometria própria e um fim, o alinhamento); e que, por isso, **não se compara com a convencional como produto inteiro**, mas **tarefa a tarefa** e pela régua própria. Documento: `Ponte/fundamentacao/rede_ap_o_que_recebe_e_processa_definicao_de_trabalho_rascunho.md`. **Decisão do pesquisador:** se vira canônico.
+
+#### T55. Espelho EcoBIP-AP (EEAP): o EcoBIP ao lado da Rede AP, fase a fase (29/12/2026; rascunho; grau 1)
+
+O **EEAP** é o método de continuidade: pôr o EcoBIP **ao lado** da Rede AP, **uma fase de cada vez** (as fases A a H do T54.1), com sete passos: fixar o par; ver a forma (a leitura formal, que vem primeiro); observar no scanner canônico, só leitura; só depois traduzir para o número, com critérios escritos antes; o ping-pong entre os dois lados; o veredito do par; o registro. Inclui a hipótese de partida do pesquisador para a linha D (a fase como o que passa intacto, a amplitude como o que a modulação pode pesar). Documento: `Ponte/fundamentacao/EEAP_espelho_ecobip_ap_metodo_rascunho.md`. **Pendências do pesquisador:** o critério do "neutro"; o que gira; qual "cinco"; se pede uma vista de fase no scanner.
 
 ---
 
