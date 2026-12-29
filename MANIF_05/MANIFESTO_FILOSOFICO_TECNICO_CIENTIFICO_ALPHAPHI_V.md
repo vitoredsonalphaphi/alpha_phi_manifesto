@@ -15,6 +15,10 @@
 ## Abertura — 5º Manifesto Alpha-Phi
 ### A estética deixa de ser álibi da técnica e reivindica o próprio chão
 
+*Florianópolis, 28 de dezembro de 2026*
+
+*O texto abaixo está, de propósito, em dois lugares: aqui, como abertura do Quinto Ciclo, e no fim do Manifesto 04, como fecho.*
+
 *Texto recebido do pesquisador em 28/12/2026, a pedido dele para abrir o Manifesto 05. A autoria da redação não veio rotulada. As palavras entram sem alteração; só o formato dos marcadores foi ajustado.*
 
 O que se abre aqui não é um pedido de licença à engenharia. É a consequência de um deslocamento que começou quase por acaso — quando o termo alinhamento ainda não fazia parte do vocabulário cotidiano, quando o nome Alpha-Phi surgiu no atrito de uma conversa colaborativa e ficou registrado no primeiro manifesto tal como aconteceu — e que agora muda de estatuto.

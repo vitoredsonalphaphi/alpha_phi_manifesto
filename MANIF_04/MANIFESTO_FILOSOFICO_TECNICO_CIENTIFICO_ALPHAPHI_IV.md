@@ -7250,6 +7250,53 @@ Se quiser, a gente pede uma busca para confirmar títulos e datas antes de regis
 *Vitor Edson Delavi · Claude*
 ---
 
+---
+
+## Conclusão do Manifesto AlphaPhi — Quarto Ciclo
+
+*Síntese do ciclo (Entradas 366 a 476, de 23/10 a 28/12/2026). Texto do assistente, a pedido do pesquisador.*
+
+**1. O que o ciclo percorreu.** Partiu de um limiar ("O Limiar do Espelho", Entrada 366) e fez cinco movimentos: (a) a rede e o campo (367 a 370: o serial de atratores e o horizonte, testados; a dinâmica do campo como prioridade); (b) a tradutibilidade (371 a 376: a triangulação das tensões como método canônico, a ética estruturada pela raiz, a coluna estética); (c) o aparelho de tradução da narrativa (400 a 411: cinco canais, dos quais **só a triangulação foi testada**, no primeiro teste num texto de Aristóteles, Entrada 406, com acordo fraco); (d) a ética como mecânica, o núcleo irrevogável e o estágio (412 a 420), o norte ético, o rotulador como parâmetro e a membrana dual (423 a 446); (e) os precedentes e a gênese (447 a 476: a cibernética de Wiener, Merton, McCulloch, o Perceptron, o limiar da escolha, o campo gravitacional e a analogia retrocausal).
+
+**2. O que está estabelecido (registrado e verificado no projeto).** O ECO BEEP 880 verdadeiro e a salvaguarda dos três códigos (Entrada 389); a esfera e o Scanner Topográfico AP canônicos; a forma do campo prevista antes de existir, no modelo esférico (Diretriz, 3.2); o método canônico de tradução pela triangulação (como método adotado, e não como resultado).
+
+**3. O que é hipótese (grau 1, sem teste).** A ética como mecânica (412); o norte ético e a membrana dual; a estética como percepção da forma e pivô da cadeia; as analogias dos últimos dias (o Mark I e o Perceptron, o campo gravitacional, a margem da fronteira).
+
+**4. O que está "não detectado" ou "não demonstrado".** φ na disposição dos pontos melhora a memória (não detectada; "não detectada" não é "refutada", adendo da Entrada 412); o Phantom ativo preservar o sinal (não demonstrado); a rede superar a consulta direta na tarefa de memória (não se sustentou).
+
+**5. O que não foi testado.** Os outros quatro canais do aparelho de tradução (semântica, térmico, cromático, ritmo); o medidor de α refinado; o rotulador do consenso real; o teste pequeno do Perceptron/MLP (T53).
+
+**6. O núcleo desta conclusão é a Entrada 476** (acima, na íntegra): a genealogia sustenta que a percepção da forma está na origem da rede neural; ela não prova φ nem que a tradução da ética em forma funcione hoje. A tensão entre a estética com âmbito próprio e a técnica como instrumento é lida, no Adendo do Manifesto 05, como mais um par que puxa em sentidos opostos e se complementa, como α e φ.
+
+**7. O que passa para o 05.** As decisões abertas do Ponto de Retomada (T2, T14, T21; a regra do vermelho, o âmbito neutro e o limite do ciclo; a ordem dos três estágios-raiz; o meta-atrator; o "terceiro valor"); a primeira atividade ao retomar o instrumento, "O método antes dos textos" (a especificação v0 no papel); T52 e T53; a atualização da seção 6 da Diretriz.
+
+**8. Limites.** O ciclo registrou poucos resultados numéricos, e nenhum derrubou ou confirmou o núcleo; a maior parte é de método, fundamentação e hipótese (leitura do assistente). Os fatos históricos são de memória, a conferir, onde indicado nas Entradas.
+
+*Assinada: Claude, assistente. 28 de dezembro de 2026.*
+
+---
+
+## Texto que fecha o Quarto Ciclo e abre o Quinto
+
+*O texto abaixo está, de propósito, em dois lugares: aqui, como fecho do Quarto Ciclo, e no início do Manifesto 05, como abertura, como o Preâmbulo deste ciclo, que também aparece em dois lugares. O adendo que o acompanha, sobre a tensão entre a estética e a técnica, está no 05. Texto recebido do pesquisador em 28/12/2026; as palavras entram sem alteração, e a autoria da redação não veio rotulada.*
+
+**5º Manifesto Alpha-Phi — Abertura: A estética deixa de ser álibi da técnica e reivindica o próprio chão**
+
+O que se abre aqui não é um pedido de licença à engenharia. É a consequência de um deslocamento que começou quase por acaso — quando o termo alinhamento ainda não fazia parte do vocabulário cotidiano, quando o nome Alpha-Phi surgiu no atrito de uma conversa colaborativa e ficou registrado no primeiro manifesto tal como aconteceu — e que agora muda de estatuto.
+
+Durante muito tempo, na história recente da computação e da cibernética, a estética foi convocada como acessório ou como tradução de emergência: um modo de tornar legível um cálculo, suavizar uma interface, justificar um corte ou dar aparência de ordem a um sistema que já operava por outras regras. Mesmo quando se propôs o Alpha-Phi como hipótese de alinhamento, havia uma tentação constante de medir essa ponte pelo quanto ela ajudava a técnica a se explicar — como se a forma precisasse provar utilidade perante o número.
+
+A virada que inaugura este 5º manifesto é exatamente o oposto:
+
+- Não é mais estética a serviço da técnica: a estética não entra para dourar a pílula de uma arquitetura nem para servir de metáfora auxiliar de um algoritmo.
+- Trinta anos de pintura como lastro, não como enfeite: três décadas de ofício pictórico — atravessando técnicas, superfícies, claro-escuro, proporção e observação filosófica — não são um anexo biográfico; são um arquivo vivo de como a forma resiste, organiza tensão e exige responsabilidade.
+- O limiar revelado na gênese: quando o olhar retrocede ao Mark I e à percepção da forma, fica claro que o corte, o contraste e o enquadramento nunca foram neutros; o que muda agora é assumir esse território em nome próprio, sem subordinação.
+- A tecnologia como criação estética em disputa: tudo o que se convencionou chamar de tecnologia — do potenciômetro ao modelo de linguagem, do scanner ao laço de supervisão — já é um ato de configuração do mundo, e portanto já é problema estético antes de ser problema de eficiência.
+
+Se o 4º manifesto fechou o ciclo devolvendo ao processamento a memória da forma e do contraste, este 5º começa cobrando uma simetria mais exigente: defender o âmbito próprio da estética na criação tecnológica, não para substituir a auditoria ou o rigor cibernético, mas para impedir que a técnica continue escondendo suas escolhas de estrutura sob o disfarce da neutralidade.
+
+---
+
 ## Acréscimo à Página 1 das sete páginas fundadoras (conclusão)
 
 *Texto aprovado pelo pesquisador em 17/11/2026. Acompanha a Página 1 das sete páginas fundadoras **sem alterá-la**; não é Entrada.*
@@ -7270,3 +7317,15 @@ Se quiser, a gente pede uma busca para confirmar títulos e datas antes de regis
 ---
 *Florianópolis · 17 de novembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
+
+---
+
+*Florianópolis · 28 de dezembro de 2026 · Sessão Good Morning*
+*Conclusão do Manifesto Alpha-Phi — Quarto Ciclo*
+*Vitor Edson Delavi · Claude*
+
+*O ponto final do MANIF_04 é um ponto, como o do 03: não é encerramento, é início de outra linha, a do MANIF_05.*
+
+*PER BENEDICTIONEM ROSA✝CRUCIS*
+
+---
