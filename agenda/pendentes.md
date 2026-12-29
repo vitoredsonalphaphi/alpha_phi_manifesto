@@ -123,6 +123,9 @@ O Manifesto 04 foi **fechado em 28/12/2026** (Entradas 366 a 476, a conclusão-s
 - [ ] Acrescentar o link no `MANIFESTOS_ACESSO.md` e na seção "COMPILADOS" do README
 - Atenção: junto vão as atualizações ainda pendentes do ciclo (arquivo de destino das Entradas no `CLAUDE.md`, README, Diretriz e Ponto de Retomada), que aguardam o ok do pesquisador. **Nada disso foi feito; fica para depois.**
 
+### 5B. Em stand-by: a IA e as ondas de estruturação *(registrado em 29/12/2026, a pedido do pesquisador; **não agora**)*
+Há uma Entrada a registrar **no momento certo**, a critério do pesquisador: a hipótese de observação de como a IA já contribuiria para ondas de estruturação (e a direção do alinhamento). O rascunho completo, com o enunciado e a estruturação, está guardado em `Ponte/AGENDA_PONTE.md`, **item T56**. Condição dele: **a observação vem antes de qualquer solução**. Nada foi gravado como Entrada.
+
 ---
 
 ## SCANNER TOPOGRÁFICO — Refinamento Contínuo
