@@ -69,6 +69,14 @@ Cada item recebe um de quatro rótulos: **comparável**, **parcialmente compará
 ### Observação 3 (29/12/2026): a ordem de trabalho
 Seguir pela **linha B** (as bandas em φ e as cascas, já presentes na Rede AP) e depois pela **C** (a coerência por banda e o Sépstro por casca), **uma de cada vez**, aplicando o **critério de classificação** e o **critério de avaliação**; a **linha D** (o envelope) **por último**. A Entrada com este conjunto **fica para depois**, quando o pesquisador decidir.
 
+### Observação 4 (29/12/2026): a rotação como verificação gradual da amplitude, e a estética como campo de tradução (leitura do pesquisador; grau 1, sem teste)
+**A rotação.** Para o pesquisador, as rotações são as **verificações graduais da amplitude**; na Rede AP, elas **observam o que precisa fazer referência ao consenso, ao repositório do norte ético**. **Lido no código do EcoBIP:** a cascata de cinco passos mede a coerência, modula a amplitude e mede de novo (um laço de medir e modular; o agente roda 20 ciclos). **Correspondência candidata:** no EcoBIP, a coerência que guia a modulação é **interna** (a entropia da distribuição das magnitudes); na Rede AP, o que guiaria a modulação seria a **afinidade com o campo do consenso** (o norte ético, Entradas 433 a 435).
+**A estética.** O **campo de forma** do áudio (que deu o campo harmônico) e o **campo de forma das noções da ética** se ligam por isomorfismo, e a **estética é o campo de tradução** entre os dois ambientes (Entradas 463 e 469).
+**O campo harmônico.** O pesquisador propõe que ele se refere ao **significado do consenso** da narrativa ética que serve de diretriz para proporcionar o atrator na rotação da amplitude, na Rede AP. **Decisão pendente dele:** (a) o campo harmônico é o **resultado** da rotação, e o consenso é a **referência** que a guia (a leitura registrada na distribuição de 25/11), ou (b) o campo harmônico **é** o consenso. Está na **Entrada 482**.
+
+### Nota de correção (29/12/2026), sobre "a correspondência mais fraca"
+Na Observação 2, o cuidado (c) diz que a rotação é a linha com a correspondência mais fraca. O pesquisador discorda, e a distinção correta é a de **dois eixos**: no **vínculo conceitual**, a rotação é **forte**; no **estado operacional** (a definição da operação e a evidência), ela está **aberta** (a operação é "a definir" e a Etapa EB não se sustentou). "Mais fraca" valia **só para o segundo eixo**. O texto original **fica**, e esta nota o corrige.
+
 ---
 *Florianópolis · 29 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
