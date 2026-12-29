@@ -705,6 +705,29 @@ A frase "φ na disposição dos pontos não melhorou a memória em três testes"
 
 **Ligações:** Entradas 369, 389, 404, 469, 478 e 479; T47 (abrangências); T53 (o Perceptron como linha de base); Diretriz, seções 3.1 e 5.
 
+#### T54.1. Mapa das fases da rotação do ECO BEEP 880 (rascunho de 29/12/2026; só no papel, nada executado; grau 1)
+
+**O pedido.** O pesquisador quer saber em quais **ambientes da Rede AP**, e também **do tradutor** (a ideia de hoje: a mesma rotação serve a dois estágios), cada fase da rotação do EcoBIP teria correspondência. Primeiro o **mapa formal** (a leitura isomórfica); os critérios numéricos vêm depois, traduzidos para a linguagem dele.
+
+**O link já registrado.** A ponte entre o campo de forma do sinal de áudio e o campo de forma da estética e da Rede AP está nas Entradas **463** (a esfera como forma comum da emissão e da recepção), **469** (o ECO BEEP 880 como semente de estrutura), **464** (a "outra oitava") e **389** (o EcoBIP processado na esfera). **Ainda não registrada:** a ideia dos **dois estágios de rotação** (a Rede AP e o tradutor).
+
+**O achado que ancora o mapa (por código, só leitura).** O envelope do EcoBIP, `cos(2π·n/φ)`, **é o cosseno da longitude** do ponto n numa espiral de ângulo áureo: `cos(2π·n/φ) = cos(n · 137,5078°)`. Com a constante da Grade Esférica v1, para i = 1 a 33 059, a diferença máxima é **2,2 × 10⁻¹¹** (arredondamento de ponto flutuante); a identidade é algébrica. Logo, **os pontos da Rede AP já estão no ângulo que o EcoBIP usa**, e o envelope aplicado ao índice do ponto seria **cos(longitude)**, uma modulação azimutal de ordem 1. Candidato a resposta para "o que gira e em qual fase": a **posição do ponto na espiral**; a fase é a **longitude**. Identidade: certa. Utilidade para a Rede AP: **hipótese de grau 1, sem teste**. No EcoBIP, a "rotação" é um **envelope de amplitude com a fase preservada**; nada gira no espaço.
+
+| Fase do EcoBIP | Na Rede AP | No tradutor | Estado e grau |
+|---|---|---|---|
+| **A.** Portadora híbrida (2/3 de onda quadrada de 880 Hz e 1/3 de FM-φ; α* = 1/3) | O Phantom (E11) e o fundo do campo como portadora; a pista da memória | O texto bruto e a captação: a narrativa como portadora ("O método antes dos textos") | Phantom: testado, negativo; tradutor: hipótese. O α* = 1/3 do EcoBIP **não é** a constante α = 1/137. Grau 1 |
+| **B.** Bandas em proporção φ (de f a f·φ) | As cascas r = φ^−k com F(15−2k) pontos e os pontos encaixados (E08, E15) | Os níveis de abrangência e as "subfrequências" das fichas; os níveis da progressão do contraditório (404) | Rede AP: já presente (canônico). Tradutor: hipótese de grau 1 |
+| **C.** Coerência por banda (1 − entropia normalizada) | O Sépstro (Coh + Entr = 1) por casca; o medidor de α (445); a conclusão da régua própria (E25) | A tensão de cada trecho: a curva de tensão (407) e a triangulação (e + x + t = 1) | Já presente como lei no projeto; ligação com o tradutor: analogia de grau 1 |
+| **D.** A rotação: envelope `1 + coerência·φ^β·cos(2π·n/φ)`, fase preservada | A longitude dos pontos (i · 137,5°): o envelope seria cos(longitude), guiado pela coerência, por casca. Candidatos para "o que gira": a posição na espiral; a ordem de instalação das memórias; o ciclo de reprojeção | Cada novo triângulo da progressão girado de 137,5° em torno do centro (Entrada 479); a sequência de ciclos | Resposta candidata: a posição. A rotação só existe como modulação. Hipótese de grau 1 |
+| **E.** Memória de 1/φ entre os passos | A passagem entre as etapas do cultivo (34, 233, 610) e a reprojeção (E14); a afinação do fundo (E17). Não achei a mistura 1/φ nos arquivos conferidos | A transição entre degraus e a transição dual residual (444); os ganchos entre níveis (404) | Extensão real (proposta da 469); não testada |
+| **F.** Cascata de 5 passos (os pontos de dobra) | As cinco membranas (443) ou as cinco esferas em revezamento (469) | Os cinco passos da triangulação (canônico), os cinco canais ou os cinco valores da progressão (404) | **Ambiguidade antiga:** o "cinco" tem ao menos cinco candidatos (canais, estágios da atitude, membranas, valores da progressão, passos do EcoBIP); não se sabe se é o mesmo cinco. Grau 1 |
+| **G.** Agente: β por banda guiado pela coerência relativa, alvo φ^(3·coerência), teto φ³, 20 ciclos | O previsor (E18) e o batedor (E19); um regulador por casca | O rotulador e a classificação na borda, que desce ao início do processamento (o eixo) | A Etapa EB (o previsor com essa estrutura) **não se sustentou**: o ganho veio do β médio maior. Grau 1 |
+| **H.** Parada (no canônico: 20 ciclos fixos; a 469 cita coh ≤ 0,382) | A selagem (SEAL = 1/φ) e o fim do ciclo da membrana | O limite do ciclo (decisão aberta do pesquisador) | Aberto |
+
+**Regra de leitura.** "Já presente" quer dizer que o elemento existe e foi usado; **não** que a φ tenha sido provada útil (o φ na disposição dos pontos foi "não detectado" em três testes). O EcoBIP fornece a **estrutura do ambiente**; **o que se rotaciona em cada ambiente é uma decisão a tomar**, e as linhas D e F são as mais abertas.
+
+**Pendências do pesquisador:** decidir o que gira (linha D); qual "cinco" (linha F); e se a ideia dos dois estágios de rotação vira Entrada. A reformulação dos critérios de êxito e de falha no modo formal (a opção 3) fica para depois.
+
 ---
 
 *Vitor Edson Delavi · Florianópolis · Sessão Good Morning*
