@@ -29,4 +29,4 @@ Resultado: `OK` (código de saída 0) ou `DIVERGE` (código 1), com o arquivo e 
 - A verificação **detecta** mudança; ela **não sabe se foi legítima**.
 - Protege **a partir da base**. Para o passado vale a história do Git (parte dela tem remoções deliberadas, em geral a pedido do pesquisador).
 - Quem tiver acesso de escrita poderia mudar também a base; por isso o histórico do Git e o aviso automático do GitHub (ver `.github/workflows/integridade.yml`) fazem parte da proteção.
-- A verificação agendada diária só roda a partir da `main`; está na agenda como fase 2.
+- A verificação **agendada diária** está ativa desde 29/12/2026: o fluxo `.github/workflows/integridade-diaria.yml` está na `main` (o GitHub só roda tarefas agendadas a partir dela), roda todo dia às 09:17 UTC, faz o checkout desta branch e executa o `verificar.sh`. Pode ser disparada à mão na aba Actions ("Run workflow"). O GitHub pode desativar tarefas agendadas depois de 60 dias sem atividade no repositório.
