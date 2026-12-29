@@ -738,6 +738,8 @@ Estabelece, em rascunho **não canônico** e revisável por versão, que a Rede 
 
 O **EEAP** é o método de continuidade: pôr o EcoBIP **ao lado** da Rede AP, **uma fase de cada vez** (as fases A a H do T54.1), com sete passos: fixar o par; ver a forma (a leitura formal, que vem primeiro); observar no scanner canônico, só leitura; só depois traduzir para o número, com critérios escritos antes; o ping-pong entre os dois lados; o veredito do par; o registro. Inclui a hipótese de partida do pesquisador para a linha D (a fase como o que passa intacto, a amplitude como o que a modulação pode pesar). Documento: `Ponte/fundamentacao/EEAP_espelho_ecobip_ap_metodo_rascunho.md`. **Pendências do pesquisador:** o critério do "neutro"; o que gira; qual "cinco"; se pede uma vista de fase no scanner.
 
+**Versão 2 do EEAP (29/12/2026, tarde):** antes de qualquer critério de êxito e falha (que "queima etapas"), vêm dois critérios **anteriores e que não são testes**: o **critério de classificação** (o que conta como neutro) e o **critério de avaliação** (o que é comparável entre o EcoBIP e a Rede AP, e o tradutor), com a forma tratada **nos mesmos moldes do EcoBIP**. O passo "traduzir para o número" fica adiado até depois deles. Ver a "Versão 2" no documento do EEAP.
+
 ---
 
 *Vitor Edson Delavi · Florianópolis · Sessão Good Morning*

@@ -28,5 +28,27 @@
 **7. O que falta decidir (pesquisador).** O critério do "neutro"; o que gira (linha D); qual "cinco" (linha F); se pede uma **vista de fase** no scanner (um teste paralelo).
 
 ---
+
+## Versão 2 (29/12/2026, tarde): a ordem dos critérios
+**Mudança.** Antes de qualquer critério de êxito e falha, vêm dois critérios **anteriores**, que **não são testes**: o **critério de classificação** e o **critério de avaliação**. O passo 4 da versão 1 (traduzir para o número) só acontece depois deles, e só se o pesquisador decidir.
+
+**A. Critério de classificação (o que conta como neutro).** Dentro da informação que entra na Rede AP, **o que a rotação não pode tocar**: as estruturas de processamento das ferramentas que já vêm com a informação (por exemplo, as de um vídeo) e os valores numéricos e monetários; a ética age **na raiz da interpretação de algo mais amplo**, e não na raiz das ferramentas. Em linguagem de forma: **a fase é o que passa intacto; a amplitude é o que a modulação pode pesar**. **Fixado antes de olhar os dados.** Define quem é "neutro"; **não é, ainda, um teste**. *(Só quando o pesquisador o decidir, ele vira teste: depois da modulação, o neutro sai idêntico ao que entrou.)*
+
+**B. Critério de avaliação (o que é comparável).** Para dizer que **uma fase do EcoBIP tem correspondente** na Rede AP (ou no tradutor), avalia-se, **por par**, se **as duas estruturas têm em comum**:
+1. **A mesma natureza de forma:** uma **distribuição de energia sobre um conjunto ordenado por escala** (no EcoBIP, o espectro de magnitudes nas bandas em φ; na Rede AP, o campo nos pontos e nas cascas; no tradutor, a tensão ao longo da narrativa).
+2. **A mesma operação:** a modulação **pesa** uma parte e **preserva** outra (amplitude e fase).
+3. **A mesma escala:** a ordem de grandeza em φ (as bandas f a f·φ; as cascas φ^−k).
+4. **A mesma ordem de passos:** a sequência das fases (A a H do T54.1) e o que se repete.
+5. **O mesmo resultado a observar:** no EcoBIP, o **campo harmônico** como organização da forma (a coerência por banda); o que seria o equivalente na Rede AP e no tradutor.
+6. **A extensão a outros substratos:** a forma tem de ser **extraível** (o tradutor) para o mesmo método servir a áudio, vídeo, texto e narrativa.
+Cada item recebe um de quatro rótulos: **comparável**, **parcialmente comparável**, **não comparável** ou **a definir**. **É avaliação, e não medida.** O rotulador é um parâmetro (Entrada 437).
+
+**C. A forma, nos mesmos moldes do EcoBIP.** O EcoBIP tratou a forma como **distribuição espectral** (a energia por banda em φ e a coerência, 1 − entropia normalizada); o campo harmônico apareceu **porque o sinal de áudio forneceu essa forma**. Para migrar, **a Rede AP e o tradutor precisam fornecer uma forma de natureza comparável**; o link já está registrado (Entradas 463, 464 e 469: o campo de forma do áudio e da estética). O que o pesquisador observou, **que a forma da Rede AP já se liga à forma que o tradutor busca traduzir**, é **hipótese de grau 1, com apoio nesses registros e sem teste**.
+
+**D. A ordem de trabalho, por par.** Fixar o par → ver a forma → observar no scanner (só leitura) → **classificar (A)** → **avaliar a comparabilidade (B)** → **só então**, se o pesquisador decidir, **critérios de êxito e falha e medida** → ping-pong → veredito → registro.
+
+**E. Por onde começar (proposta).** Pela **linha D** (a rotação), aplicando **A** e **B** num primeiro exercício **só no papel**, com o scanner em leitura.
+
+---
 *Florianópolis · 29 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
