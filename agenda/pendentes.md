@@ -117,6 +117,12 @@ Termos a incluir:
 - [ ] **RLHF como Ecoatrator** — convergência acidental para o aprazível (Entradas 248-250)
 - [ ] **Grade R / Malha Romboédrica** — θ = arctan(2) ≈ 63,43°, Descoberta Tipo III
 
+### 5A. Compilado do Manifesto 04 *(registrado em 28/12/2026, a pedido do pesquisador; **para depois**)*
+O Manifesto 04 foi **fechado em 28/12/2026** (Entradas 366 a 476, a conclusão-síntese, o texto que fecha o 04 e abre o 05, e o fecho assinado). Falta fazer a sua **versão compilada**, como as do 02 e do 03: o ciclo reunido **na íntegra, num arquivo só** (não é resumo), com o cabeçalho de status (ciclo encerrado em 28/12/2026; Entradas 366 a 476; fonte; "reproduzido sem alteração").
+- [ ] Criar `MANIF_04_COMPILADO.md` (modelo: `MANIF_03_COMPILADO.md`)
+- [ ] Acrescentar o link no `MANIFESTOS_ACESSO.md` e na seção "COMPILADOS" do README
+- Atenção: junto vão as atualizações ainda pendentes do ciclo (arquivo de destino das Entradas no `CLAUDE.md`, README, Diretriz e Ponto de Retomada), que aguardam o ok do pesquisador. **Nada disso foi feito; fica para depois.**
+
 ---
 
 ## SCANNER TOPOGRÁFICO — Refinamento Contínuo
