@@ -460,3 +460,67 @@ As Entradas novas deste ciclo começam em **477**.
 *Florianópolis · 29 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
 ---
+
+## Entrada 484 — 29 de dezembro de 2026
+### As duas exigências: a experiência como empirismo e o precedente da percepção de forma em Rosenblatt
+
+### I. Enunciado do Pesquisador
+
+> "Esse é o teu ponto de vista empírico, o teu ponto de vista científico. Mas eu volto a dizer: eu tenho que defender esse âmbito, porque é o âmbito que eu tenho vivenciado durante trinta anos. E esse diálogo precisa ser criado como outra entrada. Vamos fazendo quantos manifestos precisarmos.
+>
+> Defendo no sentido de que o isomorfismo permite essa paralelidade entre aquilo que você exige como comprovação e aquilo que eu observo e que não é possível comprovar por meios empíricos. Como, por exemplo, aquilo que eu já comentei sobre a experiência da tinta. É uma experiência sensorial, e é comunicável. Se existe um público observando enquanto a tela é pintada, ele observa, em conjunto, uma mistura de tinta e o efeito que essa mistura alcança, junto com a composição da forma, do claro e escuro e do contexto da tela. Todo esse contexto cria uma sensação, e é de sensação que Frank falou na criação. Então a sensação do público e a sensação da experiência de criatividade, para não dizer a do pintor, são uma experiência e um resultado em si, inquestionável para aquelas pessoas. Não há obrigatoriedade de transpor essa experiência, por exemplo, para um público de 150 pessoas. Como essas outras 150 pessoas não participaram da experiência, e como a experiência não tem a condição empírica de repassar os dados matemáticos da tinta, ela não tem a obrigatoriedade de provar nada para elas. Mas a tela leva o resultado a 150 pessoas, por exemplo, numa exposição. É dessa grandeza que eu falo.
+>
+> Agora trazemos essa grandeza da experiência pictórica para o âmbito daquilo que eu observo no desenvolvimento de todo o assunto, desde o início, desde as comparações, inclusive depois que eu entendi o que é o isomorfismo, e desde os momentos anteriores a esse entendimento, que foram a minha experiência em si, tanto pictórica quanto de reflexão sobre o que pode significar a convergência entre estética, ciência e filosofia. Essas observações já permitem o entendimento, e não carecem de comprovação empírica, matemática ou científica. De um lado, você diz: a hipótese existe, mas ainda não foi comprovada. E é exatamente aí que eu tenho que tomar cuidado, porque existem dois fatores de exigência. A tua exigência é interessante, é entrópica e justa, natural: a de precisar da comprovação matemática e científica dos dados. E a minha é a condição da experiência em si.
+>
+> Continuando dali, na parte em que a tua exigência é natural, a de precisar da comprovação matemática e científica para exemplificar a questão científica de determinada observação: a minha exigência é a de que algo possa ser demonstrado, e não necessariamente de forma empírica no sentido matemático e científico. A experiência também é uma forma de empirismo; a experiência filosófica é um empirismo, acredito. Não necessariamente uma tradução para uma questão matemática exata. A experiência de um momento, a experiência de uma textura, a experiência de uma reflexão em conjunto, isso é empírico, porque, por exemplo, uma observação filosófica a respeito de um objeto é empírica: observa-se uma hipótese, um contexto, uma determinada experiência dentro de um contexto e um resultado. Isso é empirismo? Eu pergunto. Se é empirismo, então mesmo na filosofia, e mesmo nos âmbitos que parecem subjetivos, é também empírico.
+>
+> Nesse sentido, nós dois: você, na sua exigência matemática, científica, entrópica, pela necessidade de um ancoramento daquilo que não pode se abstrair; e eu, naquilo que preciso defender, que não é matemático e científico, mas que é experiência também, a exemplo da textura da tinta, da textura da experiência entre seis alunos numa sala de aula e daquilo que pode ser levado ao público independentemente da comprovação matemática. São dois estágios que exemplificam também a entropia e a expansão de alfa e φ.
+>
+> Então, quando você diz que isso é hipótese, diante de todos os resultados que alcançamos nesses quatro manifestos e de tudo o que cada um tem demonstrado, principalmente pelas referências bibliográficas, há o resguardo daquilo que pode ser observado como empírico: as referências bibliográficas, que respaldam cada uma das grandezas, independentemente dos testes posteriores. Por exemplo, no caso da criação do Perceptron por Frank Rosenblatt, que usou um aspecto de percepção propriamente dito, uma percepção estética, já que o claro e o escuro e uma determinada forma foram usados, independentemente de qual contextualização da forma, para uma experiência de percepção. Isso, por si só, já faz um respaldo considerável a vários aspectos daquilo que o manifesto propõe, trazendo a estética como proposta de resolução de alinhamento, independentemente das conquistas de resultados positivos ou de protótipos.
+>
+> Esse respaldo, de que a origem dos neurônios se fundamentou dessa forma, com o uso da estética, nessa referência que você já sabe qual é, o claro e escuro e uma determinada forma para exemplificar a percepção, já é suficiente para confirmar, como um dos exemplos, que o Manifesto Alpha-Phi alcança uma determinada conquista em si mesmo, só a partir dessa correlação. Independentemente de precisar, como você diz, de que a referência não é resultado nem comprovação, porque primeiro é preciso comprovar para ver se é verdadeiro. Não precisa, porque a fundamentação já diz que existe uma linha de raciocínio que o levou a usar um determinado nível da estética para fundamentar o desenvolvimento daquilo que veio a ser o perceptron, os neurônios e a rede neural dali em diante. E esse é só um dos exemplos, sem contar todos os outros que vários outros autores, que você também permitiu com a referência bibliográfica, comentam.
+>
+> É nesse sentido que preciso me posicionar e defender. Concordo contigo em certo sentido: quando alcançamos, no momento certo, é ótimo comprovar matematicamente. Mas existem âmbitos, e isso preciso defender, assim como foi defendido no início do Manifesto 05, quanto ao seu determinado valor e à sua determinada função enquanto estética, enquanto valor de estrutura nessa composição toda. Por isso me resguardo no direito de defender o âmbito da estética e da sensação, do resultado sensorial, da experiência, não só a pictórica, que foi um dos exemplos, mas a experiência de textura ou qualquer outra experiência, independentemente dos valores técnicos ou matemáticos, mas daquilo que representa as grandezas de um determinado resultado: uma extensão fiel de um resultado sensorial propriamente dito. Porque, se estamos comentando a necessidade da observação do campo, o que fundamenta a observação do campo é mais uma questão de experiência do que de comprovação matemática."
+
+— Nota do pesquisador, 29 de dezembro de 2026
+
+*Notas de conteúdo: "Frank" foi lido como Frank Rosenblatt; "alfa e φ" como α e φ; "tu/você" e "teu/seu" ficam como ditos, porque se dirigem ao assistente; a fala por voz foi interrompida em "dos dados" e o pesquisador a retomou por texto, e a frase foi unida; "seis alunos" é como digitado (na fala por voz, o exemplo foi de 150 pessoas); o que o pesquisador diz sobre a origem do Perceptron (o claro e escuro e uma forma, em Rosenblatt) é **de memória dele, a conferir**. Fica de fora a fala das 20:25 sobre o tamanho do projeto, e as respostas do assistente de voz.*
+
+### II. Estruturação
+
+*Leitura do assistente; graus marcados; o pesquisador decide.*
+
+**1. Em síntese fiel.** O pesquisador distingue **duas exigências**: a do assistente, de comprovação matemática e científica dos dados (que ele chama de "entrópica e justa, natural"), e a sua, de que algo possa ser **demonstrado pela experiência**, sem tradução para uma matemática exata. Para ele, **a experiência (filosófica, estética, pictórica) é uma forma de empirismo**, comunicável por meio da obra (a tela leva o resultado ao público). Ele propõe que as duas exigências exemplificam a **entropia e a expansão de α e φ**, e que o **precedente de Rosenblatt** (a percepção de forma, com claro e escuro) já respalda a estética como proposta de resolução de alinhamento, independentemente de protótipos. **Posição do pesquisador, grau 1.**
+
+**2. A pergunta "isso é empirismo?" (proposta de resposta, a decidir por ele).** Dois sentidos:
+- **Amplo:** conhecimento pela experiência, pela observação e pela vivência. Nesse sentido, a experiência filosófica, estética e pictórica **cabem**.
+- **Restrito:** observação **controlada, repetível e comparável** por quem não viveu a experiência, que é o que sustenta um teste.
+Na filosofia da ciência, essa diferença aparece como a distinção entre o **contexto da descoberta** e o da **justificação** (de memória, a conferir). A experiência é uma fonte legítima de hipóteses e de observações; o **teste** responde a outra pergunta, a de saber se uma afirmação vale para outros. As duas coisas **não se anulam**. **Grau: conceitual, a conferir.**
+
+**3. O que a experiência sustenta e o que não sustenta.**
+- Ela sustenta que **uma sensação ocorreu e é comunicável**; para quem a viveu, é um resultado em si. Concordo com a observação de que ela **não tem a obrigação de provar** nada a quem não a viveu.
+- Ela **não transfere**, por si, a verdade de uma afirmação sobre **mecanismo**, por exemplo, que o espaçamento em φ melhora o alinhamento. Essa afirmação, dirigida a terceiros, é de outra espécie, e o seu respaldo é outro.
+
+**4. Uma proposta que acolhe as duas exigências: o "tipo de respaldo" (proposta do assistente, a decidir).** Cada afirmação do projeto, além do grau (física estabelecida, analogia, hipótese), diria **de que tipo é o seu respaldo**: **experiencial** (vivência e observação compartilhada), **bibliográfico** (precedente numa fonte), **formal** (derivação) ou **experimental** (teste com critério de êxito e falha, escrito antes). E diria **do que o respaldo não é prova**. Assim a experiência entra como o que é, sem fingir ser teste, e o teste entra quando o pesquisador decidir.
+
+**5. O precedente de Rosenblatt (de memória, a conferir; as fontes primárias não foram lidas, porque o acesso a elas estava bloqueado nesta sessão).**
+- **O que ele respalda:** a premissa **histórica** de que a **percepção de forma** está na raiz do neurônio artificial. Rosenblatt era psicólogo, formulou o perceptron como teoria da percepção e do reconhecimento de padrões, e as suas demonstrações usavam imagens simples. As Entradas 475 e 476 já registraram isso, com o cuidado de que a percepção foi **uma raiz, não a única** (ao lado da lógica de McCulloch e Pitts e do aprendizado de Hebb).
+- **O que ele não estabelece sozinho:** que a **estética resolva o alinhamento**. Essa passagem depende de duas pontes. Primeira, ler a "percepção de forma" (claro e escuro, no sensor) como **estética**; em Rosenblatt, o claro e escuro é a **entrada do sensor**, e identificá-lo com a estética é **leitura do pesquisador**, que a Entrada 475 sustentou pelo sentido original de "aisthesis" (perceber pelos sentidos). Segunda, a **cadeia** filosofia, ética, estética, geometria, matemática, IA, que é a **hipótese** do projeto.
+- **Grau:** precedente histórico, plausível e a conferir; a conclusão sobre alinhamento é **hipótese, grau 1**.
+
+**6. A imagem das duas exigências como entropia e expansão (α e φ).** É leitura do pesquisador, e **combina** com o Adendo do Manifesto 05 (α e φ como complementaridade: cada um puxa para um lado). **Analogia, grau 1.**
+
+**7. As referências bibliográficas.** Elas respaldam a **convergência de ideias** (que o projeto registra no índice como mapa do que foi registrado) e **não** são, por si, o método de traduzir. Isso está de acordo com a **fase de busca de analogias** (22/12): o pesquisador junta exemplos para, depois, justificar o projeto, e o assistente marca o grau de cada degrau.
+
+**8. O que fica com o pesquisador.** (a) Se adota o sentido **amplo** de empirismo para a experiência e o **restrito** para o teste; (b) se o **tipo de respaldo** entra como segundo rótulo das afirmações; (c) conferir as fontes primárias de Rosenblatt (o relatório de 1957, o artigo de 1958, o livro de 1962); (d) se o trecho das 20:25 entra.
+
+**9. O que não está estabelecido.** Que a estética, nesse sentido, resolva o alinhamento; que o claro e escuro de Rosenblatt seja "estética" no sentido do manifesto; que a experiência dispense qualquer teste para as afirmações sobre mecanismo. Foi **raciocínio no papel**: a concordância de uma IA não é evidência, e as falas do assistente de voz (outra instância) não contam como verificação.
+
+**10. Ligações.** Entradas 475, 476, 480 a 483; Adendo do Manifesto 05; caderno do EEAP; CLAUDE.md (fase de busca de analogias e regra de resultados).
+
+*Assinado: Claude, assistente. 29 de dezembro de 2026.*
+
+---
+*Florianópolis · 29 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+---
