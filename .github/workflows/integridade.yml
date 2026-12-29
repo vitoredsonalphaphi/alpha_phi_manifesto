@@ -1,0 +1,19 @@
+name: Integridade dos manifestos
+
+# Roda a verificação somente-leitura a cada push na branch de trabalho e sob demanda.
+# Se algo divergir, a execução fica vermelha e o GitHub avisa o dono do repositório.
+on:
+  push:
+    branches: ["claude/good-morning-N6f3S"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar a integridade
+        run: bash INTEGRIDADE/verificar.sh
