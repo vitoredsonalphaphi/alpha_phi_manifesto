@@ -1,0 +1,21 @@
+name: Integridade diária dos manifestos
+
+# Roda todos os dias e sob demanda. Faz o checkout da branch de trabalho (onde estão os manifestos
+# e o verificador) e roda a verificação somente-leitura. Se algo divergir, a execução fica vermelha.
+on:
+  schedule:
+    - cron: "17 9 * * *"   # 09:17 UTC todos os dias (06:17 em Florianópolis)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/good-morning-N6f3S
+      - name: Verificar a integridade
+        run: bash INTEGRIDADE/verificar.sh
