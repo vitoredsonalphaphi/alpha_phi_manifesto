@@ -90,6 +90,12 @@ Na Observação 2, o cuidado (c) diz que a rotação é a linha com a correspond
 
 **Pendências do pesquisador:** o texto da indução; o critério de concordância entre os canais; a independência dos canais.
 
+### Observação 6 (29/12/2026): a lacuna como orientação, e o que a geometria precisa fornecer (grau 1, sem teste)
+**A lacuna.** A operação da rotação sobre significados (**qual matemática**: qual variável muda a cada passo e qual operação a transforma) **ainda não está definida**. O pesquisador lê isso como **resultado**: **"a falta de resultado também é resultado"**, porque **indica o que precisa ser buscado da geometria**. É análogo ao "não detectado não é refutado" do projeto.
+**O que a geometria precisa fornecer** (o que a rotação pede): **(1)** um **espaço de significados** (o que é um ponto); **(2)** uma **métrica**: o que é **distância** e **ângulo** entre significados (a "proximidade"); **(3)** uma **regra de rotação**: como, a cada passo, a **amplitude** de cada item é ajustada conforme a **proximidade ao consenso**; **(4)** uma **medida de coerência plural** (a coerência não dogmática), no lugar da coerência interna do EcoBIP. **Candidatos já no projeto (a avaliar):** a semântica como geometria (Entrada 376), os vetores semânticos como "outra oitava" (464) e o topográfico da semântica (466).
+**Como a geometria chega:** pela **cadeia** (filosofia, ética, estética, geometria): o que a rotação pede, no estágio de chegada, **orienta** o que o estágio da geometria deve entregar (a leitura retrospectiva, Entrada 429, e o refluxo, Entradas 344, 382 e 383), **informado pela tradução**, através da estética e da identificação do que há de estética na ética.
+**Pendência:** definir a matemática da rotação sobre significados, com o critério de classificação e o de avaliação da versão 2 vindo antes de qualquer critério de êxito e falha.
+
 ---
 *Florianópolis · 29 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
