@@ -1,6 +1,5 @@
 # Agenda Alpha-Phi — Pendentes e Próximos Passos
 **Atualizada em: 14 de outubro de 2026** (seção de verificação do GitHub corrigida: histórico completo desde 05/03/2026)
-**Revisada em 30 de dezembro de 2026**, a pedido do pesquisador (ver "Revisão de 30/12/2026" no fim; o que não tem evidência de estar feito continua aberto).
 
 ---
 
@@ -57,7 +56,6 @@ A versão de 10/10/2026 desta seção afirmava que **não existia commit anterio
 ## LEITURA PRIORITÁRIA — FUTURO RECENTE
 
 ### 0. Revisão da sequência conclusiva do Manifesto 03
-*A conferir (30/12/2026): o Manifesto 03 foi encerrado em 23/10, com a Entrada 251 por último e "Trinta Anos de Empenho" antes, como manda a regra de ordem; ver se a leitura das Entradas 252 a 259 ainda interessa.*
 **Contexto:** Quando a Entrada 251 (A Utopia como Conclusão — Quarta Parede) foi fixada como conclusão, a entrada imediatamente anterior era a **Entrada 250** ("O Projeto como Prova"), com link filosófico direto. Desde então foram adicionadas 8 entradas (252–259), e a entrada agora adjacente à conclusão é a **Entrada 255** ("A Terceira Estrutura").
 - [ ] Ler as entradas 252–259 no papel (ou no GitHub) e verificar se o link filosófico 250→251 foi respaldado ou distanciado pelas novas entradas
 - [ ] Se necessário, reordenar as entradas recentes para que a de maior afinidade com 251 fique como última antes da conclusão
@@ -81,7 +79,6 @@ Ordem de prioridade (anterioridade máxima primeiro):
 **Próxima etapa:** Patente de Invenção para o método EcoBIP (agente de PI)
 
 ### 2. Repositório público no GitHub
-*A conferir (30/12/2026): as sessões de dezembro trataram o repositório como público; conferir na página do GitHub e, se for o caso, marcar. A visibilidade não pôde ser verificada daqui.*
 - [ ] Tornar `github.com/vitoredsonalphaphi/alpha_phi_manifesto` público
 - Todos os links compartilhados hoje retornam 404 enquanto privado
 - Pré-requisito para INPI e para qualquer colaboração institucional
@@ -110,7 +107,6 @@ Para parceiro real de laboratório — Stage 4 da cadeia de 7 estágios.
 - Aguarda: repositório público + parceiro identificado
 
 ### 5. Glossário — atualização com novos termos
-*Conferido em 30/12/2026: nenhum dos termos abaixo está em `_CHAVES/GLOSSARIO.md` nem em `MANIF_02/_GLOSSARIO.md`; o item continua aberto.*
 Arquivo: `_CHAVES/GLOSSARIO.md` (commitado, expansão contínua)
 Termos a incluir:
 - [ ] **Invariante de Padrão** — a mecânica entrópico-expansiva comum a múltiplos substratos
@@ -194,7 +190,6 @@ Enunciado original: *"O inteiro é o atrator. A constante é a entropia."*
 - [ ] Desenvolver como tratado filosófico — candidato a capítulo do artigo arXiv
 
 ### 7. Enunciados — Justiça: Ponto e Campo
-*Registro de um fato (30/12/2026), sem ação: o arquivo abaixo traz no topo "LOCAL ONLY — não commitar", mas está **rastreado pelo git desde 14/06/2026**, na branch de trabalho (não está na `main`). O que fazer com isso é decisão do pesquisador.*
 **Arquivo:** `agenda/enunciados_justica_campo_ponto.md` (08/06/2026)
 Dois enunciados preservados em íntegra — não foram transformados em entradas do manifesto.
 - Enunciado 1: justiça como observação de ponto vs. campo — expectativa imediata vs. coerência de contexto
@@ -202,7 +197,6 @@ Dois enunciados preservados em íntegra — não foram transformados em entradas
 - [ ] Decidir: estruturar como entradas do manifesto ou reserva filosófica
 
 ### 8. Hipótese da Espiral Prima
-*Nota (30/12/2026): o arquivo existe, e há uma ficha dela no rascunho do fichário da camada 2 (`Ponte/fundamentacao/fichario_camada2_prototipo.md`); a decisão de virar Entrada continua com o pesquisador.*
 **Arquivo:** `MANIF_02/HIPOTESE_transversal_espiral_prima.md`
 - [ ] Verificar status e decidir se merece entrada
 
@@ -226,42 +220,10 @@ Dois enunciados preservados em íntegra — não foram transformados em entradas
 
 **Arquivo:** `_submissao/Principia_artigo.md`
 **Destino:** UFSC — Principia (Revista de Epistemologia)
-- [x] Seção 7 (mecanismo de tradução filosófica) — commitada em 27/08/2026 *(conferido em 30/12/2026: a seção 7 e a 7.5 existem em `_submissao/Principia_artigo.md`)*
+- [ ] Seção 7 (mecanismo de tradução filosófica) — commitada em 27/08/2026
 - [ ] Integrar resultados da Medição Shannon (Etapa 3)
 - [ ] Integrar Entrada 254 (Par Entrópico-Expansivo como método de Tradutibilidade)
 - [ ] Revisão final antes de submissão
-
----
-
-## ITENS DE 29 E 30/12/2026 *(propostos na revisão de 30/12/2026, a pedido do pesquisador)*
-
-### 9. Atualizar o `CLAUDE.md`, a Diretriz e o Ponto de Retomada
-- [ ] Incluir as Entradas 483 a 486, o item T56 e o índice "T1 a T56" (**depende do ok do pesquisador**)
-
-### 10. EEAP: o que falta definir na Rede AP
-- [ ] Definir **magnitude e coerência na Rede AP** (o ponto mais urgente)
-- [ ] A linha C do método: a coerência por banda do EcoBIP e o Sépstro por casca da Rede AP
-
-### 11. Tabela dos critérios (convencional → Rede AP)
-- [ ] Feita no papel, na conversa de 30/12 (nove critérios do teste, com o que ocuparia o lugar de cada um na Rede AP e o estado); decidir se vai para o caderno do EEAP
-
-### 12. Teste da orquestração no áudio
-*Rodado e auditado em 29/12/2026. **O resultado ainda não foi declarado fiel pelo pesquisador; nenhum número entra aqui** (regra de resultados).*
-- [ ] Segunda rodada: critério escrito antes, substratos novos, ablações do campo de forma (bandas de largura igual, ordem embaralhada, coerência uniforme, fase não preservada)
-
-### 13. Esfera das bandas (artefato privado, versão 3)
-- [ ] Aguardando a conferência no aparelho do pesquisador (se a esfera abre inteira e solta; o rodapé em três posições)
-
-### 14. Caderno do EEAP: anotações ainda não feitas
-- [ ] A linha B (as bandas em φ e as cascas), o par fase e amplitude avaliado pelos seis itens, e as camadas 0 a 4 do metaprocessador (observar, diagnosticar, escolher, calibrar, parar)
-
-### 15. Rosenblatt
-- [ ] Ler as fontes primárias (relatório de 1957, artigo de 1958, livro de 1962); ver o T52
-
----
-
-## Revisão de 30/12/2026
-Revisão a pedido do pesquisador, só no papel. **Conferido com evidência:** a seção 7 do artigo Principia (marcada); os termos do glossário (continuam ausentes); a ordem do fim do Manifesto 03. **Não pôde ser conferido daqui:** a visibilidade do repositório; o INPI; as verificações do GitHub; a ESO φ-qualificada. Nenhuma linha antiga foi apagada; houve uma única troca de caixa.
 
 ---
 
