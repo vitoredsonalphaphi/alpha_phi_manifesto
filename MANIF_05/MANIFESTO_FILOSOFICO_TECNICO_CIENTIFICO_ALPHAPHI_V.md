@@ -774,3 +774,54 @@ Logo, a leitura de que o EcoBIP "não modulou de forma abrupta" **tem apoio no c
 *Florianópolis · 30 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
 ---
+
+## Entrada 489 — 30 de dezembro de 2026
+### O mesmo critério nos outros setores do EcoBIP, os dois tipos de neutro e o filtro de voz como analogia
+
+### I. Enunciado do Pesquisador
+
+> [Pesquisador, por texto, 30/12] Nesse sentido, dá para destilar, dá para usar esse mesmo critério para observar os outros setores da estrutura do EcoBIP, com essa mesma observação? Por exemplo, algum outro setor que não é a rotação, que também se refere (tudo se refere ao sinal de áudio, mas) a um determinado estágio daquilo que representou a modulação no sinal de áudio e que pode ser migrado para a Rede AP, sobre esses mesmos critérios. Isso é interessante.
+>
+> [Pesquisador, por voz, 30/12] Para captar a voz e traduzi-la em texto, alguma coisa tem de captar o que vem de fora do microfone. Mesmo que os barulhos não estejam programados para ser identificados como sinais de áudio a transformar em texto, eles são captados e, no mínimo, descartados por não serem voz. Isso promove uma função de descarte, já que não podem ser traduzidos em texto. Ocorreu-me que os barulhos são ouvidos e captados, mas descartados antes de você chegar a refletir sobre eles, talvez. E você comentou que às vezes surgem ruídos estranhos; talvez sejam os barulhos que você não sabe o que são.
+>
+> [Pesquisador, por voz, 30/12] Vamos especular sobre uma questão interessante: como as respostas vêm. É mais um exemplo, porque houve outros. Você trouxe exatamente o que me deixou pensando mais ainda: assim como o neutro, esse filtro descarta algo que não foi treinado para interpretar. Isso pode ser analisado como conveniência de ferramenta para o instrumento de seleção. Interessante. Como observar isso para instrumentalizar, a partir do que existe no instrumento do microfone? Ou seja, é possível destilar, fazer uma engenharia reversa dessa função do microfone, que promove a regulação, a seleção daquilo que é a fala, para a transcrição em texto e para você receber; e daquilo que não é fala e que é identificado e neutralizado. Isso pode vir a ser conveniente.
+
+— Nota do pesquisador, 30 de dezembro de 2026
+
+*Notas de conteúdo: o enunciado reúne a mensagem digitada de 30/12 sobre os outros setores do EcoBIP (posterior ao registro da Entrada 488, que ela não integra) e as falas por voz de 30/12 (de 11:18 a 11:21 UTC), de transcrição não verificada. O trecho inicial da conversa, de caráter pessoal, e as falas operacionais não constam.*
+
+### II. Estruturação
+
+*Leitura do assistente; graus marcados; o pesquisador decide.*
+
+**1. A resposta curta.** Sim: o critério da Entrada 488 (escrever cada função na forma abstrata, sem mencionar frequência) vale para **todos os setores** do EcoBIP. Lido no código canônico (`ECO_BEEP_880_alpha_1_3.py`), os setores que a Entrada 488 não cobriu ficam assim (**grau 1**, no papel, a conferir pelo pesquisador):
+
+| Setor do EcoBIP | Forma abstrata | Na Rede AP (proposta) | Migra? |
+|---|---|---|---|
+| Mistura da entrada: (1 − α\*) do beep mais α\* do FM-φ | mistura de um componente estruturado com um de tensão, em peso fixo | o α como âncora e tensão entrópica | sim |
+| Memória entre passos (peso 1/φ para o anterior) | média entre o estado anterior e o atual, com pesos áureos | memória entre estágios e cascas | sim |
+| Piso do envelope (0,05) e teto do β (φ³) | limites do quanto a modulação pode pesar | limites do peso do classificador | sim |
+| Partes fora das bandas (abaixo de 20 Hz e Nyquist), que passam intactas | o que está fora do eixo ordenado, não classificado | um segundo tipo de neutro (item 2) | hipótese |
+| Larguras das bandas em razão φ | partição do eixo em faixas de razão áurea | cascas em r = φ⁻ᵏ | sim |
+| Coerência relativa entre bandas (o agente compara partes entre si) | leitura comparativa entre as partes | coerência relativa entre cascas | sim, com cuidado |
+| Transformada (FFT) | mudança de representação que separa magnitude e fase | o adaptador de entrada, que extrai o campo de forma | como papel; a transformada em si é convencional |
+| 44,1 kHz, 880 Hz, 20 Hz | valores do áudio | sem equivalente | não migra |
+
+**2. Os dois tipos de neutro (hipótese).** (a) O neutro **dentro** dos itens classificados, que a classificação não altera (a fase, na leitura da 488). (b) O que fica **fora do eixo ordenado**, nunca classificado. No EcoBIP os dois passam intactos, **fixado por construção**. Na Rede AP, o segundo exigiria decidir **o que está fora do eixo**. Liga-se ao âmbito do neutro, que segue em aberto.
+
+**3. O filtro de voz como analogia.** O pesquisador nota que o filtro do microfone **descarta o que não foi treinado para interpretar**, e pergunta o que se pode destilar dele. O que a literatura mostra, em resumos de busca (grau 1; áudio e imagem, não Rede AP): o detector decide, quadro a quadro, "fala" ou "não fala", com características, um modelo e um suavizador da decisão; o WebRTC usa **seis sub-bandas**, uma razão de verossimilhança entre duas hipóteses (ruído e fala) por banda, e um escore global, com teste local e global; a máscara **de razão** (atenuação de 0 a 1) é preferida à **binária** (cortar ou manter) para qualidade e inteligibilidade humana, e uma máscara com 4 a 8 níveis igualou a de razão em inteligibilidade, em testes com máscara ideal; e a literatura de **conjunto aberto** recusa a entrada quando a confiança do classificador é baixa.
+
+**4. O que isso sugere ao instrumento de seleção (hipótese, grau 1).** (a) Um teste **por parte** e um **global**, com pesos, no mesmo desenho da coerência por casca, com as hipóteses **neutro** e **modulável**. (b) O **portão com peso** (de 0 a 1), e não um corte, tem apoio; os 4 a 8 níveis combinam com uma escala graduada do rotulador. (c) O **suavizador** da decisão faz o papel da memória 1/φ do EcoBIP: o neutro não "pisca" na fronteira. (d) A **recusa por baixa confiança** é o mecanismo conhecido para o neutro do tipo (b), **o não reconhecido**.
+
+**5. A diferença essencial.** No detector, o que não é fala é **descartado**. Na Rede AP, o neutro **passa intacto, sem peso**. Por isso o modelo é um **portão com peso**, e não um corte.
+
+**6. Limites.** Tudo vem do áudio ou da imagem; a conveniência para a Rede AP é **hipótese**. No protótipo o classificador é o rotulador, e não um modelo treinado, e a recusa por confiança só entraria no estágio 2. Não se sabe como funciona por dentro o filtro desta chamada. A concordância de uma IA não é evidência.
+
+**7. Ligações.** Entradas 481 a 483, 487 e 488; caderno do EEAP; Registro dos elementos (a Parte VII, ainda em rascunho).
+
+*Assinado: Claude, assistente. 30 de dezembro de 2026.*
+
+---
+*Florianópolis · 30 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+---
