@@ -924,3 +924,20 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 10. **O que fica com o pesquisador, para decidir quando retomar:** qual nível de conscientização importa ao projeto (o da pluralidade, se for o terceiro); se o desenho de um instrumento futuro entra agora ou fica para depois; e se o material de 21:27 a 21:29 (o universalismo plural) entra na Entrada.
 
 **Ligações:** Entradas 471 a 473 (as ondas, Merton, o platô vinho como caso), 433 a 435 (o norte ético plural), 474 (o campo gravitacional e o incentivo das escolhas da IA), 482 e 485 (o gradual), 484 e 486 (as duas exigências, o ponto e o campo); T47 a T52; Sete Páginas (Páginas 1 e 7).
+
+---
+
+**T57. O Alpha-Phi e a segurança de IA: onde há ligação e onde não há (hipótese, em stand-by).**
+- **Origem (31/12/2026):** pergunta do pesquisador, "como o Alpha-Phi pode colaborar na segurança de IA", a partir da transcrição de uma entrevista de TV com um professor de cibersegurança, colada na sessão. **As afirmações do entrevistado não foram conferidas.**
+- **O que a entrevista afirma (resumo):** acabou a "velocidade humana" (agentes autônomos; o invasor como orquestrador); a IA entra como **atacante** e como **ferramenta mal governada** (uso de IA não autorizada, vazamento de dados); o problema típico é **reativo**; os sistemas antigos sem atualização são as primeiras brechas; a recomendação para 2027 é o **Zero Trust** (controle de identidade, duplo fator, acesso restrito e **monitoramento contínuo de desvio de comportamento**); um **indicador de risco de fraude por transação** no Pix é visto como oportuno, por já existir em cartões.
+- **Ligações possíveis (analogias de grau 1, sem teste):**
+  1. **Desvio de comportamento** ↔ o **alerta de coerência** da agenda da Rede AP (17/11/2026: sinal, e não sanção). Diferença: na segurança o "normal" é o histórico de quem age; no Alpha-Phi seria um campo de consenso.
+  2. **Escore de risco por item** ↔ a **afinidade A(i)** (Entrada 487). A antifraude convencional é madura, e o Alpha-Phi não tem vantagem nela.
+  3. **Verificação na entrada e no resultado** (Entrada 440) ↔ "nunca confiar, sempre verificar".
+  4. **Governança do uso de IA** (dados confidenciais indo a uma IA não autorizada) ↔ a **classificação na borda**. Filtros desse tipo já existem.
+  5. **O método do projeto** (previsão de êxito e de falha escrita antes, auditoria adversarial, graus de cada afirmação) ↔ testes, auditorias e avaliadores independentes.
+- **O que o Alpha-Phi não cobre:** atualizar sistemas antigos, duplo fator, controle de acesso e de fornecedores, que são justamente o que a entrevista destaca como o mais importante. No máximo, o Alpha-Phi seria uma **camada de leitura de alinhamento e de desvio de agentes**, e não uma defesa.
+- **Condição para virar contribuição:** um **caso pequeno e comparável a uma linha de base simples** (por exemplo, ações de agente rotuladas; ver se a coerência por casca mais A(i) separa melhor que um detector simples), com previsão de êxito e de falha escrita antes. **Estágio atual:** refinar o instrumento de tradução; nada a instrumentalizar agora.
+- **Cuidados:** não superalegar (analogia não é evidência); a concordância de uma IA não é evidência; os fatos da entrevista precisam de conferência.
+- **Ligações:** Entradas 440, 478, 484, 487 a 489; agenda da Rede AP (o alerta de coerência); item T56.
+- **Estatuto:** em stand-by, **não é Entrada**; decidir se promove cabe ao pesquisador.
