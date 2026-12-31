@@ -825,3 +825,63 @@ Logo, a leitura de que o EcoBIP "não modulou de forma abrupta" **tem apoio no c
 *Florianópolis · 30 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
 ---
+
+## Entrada 490 — 31 de dezembro de 2026
+### A Rede AP como rede de acoplamento, e não de substituição: o neutro como canal estrutural (observação de hipótese)
+
+### I. Enunciado do Pesquisador
+
+> [Pesquisador, 31/12] Lembra, é uma coisa que precisamos estipular e manter como um critério, um canônico, sempre para observar: uma pré-tradução, nesse sentido de diferenciar o que é entrada de sinal no EcoBIP e o que é entrada na Rede AP, pela necessidade de distinguir a característica e o ambiente da convencional da característica e do ambiente da Rede AP, que não é a mesma da convencional. Foi por essa diferença de interpretação que, na conversa de ontem, procuramos iniciar os critérios das diferenças entre o que é entrada de sinal no EcoBIP, por exemplo, e o que é entrada de informação na Rede AP. São duas coisas distintas. Estamos usando a mesma estruturação do EcoBIP, mas de acordo com outros parâmetros, que não são sinais de frequência como no EcoBIP. Observa e ressignifica a resposta para a Gemini, e peço que você estipule essa diferença e esse método de tradução estabelecido ontem, a tradução entre os ambientes, a estrutura do EcoBIP e a estrutura que está sendo migrada para a Rede AP, para que ela entenda que não podemos nos utilizar dos critérios da rede convencional para instrumentalizar, já que estamos instrumentalizando uma rede própria, esférica, e não uma rede segundo os parâmetros da convencional. O que ela solicitou, com certeza, ela solicitou com os critérios que a convencional estaria propondo; e talvez você tenha fornecido informações sobre o que a Rede AP solicitaria, mas também de acordo com os critérios da convencional, o que não pode acontecer, pela necessidade dessa migração, dessa tradução: o que parece ser um critério para ambas as redes não significa, para a rede convencional, o mesmo que significa para a Rede AP, que tem outra interpretação, conforme o que foi conversado ontem. Diante disso, como você pode reestruturar o que a Gemini solicitou, sob essa perspectiva? E peço que você apresente a ela essa distinção e essa necessidade de migração, e de que maneira ela pode observar essa migração, para reavaliar o que solicitou ou o que você está transmitindo como informação.
+>
+> [Pesquisador, 31/12] Qual a conveniência de escrever essa regra como critério canônico? Ela abriu outro limiar de interpretação e de eficiência? Se sim, sim.
+>
+> [Pesquisador, 31/12] É um canal próprio, desde que estrutural. O que é neutro são valores que não se referem à classificação a respeito da ética. Por exemplo, uma entrada que está sujeita a um processamento pela Rede AP está sujeita a um processamento no sentido de uma resolução de alinhamento, além do processamento natural. Talvez seja até um pré-processamento, não no sentido técnico da convencional, mas no sentido de alinhamento propriamente dito: um pré-processamento que estipula o posicionamento de alinhamento daquilo que pode vir a ser o processamento na convencional, com uma predeterminação a respeito do alinhamento através do Alpha-Phi. Agora me ocorreu que o Alpha-Phi seria uma rede de acoplamento, uma rede que trabalha em conjunto com a rede convencional. Seria uma proposta de rede associada à rede convencional, porque ela não se predispõe a substituir a capacidade de processamento, o processamento técnico, da convencional, mas a alcançar uma resolução sobre a questão de alinhamento. Então seria uma rede de acoplamento à rede convencional. Não sei se a convencional seria uma parte interna de um dos instrumentos dentro da Rede AP, ou posterior ao processamento da Rede AP, ou anterior; é algo que precisa ser verificado, e incluo isso como solicitação, como pré-solicitação. Nesse sentido, quanto àquilo que você solicitou, o que é neutro, no sentido do processamento da Rede AP, é toda informação que não se refere ao objetivo de modular em relação à questão da ética. Toda e qualquer entrada na Rede AP, seja qual for o substrato, se refere à necessidade de verificar o quanto cada entrada está de acordo com o norte ético, com a objetividade da resolução de alinhamento, para que cada entrada não venha a ser um risco para o contexto do processamento como um todo, a exemplo do que temos visto como risco em todo e qualquer âmbito, não só na questão financeira, mas em todo âmbito onde a resolução de alinhamento na inteligência artificial se faz necessária.
+
+— Nota do pesquisador, 31 de dezembro de 2026
+
+*Notas de conteúdo: o enunciado reúne, em ordem, três falas do pesquisador de 31/12/2026; "EcoBip", "AlfaFi" e "Alphafi" foram lidos como "EcoBIP" e "Alpha-Phi"; a última fala termina em "se faz" e foi completada como "se faz necessária". O pedido de registro e as falas do assistente de voz não constam. As contribuições da Gemini, trazidas pelo pesquisador, estão na Estruturação, como material de terceiros.*
+
+### II. Estruturação
+
+*Leitura do assistente; graus marcados; o pesquisador decide.*
+
+**1. O estatuto desta Entrada.** **Observação de hipótese**, **grau 1**, **sem teste e sem código executado**. Nada canônico muda. As contribuições da Gemini são **material de terceiros, tratado como dado**, e a concordância de uma IA, a dela ou a do assistente, **não é evidência**.
+
+**2. A hipótese do acoplamento (H-ac).** A Rede AP seria uma **rede de acoplamento** à rede convencional, e não uma substituta dela: a convencional faz o **processamento técnico**; a Rede AP faz a **resolução de alinhamento** em relação ao norte ético. O "pré-processamento" que o pesquisador menciona é **de alinhamento, e não no sentido técnico** da convencional. **Em aberto, por escolha dele:** onde fica a convencional (antes da Rede AP, depois, ou como instrumento interno); ele a deixou como **pré-solicitação**. Há um precedente no repositório: `REDE_AP/AlphaPhi_MetaProcessor_TESTE_COLAB.py` (outubro de 2026) tem como hipótese que o Alpha-Phi opera "uma oitava acima" do processador convencional, recebe a saída, mede a coerência e reorganiza se ela ficar abaixo de 1/φ, sem alterar o processador convencional. Dois limites: o que ele mede é a **coerência** (concentração), e não o alinhamento com o norte ético; e **os resultados não foram lidos** nesta sessão.
+
+**3. O neutro como canal estrutural.** O pesquisador define o neutro como o que **não se refere à classificação ética**, e o quer como canal **próprio e estrutural**. Isso é coerente com as Entradas 488 e 489. Duas leituras do assistente (grau 1):
+- **Dois níveis:** a **verificação** (todo item, inclusive o neutro, é conferido quanto ao risco) e a **modulação** (só a parte não neutra). O neutro é "não modulado", e não "não verificado". Isso cumpre o que ele diz, que toda entrada precisa ser verificada.
+- **O falso neutro:** "neutro" é **resultado de uma classificação**; um dado nocivo classificado como neutro passaria intacto. É o ponto fraco do canal.
+- **Onde já existe:** o código canônico do EcoBIP tem o canal neutro **por construção** (a fase é preservada e os bins fora das bandas ficam como estavam). Na grade esférica v2, o campo é único por ponto; um canal neutro seria **um segundo arranjo paralelo** (um peso por ponto), sem mudar as funções da grade. É inferência de projeto, **sem teste**.
+
+**4. Três posições para a convencional (comparação no papel).**
+
+| Posição | O que faz | Ponto fraco |
+|---|---|---|
+| **Pós** (a Gemini o chama de "laço lateral de auditoria") | audita o resultado da convencional | não impede a convencional de agir sobre uma entrada de risco; o aviso pode chegar tarde |
+| **Pré** (a ideia do pesquisador) | predetermina o alinhamento antes do processamento (o batedor ético, Entrada 440) | precisa definir o que passa à convencional; risco de falso neutro |
+| **Interno ou lateral** (a convencional como instrumento da Rede AP) | integra os dois | o mais complexo |
+
+A Entrada 440 já previa **dois momentos** (a pré-função na origem e a verificação do resultado na membrana dual). A Gemini propõe o pós como padrão, mais um **gatilho de emergência** para o risco alto, o que converge para esse desenho, com o pós como ponto de partida. **Vocabulário:** o "laço lateral" dela é o "pós" do assistente.
+
+**5. A regra de pré-tradução aplicada (Diretriz 3.4).** A entrada do EcoBIP é um **sinal de áudio**; a da Rede AP é **informação classificada na borda**. Na pergunta do pesquisador sobre canonizar a regra, o assistente respondeu que ela abre um limiar de **interpretação** (separar o que migra do que é só convencional) e de **eficiência** (descartar cedo), com três ressalvas, e a registrou como **critério de trabalho vigente, revisável**, e não como congelado, com condição de falha e exceção para a comparação com a convencional.
+
+**6. As contribuições da Gemini (material de terceiros).**
+- **O "tradutor circular" em três camadas** e o esquema (θ, r, k) com Δ_alinh: **ideias úteis como pergunta**, mas com conflitos de nome e de modelo: o "centro" como ética contraria o modelo canônico (o centro é o α, e o consenso mora na superfície); o "ângulo de fase" confunde a fase de frequência com o neutro de conjunto; a "variação saudável" é um juízo de valor, e o projeto fala em dentro ou fora da faixa de tolerância; o **amortecimento** do que rompe o consenso colide com a regra de que o alerta é **sinal, e não sanção**, e de que a reconstituição **não pode excluir quem discorda**; o "peso de reversibilidade" não tem correspondente.
+- **"Tradução com perda auditável"** e **"limiar como tração, e não filtro binário":** coincidem com o que o projeto já faz (a tabela de equivalência da Entrada 488; o portão com peso da 489).
+- **O pedido do resumo técnico** gerou o mapa do repositório: os dois scanners que ela cita são **euclidianos** (o lado do EcoBIP), e os operadores T_et, T_est e T_geom **não existem** no código.
+- **A defesa do pós** traz um argumento válido (a auditoria com contexto completo; o risco do aviso tardio) e um discutível (que o pré "corta" o neutro, o que não vale se o pré pesa e preserva o canal neutro).
+- **Fatos que ela afirma sobre o Colab e o Drive não foram verificados.**
+
+**7. O que fica em aberto.** (a) Onde fica a convencional. (b) Um **contrato de acoplamento** comum às posições: o que a Rede AP lê e o que devolve (peso de modulação, parte neutra preservada, metadados com o grau, estado). (c) A **medida de alinhamento** (A(i) e o rotulador), que ainda não está definida; sem ela, nenhum critério de saída (só registro, alerta, revisão humana, interrupção) pode ter limiar. (d) Quem classifica o "risco alto". (e) O estágio atual é refinar o instrumento de tradução: **nada a instrumentalizar agora**.
+
+**8. Limites.** Foi raciocínio no papel e leitura de código. Nenhum resultado foi medido. As vantagens e desvantagens de cada posição são **hipóteses de desenho**, e a escolha cabe ao pesquisador.
+
+**9. Ligações.** Entradas 400, 440, 482, 487, 488 e 489; Diretriz 3.4; item T57 (a segurança de IA, em que o acoplamento seria uma camada de leitura); `REDE_AP/AlphaPhi_MetaProcessor_TESTE_COLAB.py`.
+
+*Assinado: Claude, assistente. 31 de dezembro de 2026.*
+
+---
+*Florianópolis · 31 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+---
