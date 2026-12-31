@@ -885,3 +885,50 @@ A Entrada 440 já previa **dois momentos** (a pré-função na origem e a verifi
 *Florianópolis · 31 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
 ---
+
+## Entrada 491 — 31 de dezembro de 2026
+### A ordem do caminho: o instrumento de tradução primeiro, o acoplamento com a convencional depois, e os dois sentidos de metaprocessador (observação de hipótese)
+
+### I. Enunciado do Pesquisador
+
+> [Pesquisador, 31/12] Então fica estabelecido que é um caminho interessante tratar como uma rede de acoplamento. Antes de eu ter visto a sua resposta, eu cogitei isso com aquilo que já foi comentado sobre o metaprocessador. É verdade; eu só não sabia como correlacionar um com o outro. Então, no caso, o Alpha-Phi poderia ser o metaprocessador, propriamente dito: o Alpha-Phi como metaprocessador. Naquela época, o metaprocessador seria outro estágio do próprio Alpha-Phi. Por isso o Alpha-Phi foi tratado como o processador convencional, na época. Mas agora poderia ser o convencional dentro do Alpha-Phi, se é que a técnica permite essa como a melhor solução. Mesmo assim, eu vejo isso como um grau de estágio, em que o que está sendo observado, na conclusão do instrumento de tradução, é a prioridade. Depois, em outro momento, depois da conquista do instrumento de tradução e da efetivação da Rede AP propriamente dita, observamos a maneira de acoplar com a convencional. Acredito que seria, inclusive, mais fácil. O mais importante continua sendo concluir a objetividade, a construção, e testar a eficiência do instrumento de tradução, e, com o instrumento de tradução, a mecanização da Rede AP como um todo. O que você acha?
+
+— Nota do pesquisador, 31 de dezembro de 2026
+
+*Notas de conteúdo: o enunciado é a fala do pesquisador de 31/12/2026; "alpha-fi" e "Alphafi" foram lidos como "Alpha-Phi". A pergunta de registro e as falas do assistente de voz não constam.*
+
+### II. Estruturação
+
+*Leitura do assistente; graus marcados; o pesquisador decide.*
+
+**1. O estatuto desta Entrada.** **Decisão de ordem** e **observação de hipótese**, **grau 1**, **sem teste e sem código executado**. Nada canônico muda. A concordância de uma IA, inclusive a do assistente, **não é evidência**.
+
+**2. O que o pesquisador estabelece.**
+- **(a)** Tratar a Rede AP como **rede de acoplamento** é um **caminho interessante** (continuidade da Entrada 490).
+- **(b)** O Alpha-Phi como **metaprocessador**, e a possibilidade de a convencional ficar **dentro** do Alpha-Phi, se a técnica o permitir.
+- **(c)** A **ordem:** primeiro concluir e testar a **eficiência do instrumento de tradução** e, com ele, a **mecanização da Rede AP**; **depois** observar como acoplar com a convencional. Que isso seja "mais fácil" é a **hipótese dele**.
+
+**3. Os dois sentidos de "metaprocessador" (leitura do assistente, grau 1).** A palavra vem sendo usada em **dois papéis**, e convém não os misturar:
+- **Interno:** um estágio do próprio Alpha-Phi, que observa e regula os instrumentos dele (Entradas 309 a 312, 340 e 400; a Orquestração, em `MANIF_02/ORQUESTRACAO_ALPHA_PHI.md`). É o sentido de "naquela época".
+- **Externo, de acoplamento:** a Rede AP "uma oitava acima" de uma convencional, lendo a saída dela (`REDE_AP/AlphaPhi_MetaProcessor_TESTE_COLAB.py`, de outubro de 2026, que mede coerência e **não** alinhamento; **os resultados não foram lidos** nesta sessão).
+Os dois têm o mesmo desenho em **escalas diferentes**, o que combina com a lógica de oitavas do projeto. Se a convencional ficar **dentro** da Rede AP, ela seria **mais um instrumento que o metaprocessador seleciona**: a Orquestração já prevê instrumentos escolhidos por diagnóstico, e a hipótese do roteador (Research Journal 02) diz que a IA julga qual instrumento usar e a resposta vem do instrumento.
+
+**4. Por que a ordem faz sentido (leitura do assistente).**
+- O **escopo do estágio** é refinar o instrumento de tradução, **antes** de instrumentalizar a Rede AP.
+- Acoplar exige uma **medida de alinhamento** (A(i) e o rotulador) e um **contrato** (o que a Rede AP lê e o que devolve); essas peças saem do instrumento de tradução. Acoplar antes usaria critérios convencionais, que a regra de pré-tradução (Diretriz 3.4) evita.
+- "Mais fácil depois" é plausível, mas é **hipótese**: o acoplamento tem partes difíceis próprias (o falso neutro; o aviso que chega tarde).
+
+**5. Ressalva: projetar pensando no acoplamento, testar depois.** Adiar o acoplamento não é ignorá-lo. O instrumento de tradução deve ser **desenhado de modo a permitir o acoplamento**: o **canal neutro** como arranjo paralelo e uma **interface mínima**, para não precisar refazer nada. **Testar só depois.**
+
+**6. O que fica em aberto, dentro do estágio atual.** Em que casca a semântica entra; a escala do rotulador e o tratamento de itens sem rótulo; se o grau entra como eixo (lido como escala abstrata); o **contrato de acoplamento**, no papel; a **medida de alinhamento**.
+
+**7. Limites.** Foi raciocínio no papel e leitura de código. O MetaProcessador de outubro é um precedente, e não um resultado confirmado. A escolha da ordem e da posição da convencional cabe ao pesquisador.
+
+**8. Ligações.** Entradas 309 a 312, 340, 400, 440, 487 a 490; Diretriz 3.4; `MANIF_02/ORQUESTRACAO_ALPHA_PHI.md`; `REDE_AP/AlphaPhi_MetaProcessor_TESTE_COLAB.py`; item T57.
+
+*Assinado: Claude, assistente. 31 de dezembro de 2026.*
+
+---
+*Florianópolis · 31 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+---
