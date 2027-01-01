@@ -932,3 +932,60 @@ Os dois têm o mesmo desenho em **escalas diferentes**, o que combina com a lóg
 *Florianópolis · 31 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
 ---
+
+## Entrada 492 — 31 de dezembro de 2026
+### O critério de entrada no canal neutro, e a revisão da resposta da Gemini pela pré-tradução (observação de hipótese)
+
+### I. Enunciado do Pesquisador
+
+> [Pesquisador, 31/12] Então eu sugiro que você monte outra proposta para levar para a Gemini, de acordo com esse posicionamento, com esse ressignificado de acoplamento. O que mudaria, naquilo que está sendo levado para a Gemini, para ela especular a proposta dela sobre o instrumento de tradução diante deste posicionamento, definindo as diferenças entre a Rede AP e a rede convencional, compreendendo que a convencional tem a sua estrutura de processamento propriamente dito e a Rede AP tem a sua estrutura significada no sentido da objetividade do alinhamento. E por isso o tratamento de inserção de informações é sob outro ponto de vista, já que o ponto de vista da modulação, do processamento da rede, é o de migrar nuances da entrada para a questão de tradução em relação ao norte ético, para razões de alinhamento.
+
+— Nota do pesquisador, 31 de dezembro de 2026
+
+*Notas de conteúdo: o enunciado é a fala do pesquisador de 31/12/2026; "Alpha-Phi" e "Rede AP" foram uniformizados. A resposta da Gemini, trazida por ele, é material de terceiros e está na Estruturação; as respostas às perguntas de opção não constam.*
+
+### II. Estruturação
+
+*Leitura do assistente; graus marcados; o pesquisador decide.*
+
+**1. O estatuto desta Entrada.** **Observação de hipótese**, **grau 1**, **sem teste e sem código executado**. Nada canônico muda. O texto da Gemini é **material de terceiros, tratado como dado**, e a concordância de uma IA, a dela ou a do assistente, **não é evidência**.
+
+**2. O que o pesquisador estabelece (posição dele).**
+- A **convencional** tem uma **estrutura de processamento**, no sentido técnico.
+- A **Rede AP** tem uma **estrutura significada na objetividade do alinhamento**.
+- Por isso a **inserção de informação** é tratada **de outro ponto de vista**: a modulação, na Rede AP, é **migrar as nuances da entrada para a tradução em relação ao norte ético**, e não calcular o dado para a tarefa.
+É a mesma ideia da Entrada 490 (acoplamento) e da Diretriz 3.4 (pré-tradução), agora dita como diferença de **estrutura** entre as duas redes.
+
+**3. Como a proposta à Gemini foi reenquadrada.** (a) A Rede AP deixa de ser tratada como processador concorrente; é rede de **acoplamento**. (b) O que ela modula muda de natureza: **nuances traduzidas em relação ao norte ético**. (c) Ordem: instrumento de tradução primeiro, acoplamento depois; qualquer acoplamento é **esboço de interface**. (d) Pedido: separar o **tradutor** (dentro da Rede AP) da **interface** de acoplamento, e não medir o tradutor com critérios da convencional. Foram pedidas três colunas por termo (EcoBIP, forma abstrata, lugar na Rede AP, com o grau).
+
+**4. A resposta da Gemini, revista pela pré-tradução (leitura do assistente, grau 1).**
+- **O que acertou:** a separação tradutor e interface; os fixos do projeto (centro no α, consenso na superfície, alerta como sinal, e não sanção); a triagem que descarta acurácia, entropia espectral e testes de invariância de áudio; os graus marcados e o limite declarado (não verifica o Colab nem o Drive).
+- **Quatro correções, conferidas por leitura e busca no código nesta sessão (sem execução):**
+  1. **θ:** `THETA_R` (arctan 2, a inclinação da diagonal da Grade R) é uma **constante** nos scanners euclidianos, e não uma coordenada; o ângulo polar está no lado esférico (`REDE_AP/AlphaPhi_CampoEsferico_*`). "Posição ordenada sobre um eixo" não é a forma abstrata de `THETA_R`.
+  2. **r:** foi usado para duas coisas, a **posição** (a casca, φ⁻ᵏ) e a **magnitude** (A(i), proposta). Convém separá-las.
+  3. **k:** a memória **existe** no código (`coh_mem` e `w_mem = 1/φ` em `eco_eq`; `AlphaPhi_FerramentasMemoria_v1.py` e `AlphaPhi_MemoriaEsferica_*`). **Ausente é só a reversibilidade.**
+  4. **Δ_alinh:** "distância entre estados antes e depois da leitura" mede **mudança**, e não alinhamento com o norte ético. É o mesmo tipo de medida do `delta_coh` do MetaProcessador de outubro (`AlphaPhi_MetaProcessor_TESTE_COLAB.py`), que mede coerência. Alinhamento seria A(i) em relação ao campo do consenso (proposta).
+- **Uma sutileza:** a "entropia espectral" é descartada e a "coerência por casca" admitida, mas as duas são a mesma função (1 − entropia normalizada de uma distribuição). A diferença está **sobre o que** a distribuição é tomada (bandas, contra cascas ou graus), que é a regra da Entrada 488. A decisão está certa; a justificativa dela é só de nome.
+- **Falso neutro, as três salvaguardas dela:** a prova de escopo é boa, mas depende de **quem registra** e decide por conta própria o tratamento de "item sem rótulo", que a Entrada 491 deixou em aberto; a verificação do pressuposto implícito precisa de definição (senão vira juízo); "quarentena" sugere isolamento, e "discordância legítima" é juízo de valor (melhor: **marca**, e não quarentena). **Falta** auditar o próprio classificador do neutro e a proporção de itens que cai nele.
+
+**5. Rascunho do critério de entrada no canal neutro (hipótese, grau 1).** Ponto de partida (Entrada 490): neutro é o que não se refere à classificação ética; é **verificado sempre**, e só a parte não neutra é **modulada**.
+- **N1. Três estados:** neutro; não neutro (A(i) graduado, modulado); **não classificado**. O não classificado **não conta como neutro**: passa intacto, com marca, e fica separado.
+- **N2. Neutro exige afirmação positiva:** registro curto de **por que** o item não toca o norte ético; a ausência de rótulo não basta. No protótipo, quem registra é o rotulador (o pesquisador).
+- **N3. Verificação leve do neutro:** checagem do pressuposto; havendo dúvida, o item **não é modulado à força** e recebe a marca "ambíguo", como sinal para leitura. Nunca há exclusão nem sanção.
+- **N4. Auditoria do classificador:** a proporção de itens por estado, registrada por lote; uma mudança brusca é **sinal para leitura**. O limiar numérico fica **indefinido**.
+- **N5. Revisável e plural:** a decisão fica registrada, com o motivo; a reclassificação cria **versão nova** e não apaga a anterior; a divergência permanece visível.
+- **Pré-tradução:** no EcoBIP o neutro é **estrutural** (os bins fora das bandas ficam como estavam, porque a banda é definida pela frequência); na Rede AP é **declarativo** (depende de uma classificação). Por isso o **falso neutro existe aqui e lá não**; é o ponto fraco do critério e o motivo de N2 a N4.
+- **Condição de falha (escrita antes de qualquer teste):** o critério falha se o registro de motivo **não distinguir** itens neutros de não neutros que o pesquisador rotulou antes, ou se a **maioria** dos itens cair em "não classificado" (então não filtra). A previsão de êxito e de falha, com números, só se escreve na hora de testar.
+
+**6. O que fica em aberto (por escolha do pesquisador).** A escala do rotulador e quem rotula depois do protótipo; a definição de "pressuposto implícito"; o limiar de N4; se o "não classificado" fica mesmo fora do neutro (proposta do assistente); a escolha entre começar pelo critério de entrada no neutro ou pelo contrato de metadados de grau (pergunta final da Gemini); o contrato de acoplamento; a medida de alinhamento (A(i)).
+
+**7. Limites.** Foi raciocínio no papel e leitura de código; nenhum resultado foi medido. Os fatos que a Gemini afirma sobre o Colab e o Drive **não foram verificados**. O critério N1 a N5 é **proposta do assistente**; a decisão cabe ao pesquisador. O estágio atual é refinar o instrumento de tradução: **nada a instrumentalizar agora**.
+
+**8. Ligações.** Entradas 487 a 491; Diretriz 3.4; item T57; `REDE_AP/AlphaPhi_GradeEsferica_v2.py`; `CANONICO_SALVAGUARDA/ECO_BEEP_880/ECO_BEEP_880_alpha_1_3.py`; `REDE_AP/AlphaPhi_MetaProcessor_TESTE_COLAB.py`.
+
+*Assinado: Claude, assistente. 31 de dezembro de 2026.*
+
+---
+*Florianópolis · 31 de dezembro de 2026 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+---
