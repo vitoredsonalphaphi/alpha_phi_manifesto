@@ -96,6 +96,37 @@ Na Observação 2, o cuidado (c) diz que a rotação é a linha com a correspond
 **Como a geometria chega:** pela **cadeia** (filosofia, ética, estética, geometria): o que a rotação pede, no estágio de chegada, **orienta** o que o estágio da geometria deve entregar (a leitura retrospectiva, Entrada 429, e o refluxo, Entradas 344, 382 e 383), **informado pela tradução**, através da estética e da identificação do que há de estética na ética.
 **Pendência:** definir a matemática da rotação sobre significados, com o critério de classificação e o de avaliação da versão 2 vindo antes de qualquer critério de êxito e falha.
 
+## Atualização de 31/12/2026 (Observações 7 a 12)
+**O que é.** O que mudou no EEAP entre 30 e 31/12, registrado no seu estágio. **Não é Entrada e não é canônico.** O texto de 29/12 acima **fica**; onde uma observação nova o atualiza, diz qual.
+
+### Observação 7 (30/12/2026; Entrada 487): do metaprocessador às coordenadas da esfera (grau 1, sem teste)
+**O que a Entrada fixou.** A Rede AP passa a ser lida por um **eixo de coordenadas**: o **estágio** (do centro à borda), a **posição semântica** (que ganha peso ao longo das cascas) e **um eixo por instrumento** (térmico, cromático, triangulação). A **magnitude** é a **afinidade A(i)**, de 0 a 1 (no protótipo, dada por um rotulador graduado; depois, pela densidade do campo do consenso). A **coerência por casca** é 1 menos a entropia normalizada, lida **junto** com a média de A. O metaprocessador tem cinco camadas (0, o filtro do neutro; 1, o diagnóstico; 2, a escolha; 3, a calibração; 4, a parada).
+**Efeito no mapa (T54.1).** A **linha C** passa a ter um lado Rede AP **concreto** (proposto): a coerência por casca e a A(i). Leitura **minha**, a conferir: as linhas **G** (agente) e **H** (parada) se leem nas camadas 2 a 4 do metaprocessador.
+
+### Observação 8 (30/12/2026; Entrada 488): a fase de conjunto e a fase de frequência (grau 1, sem teste)
+**A regra.** Cada função do EcoBIP tem **duas leituras**: a do **áudio** (em frequência) e a **abstrata** (em distribuição de valores sobre um eixo ordenado). **Só a abstrata migra.** Na Rede AP, a **fase** é o **neutro de conjunto** (o que a classificação não altera), e a **rotação** é a **reclassificação em relação ao norte ético**. A tabela de equivalência das oito funções está na Entrada 488.
+**Efeito.** Atualiza as Observações 1 e 2: o neutro da Rede AP é **declarativo** (depende de uma classificação), e o do EcoBIP é **estrutural**. O argumento de que o espectro por grau "descarta a fase" **foi retirado** nessa Entrada.
+
+### Observação 9 (30/12/2026; Entrada 489): os outros setores do EcoBIP e os dois neutros (grau 1, sem teste)
+**O que mostrou.** O mesmo critério, aplicado a oito setores do EcoBIP. **Dois tipos de neutro** (hipótese): o que fica **dentro** dos itens classificados (a fase) e o que fica **fora do eixo ordenado**. O **portão com peso** (uma máscara de razão entre 0 e 1) no lugar de um corte; o neutro passa intacto. O **filtro de voz** é só uma **analogia** de convencional.
+**Efeito.** O critério de classificação (A) precisa dizer **de qual neutro fala**.
+
+### Observação 10 (31/12/2026; Diretriz 3.4 e Entradas 490 e 491): a pré-tradução e o acoplamento (grau 1)
+**A regra** (critério de trabalho vigente, revisável; a condição de falha está escrita na Diretriz): o EcoBIP e a Rede AP têm **a mesma estruturação, mas entradas e significados diferentes** (sinal de áudio contra informação classificada na borda). Antes de migrar um critério: escrever a leitura de origem, escrever a **forma abstrata sem frequência**, dizer o que ocupa o lugar e o grau, marcar o que **não migra** (FFT, a taxa de amostragem, os 880 Hz, a entropia espectral como medida de resultado, os testes de invariância), e só então avaliar a comparabilidade e, por último, êxito e falha.
+**Efeito no método.** O passo 2 do EEAP ("ver a forma") **passa a incluir** esses cinco passos. O **EEAP é instrumento de construção e de migração**, e **não** uma peça de processamento da Rede AP (o instrumento de tradução também é). A Rede AP é lida como **rede de acoplamento** à convencional (Entrada 490), com a **ordem fixada** na 491: primeiro o instrumento de tradução e a Rede AP; o acoplamento depois, **projetado agora** (canal neutro como arranjo paralelo, interface mínima) e **testado só depois**.
+
+### Observação 11 (31/12/2026; Entrada 492): o critério de entrada no neutro (proposta do assistente; grau 1, sem teste)
+**O que propõe** (N1 a N5): três estados (neutro, não neutro com A(i), **não classificado**, que passa intacto e **não conta como neutro**); o neutro exige **afirmação positiva** de por que não toca o norte ético; verificação leve do pressuposto (havendo dúvida, **marca**, sem exclusão); **auditoria do classificador** (a proporção de itens por estado, por lote); decisão **revisável por versão** e plural.
+**Efeito.** Ocupa o lugar do **critério de classificação (A)** da versão 2, **se o pesquisador o adotar**. O **falso neutro** existe na Rede AP e **não existe no EcoBIP**. A condição de falha está escrita na Entrada 492 (não distinguir itens neutros de não neutros que o pesquisador rotulou antes; ou a maioria cair em "não classificado").
+
+### Observação 12 (31/12/2026): achado de leitura para o par C (por código, só leitura; grau 1)
+**A mesma fórmula, sobre três distribuições.** A coerência, 1 menos a entropia normalizada, aparece em: **`eco_eq`** (o canônico do EcoBIP), sobre as **magnitudes dentro de cada banda**; **`sepstro(c, grau)`** (`REDE_AP/AlphaPhi_GradeEsferica_v2.py`), sobre a **energia por grau harmônico**; e **`medir_coh`** (`REDE_AP/AlphaPhi_MetaProcessor_TESTE_COLAB.py`), sobre as **magnitudes das ativações**. Há ainda outra função `sepstro(J, S)` em `AlphaPhi_MemoriaEsferica_Etapa1.py` (não lida).
+**O que isso mostra.** A mesma função muda de **objeto** conforme o ambiente, que é o que a Entrada 488 descreve (a leitura abstrata). Para o par C, a pergunta é **sobre o quê** a coerência é tomada na Rede AP: o grau harmônico (como no `sepstro` atual), a casca (como a Entrada 487 propõe) ou outra coisa. **`sepstro` não calcula "por casca"**: recebe um vetor de coeficientes e devolve um número; o "por casca" é **proposta** (Entrada 487) e **não existe como código**.
+**Cuidado.** O MetaProcessador de outubro mede a coerência e **não** o alinhamento (Entrada 490).
+
+### Pendências do pesquisador (situação de 31/12/2026)
+O critério do neutro (a proposta N1 a N5 aguarda a sua decisão); o que gira (linha D); qual "cinco" (linha F); se pede uma vista de fase no scanner; a **escala do rotulador**; **em que casca a semântica entra**; o **contrato de acoplamento**. **Par para continuar:** a escolher (B ou C).
+
 ---
 *Florianópolis · 29 de dezembro de 2026 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
