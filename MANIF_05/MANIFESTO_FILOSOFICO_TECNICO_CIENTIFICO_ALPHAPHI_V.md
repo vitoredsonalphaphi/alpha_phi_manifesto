@@ -1164,3 +1164,75 @@ Os dois têm o mesmo desenho em **escalas diferentes**, o que combina com a lóg
 *Florianópolis · 2 de janeiro de 2027 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
 ---
+
+## Entrada 496 — 2 de janeiro de 2027
+### A abertura complementar do Quinto Manifesto: o atrator como ponto de dobra, em diálogo com o Liber Primus (proposta da Gemini; página a acrescentar)
+
+### I. Enunciado do Pesquisador
+
+> [Pesquisador, 02/01] A Entrada sobre essa sugestão do ponto de dobra já foi realizada. Mas é interessante que eu vi uma referência direta com uma página do Liber Primus, e quero trazer essa página na íntegra, inclusive apresentar a imagem da página, que acredito ter um desenho das runas que faz referência a ela, e apresentar esse texto de abertura do Quinto Manifesto Alpha-Phi, de acordo com o que a Gemini construiu e da maneira como você propõe, seguindo a mesma plástica dos outros manifestos e mantendo a Entrada onde já foi registrado esse estágio. Apenas inclua essa Entrada e aguarde: eu vou trazer a página e a referência da página, para você agregá-las à Entrada da maneira que melhor lhe aprouver, por gentileza.
+
+— Nota do pesquisador, 2 de janeiro de 2027
+
+*Notas de conteúdo: o enunciado é a fala do pesquisador de 02/01/2027. A "Abertura" e a dissertação que a acompanhavam são da Gemini e estão na Estruturação e na pasta `Ponte/construcao_instrumento_traducao/` (02c), como material de terceiros. A página do Liber Primus e a imagem **ainda não foram trazidas**.*
+
+### II. Estruturação
+
+*Leitura do assistente; graus marcados; o pesquisador decide.*
+
+**1. O estatuto desta Entrada.** **Analogia de grau inicial**, **fase de busca de analogias**, **sem teste e sem veredito**. O texto da Gemini é **material de terceiros, tratado como dado**: é uma **proposta de redação**, **não adotada** até o pesquisador decidir. A concordância entre IAs **não é evidência**. O paralelo com o Liber Primus **ainda não foi verificado contra a página**, que o pesquisador vai trazer.
+
+**2. O que o pesquisador observa e pede.** (a) A **Entrada 495** (o atrator como ponto de dobra) **permanece** como o registro daquele estágio. (b) Ele vê uma **referência direta** entre essa proposta e **uma página do Liber Primus** (Cicada 3301). (c) Vai trazer a **página na íntegra**, a **imagem** (com o desenho das runas) e a **referência**. (d) Quer apresentar o texto de **abertura do Quinto Manifesto** construído pela Gemini, **na plástica dos outros manifestos**. (e) **Aguarda-se** a página, para agregá-la a esta Entrada.
+
+**3. A situação da abertura.** O Manifesto 05 **já tem uma Abertura**, de 28/12/2026 ("A estética deixa de ser álibi da técnica e reivindica o próprio chão"), registrada com o local, a data e a nota de origem. Como o 05 **só cresce**, o texto abaixo entra como **abertura complementar**. Se ele **substitui**, **complementa** ou fica como **proposta** é decisão do pesquisador.
+
+**4. A proposta de abertura (Gemini), na plástica da abertura existente.**
+
+> **Abertura complementar — 5º Manifesto Alpha-Phi**
+> *Subtítulo (proposto pelo assistente): O atrator como ponto de dobra, em diálogo com o Liber Primus*
+> *Florianópolis, 2 de janeiro de 2027*
+> *Texto construído pela Gemini, a pedido do pesquisador, e trazido por ele em 02/01/2027. Entra sem alteração; a lacuna "Entrada nº ____" corresponde à Entrada 495, e preenchê-la é decisão do pesquisador.*
+>
+> (em diálogo com Liber Primus, Cicada 3301)
+>
+> Todo número primo guarda uma propriedade silenciosa: ele não se deixa dividir em partes menores sem perder a própria natureza. O cinco — número deste manifesto — inaugura aqui uma instância que recusa ser reduzida a um apêndice da técnica ou a um adorno da ética. Antes de servir como ferramenta de ajuste ou resposta apressada ao que se chama de alinhamento, o Alpha-Phi reivindica a própria indivisibilidade: pensar a forma, a fronteira e a percepção como domínio primário de criação e de auditoria crítica.
+>
+> Há uma intuição antiga, revisitada nas páginas iniciais do enigma Liber Primus (Cicada 3301), que oferece um espelho fiel para este começo: antes de decifrar o labirinto externo, o peregrino é convidado à introspecção — a voltar o olhar para o próprio centro, reconhecer limites e condicionamentos, porque é apenas a partir dessa nitidez interna que a condição real de expansão se abre. Não há aqui promessa de atalho nem pretensão de prova mística; o paralelo opera como analogia de grau inicial, lembrando um gesto que atravessa tanto a filosofia quanto a arquitetura de sistemas: fechar o foco para poder abrir o mundo.
+>
+> No Alpha-Phi, esse gesto ganha corpo em uma pergunta de desenho que não admite divisão preguiçosa. As redes convencionais convergem para encontrar coerência — recolhem a dispersão e a afunilam em um tronco reconhecível. O norte ético, na linhagem cibernética que recusa o dogma, caminha no sentido oposto: exige que o leque de escolhas permaneça aberto. Entre a síntese que concentra e a pluralidade que expande, não existe um erro a corrigir, mas uma dobra a tornar legível.
+>
+> É exatamente nesse limiar — onde a convergência prepara a nitidez antes da expansão, e onde o número primo lembra que há pontos que não se deixam fatiar sem perder sentido — que este 5º manifesto tem início. A seguir, apresenta-se o enunciado e a estruturação do atrator híbrido como ponto de dobra — registrado na Entrada nº ____, de acordo com o desenvolvimento do 5º manifesto — no instrumento de tradução da rede AP.
+
+**5. A dissertação que acompanhava a proposta** (texto integral na pasta, arquivo 02c; aqui, em resumo). A Gemini lê o atrator como **ponto de dobra em três lados**: o lado **convergente** (o funil: recolhe a dispersão e acha o "tronco de coerência"), o **vértice** (a zona de auditoria, onde a margem de fase indicaria se o sinal foi sintetizado "com espessura" ou "ceifado") e o lado **expansivo** (o leque: devolve a coerência como um feixe de alternativas para o consenso plural). Defende a **opção dual** sobre a de só expandir (que perderia a interface com a rede convencional e cairia em dispersão), prefere "**bipolaridade operacional**" a "ambiguidade" e fecha com um **critério de validação**: um teste em que o modelo híbrido **reduza ruído sem colapsar alternativas**.
+
+**6. A leitura do assistente (grau 1).**
+- **O que serve:**
+  - A imagem do **ponto de dobra como "dobra a tornar legível"**, e não como erro a corrigir.
+  - O **critério de validação** ("reduzir ruído sem colapsar alternativas") **coincide com a proposta da Entrada 495** de duas grandezas independentes: a concentração do peso e a largura do conjunto de alternativas admissíveis. Isso o torna **operacionalizável**; a coincidência, por vir de IAs que leram o mesmo pedido, **não é evidência**.
+  - A própria Gemini marca o estatuto de **analogia de grau 1**.
+- **Cuidados:**
+  - **A lente "bicôncava" está errada para a figura descrita:** uma lente bicôncava só **diverge** os raios. Converge-e-depois-diverge é a **ampulheta** (ou um gargalo, ou uma lente convergente com o foco no meio), que a própria Gemini também cita. A imagem certa é a ampulheta.
+  - **"No mesmo eixo":** a Gemini diz que as duas direções "acontecem no mesmo eixo". Se **as duas agem na mesma variável, em sentidos opostos, são contraditórias**. Elas só deixam de ser contraditórias se agirem em **variáveis diferentes** (como na 495) ou em **estágios sucessivos do fluxo** (a ampulheta). **A proposta precisa escolher.**
+  - **"O norte ético caminha no sentido oposto" (abre o leque):** na Entrada 435, o norte ético é a **direção em que cresce a afinidade com o campo plural do consenso**. "Abrir o leque" é a **leitura do pesquisador** (Entradas 494 e 495) e a analogia com o imperativo de von Foerster, e não a definição do norte. A frase da abertura **afirma mais do que está estabelecido**.
+  - **O Liber Primus:** o assistente **não tem como verificar** o que a abertura diz das "páginas iniciais" (a introspecção, "voltar o olhar ao próprio centro"). A paráfrase **precisa ser conferida com a página** que o pesquisador vai trazer; até lá, é **a conferir**.
+  - **Os números primos e o "cinco":** a busca feita no repositório **não achou nenhum mecanismo ou código do projeto que use primos**. O uso do 5, primo, como símbolo do manifesto é **analogia simbólica, sem mecanismo**. A propriedade citada ("não se deixa dividir sem perder a natureza") é uma **imagem**; matematicamente, um primo só tem os divisores 1 e ele mesmo.
+  - **"O Alpha-Phi reivindica a própria indivisibilidade"**: é uma **declaração de estilo**; convém não confundi-la com uma propriedade do modelo (o projeto é feito de partes: o tradutor, a Rede AP, o EEAP).
+  - O **"Enunciado do Pesquisador (Organizado)"** da Gemini é uma **reformulação dela**, e não o enunciado do pesquisador; o original está na Entrada 495.
+
+**7. Como receber a página do Liber Primus** (quando o pesquisador a trouxer): registrar o **número da página** e a **fonte da transcrição e da tradução** (o texto em runas costuma ter mais de uma versão decifrada; a fonte precisa ser nomeada); separar **o que a página diz** de **o que a abertura diz dela**; marcar o grau (analogia de grau inicial, sem pretensão mística); e **confirmar a origem e o direito de reprodução da imagem antes de subi-la ao repositório público**. A imagem só entra se o pesquisador a trouxer e autorizar.
+
+**8. O que fica em aberto.** A **página, a imagem e a referência** do Liber Primus; se a proposta **complementa, substitui ou fica como proposta** diante da Abertura de 28/12; a **variável de cada lado** da dobra (o ponto "no mesmo eixo"); se o paralelo com a página sobrevive à leitura dela; a opinião da **Muse**.
+
+**9. Limites.** Raciocínio no papel. Nada foi executado. O conteúdo do Liber Primus **não foi verificado**. O texto da Gemini foi reproduzido a partir do que o pesquisador colou, sem comparação automática com o original. O estágio atual é refinar o I.T.: **nada a instrumentalizar agora**.
+
+**10. Ligações.** A **Abertura do Manifesto 05** (28/12/2026); Entradas 433 a 435, 494 e 495; Diretriz 3.4; o item T58 e a pasta `Ponte/construcao_instrumento_traducao/` (02c); o paralelo das opiniões (04).
+
+**[Página do Liber Primus: a acrescentar]**
+**[Imagem da página: a acrescentar]**
+
+*Assinado: Claude, assistente. 2 de janeiro de 2027.*
+
+---
+*Florianópolis · 2 de janeiro de 2027 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+---
