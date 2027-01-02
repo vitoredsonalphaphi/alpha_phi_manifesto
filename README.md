@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="imagens/cicada_3301_simbolo_cigarra.jpg" alt="Símbolo da cigarra associado ao enigma Cicada 3301" width="150"><br>
-  <sub><em>Liber Primus (menção, entrada 05)</em></sub>
+  <sub><em>Liber Primus (menção, abertura do quinto manifesto)</em></sub>
 </p>
 
 **Contato:** vitoredsondelavi44 arroba gmail ponto com
