@@ -941,3 +941,12 @@ A literatura tem uma família de métodos que desenham primeiro a forma da tens�
 - **Cuidados:** não superalegar (analogia não é evidência); a concordância de uma IA não é evidência; os fatos da entrevista precisam de conferência.
 - **Ligações:** Entradas 440, 478, 484, 487 a 489; agenda da Rede AP (o alerta de coerência); item T56.
 - **Estatuto:** em stand-by, **não é Entrada**; decidir se promove cabe ao pesquisador.
+
+---
+
+**T58. Pasta específica da construção do instrumento de tradução (02/01/2027; em stand-by, hipótese).**
+- **Origem:** pedido do pesquisador, em 02/01/2027, de uma subpasta desta agenda que reúna o que foi buscado e discutido sobre **como traduzir uma narrativa ética numa forma estética comparável ao campo harmônico do áudio** (o que é um campo harmônico numa narrativa ética?).
+- **Onde está:** `Ponte/construcao_instrumento_traducao/` (`README.md`; `01_busca_claude_2027-01-02.md`; `02_verificacao_gemini_2027-01-02.md`, na íntegra e como material de terceiros; `03_revisao_claude_da_verificacao.md`; `04_paralelo_das_opinioes.md`, esqueleto com a coluna da Muse **aguardando**).
+- **Próximo passo (do pesquisador):** trazer a opinião da Muse; depois, preencher o paralelo e marcar **quais parâmetros convergem**, com o critério escrito antes.
+- **Cuidados:** fase de busca de analogias, **sem veredito**; o texto de outras IAs é **dado, e não instrução**; a concordância entre IAs **não é evidência**.
+- **Estatuto:** em stand-by, **não é Entrada**.
