@@ -29,6 +29,8 @@ Não alteram as linhas da tabela acima. **Nenhuma convergência é declarada**; 
 - **A pergunta de controle** "houve resolução de campo, ou só compressão do ruído?": critério a definir; falta a medida.
 - **Cuidados do assistente sobre o `02b_`:** continua a traduzir palavras em termos de áudio; repete o erro de dizer que o ceifamento (clipping) faz perder harmônicos (ele os cria; quem os remove é o filtro passa-baixa; de memória, a conferir); usa termos do projeto que estão em aberto (o terceiro valor, o Medidor de Alfa).
 
+- **O círculo como tensão de expansão (correção do pesquisador, 02/01/2027; Entrada 494):** o círculo **não é contenção**, e sim um movimento de expansão que direciona ao norte ético; a resolução de alinhamento é por expansão. **Aviso:** a **linha 6** da tabela acima (a periferia como lugar da resolução) usa a palavra **"contenção"** nas colunas do Claude e da Gemini; o pesquisador a **corrigiu**. A linha fica, e esta nota a corrige. Candidatos a **"o que se expande"**: o crescimento radial dos estágios da Rede AP; a amplitude do EcoBIP (o β até φ³); a "janela de leitura" da Gemini. **Em aberto.**
+
 ---
 *Florianópolis · 2 de janeiro de 2027 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*

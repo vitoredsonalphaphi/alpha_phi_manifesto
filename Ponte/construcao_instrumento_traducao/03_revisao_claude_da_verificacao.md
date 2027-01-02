@@ -31,4 +31,7 @@
 ## 5. Uma observação sobre a própria fonte
 A verificação da Gemini e a busca do assistente **partem do mesmo pedido e de corpora que se sobrepõem**. A coincidência entre as duas **não é evidência** de que a tradução seja possível. O que elas acrescentam é **vocabulário e candidatos a testar**.
 
+## Nota de correção (02/01/2027), depois da fala do pesquisador
+O pesquisador corrigiu a leitura do círculo: ele **não é contenção, é tensão de expansão**; a resolução de alinhamento se dá por esse movimento, e o que se trata é o **desalinhamento do sinal**, e não uma falha da narrativa. Isso **desfaz**, nos pontos 3 e 4 acima, a leitura do círculo **como forma de contenção**: a **desigualdade isoperimétrica** como argumento (continua sendo matemática estabelecida, mas **não é mais o argumento**) e a **analogia do vírus como analogia do círculo**. **Continuam valendo:** a periferia como a **superfície do campo harmônico** e a classificação na borda (modelo canônico), e o **cuidado** de que nenhuma analogia trate quem diverge como invasor. O texto acima **fica**; esta nota o corrige. Ver a Entrada 494 do Manifesto 05.
+
 *Assinado: Claude, assistente. 2 de janeiro de 2027.*
