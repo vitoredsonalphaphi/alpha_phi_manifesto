@@ -1048,3 +1048,56 @@ Os dois têm o mesmo desenho em **escalas diferentes**, o que combina com a lóg
 *Florianópolis · 2 de janeiro de 2027 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
 ---
+
+## Entrada 494 — 2 de janeiro de 2027
+### O círculo como tensão de expansão, e não como contenção: a resolução de alinhamento por expansão (observação de hipótese)
+
+### I. Enunciado do Pesquisador
+
+> [Pesquisador, 02/01] Na verdade, a única diferença é que o círculo não é uma contenção: é uma tensão de expansão. É o contrário de uma contenção; é uma resolução por expansão. Ela não se predispõe a conter a falha, digamos (não a falha da narrativa, porque não é uma questão de falha), mas o desalinhamento do sinal a ser processado, a ser traduzido, em relação a uma resolução de alinhamento. Então esse círculo não contém, não é estático: ele direciona, no sentido de uma alusão ao norte ético, que também é circular, que também é esférico, na verdade. É uma borda do campo harmônico, que é esférico, e por isso a necessidade de ser circular. Então ele reside em um movimento de expansão, e não de contenção. E a resolução do alinhamento se refere exatamente a esse movimento de expansão. A questão é que, depois, essa expansão permite, acredito (não sei se no segundo ou no terceiro estágio), depois da identificação do sinal que está sendo processado, ele, depois de ancorado em prol da expansão, a partir desse estágio, no sentido do atrator propriamente dito, acoplar, depois de traduzido, ao alinhamento propriamente dito. Isso é interessante, enquanto mecânica.
+
+— Nota do pesquisador, 2 de janeiro de 2027
+
+*Notas de conteúdo: o enunciado é a fala do pesquisador de 02/01/2027 (transcrita por voz). A resposta da Gemini que acompanhava o pedido está resumida na Estruturação, como material de terceiros. O pedido de registro não consta.*
+
+### II. Estruturação
+
+*Leitura do assistente; graus marcados; o pesquisador decide.*
+
+**1. O estatuto desta Entrada.** **Observação de hipótese**, **grau 1**, **fase de busca de analogias**, **sem teste, sem código executado e sem veredito**. A resposta da Gemini é **material de terceiros, tratado como dado**, e a concordância de uma IA **não é evidência**. Esta Entrada **corrige uma leitura** do assistente e da Gemini; ela **não apaga** as anteriores.
+
+**2. O que o pesquisador estabelece (posição dele).**
+- **(a)** O círculo é **tensão de expansão**, **não contenção**; a resolução de alinhamento é **por expansão**.
+- **(b)** O que o instrumento trata **não é uma falha da narrativa**, e sim o **desalinhamento do sinal** a ser processado e traduzido, em relação a uma resolução de alinhamento.
+- **(c)** O círculo **não é estático**: **direciona**, por alusão ao **norte ético**, que também é **circular e esférico**. É a **borda do campo harmônico**, que é esférico, e por isso é circular.
+- **(d)** A **sequência**: identificação do sinal, **ancoragem em prol da expansão**, e depois o **acoplamento ao atrator**, **depois de traduzido**, ao alinhamento. **Em que estágio** o acoplamento ocorre, se o segundo ou o terceiro, ele **deixa em aberto**.
+
+**3. O que esta correção desfaz.** A leitura do círculo como **contenção**, que aparecia na revisão do assistente (o círculo como forma de isolar uma tensão, a desigualdade isoperimétrica como argumento, a analogia imune) e na verificação da Gemini (o "perímetro de contenção"). **Continua valendo:** a periferia como a **superfície do campo harmônico** e a **classificação na borda** (modelo canônico); a desigualdade isoperimétrica como **matemática estabelecida**, mas **já não é o argumento**; e o **cuidado** de que nenhuma analogia trate quem diverge como invasor (o alerta é sinal, e não sanção). A analogia do vírus **deixa de valer como analogia do círculo**.
+
+**4. A resposta da Gemini (material de terceiros, resumida) e a leitura do assistente (grau 1).**
+- **O que a Gemini diz:** reconhece que tinha puxado o círculo para a contenção; passa a ler o círculo como **frente de onda**, um "horizonte de coerência" que se expande; propõe **três estágios** (identificação do sinal; ancoramento expansivo; acoplamento ao atrator); justifica o campo esférico pela **frente de onda esférica** de uma fonte em meio homogêneo (física estabelecida; o uso para o norte ético é analogia).
+- **O que combina com o que o projeto já tem:**
+  - O **modelo canônico** tem o movimento **do centro para fora**.
+  - A **ética como mecânica** (Entrada 412) já separa a **abstenção, que contrai**, da **atitude, que expande** (em cinco estágios); a "contenção" pertence ao lado da abstenção, e o círculo, agora, ao da atitude.
+  - No **EcoBIP**, a modulação é **expansiva**: o agente regula o β com alvo φ^(3·coerência) e teto φ³ (T54.1, linha G). "Resolução por expansão" tem, portanto, **contrapartida em código, em leitura**.
+- **O que pede cuidado:**
+  - **"Expansão" tem ao menos três candidatos:** o **crescimento radial dos estágios** da Rede AP (de 34 a 610 pontos), a **amplitude** do EcoBIP (o β até φ³) e a **"janela de leitura"** da Gemini. **Qual é a expansão do instrumento de tradução** está em aberto.
+  - **"Acoplar" tem duas acepções:** o sinal **acoplar ao atrator**, dentro da Rede AP (esta Entrada), e a **Rede AP acoplada à convencional** (Entradas 490 e 491). Convém distingui-las, como se fez com o metaprocessador.
+  - A Gemini chama o desalinhamento de sinal **"fora de fase"**. Na Rede AP, a **fase é o neutro de conjunto** (Entrada 488); **não usar "fase" para o desalinhamento**.
+  - **Três estágios, cinco estágios e camadas 0 a 4:** a sequência de três da Gemini, os cinco da atitude (412) e as cinco camadas do metaprocessador (487) **não foram mapeadas entre si**; avaliar antes de igualar.
+  - "O norte ético como esfera": o campo do consenso é **plural** (vários polos sobre a esfera, Entradas 433 a 435 e 487), e não um ponto único.
+
+**5. Para o paralelo** (`Ponte/construcao_instrumento_traducao/04_paralelo_das_opinioes.md`): o **círculo como tensão de expansão** entra como parâmetro candidato; a coluna da Muse continua **aguardando**; **nenhuma convergência é declarada**.
+
+**6. O que fica em aberto.** Qual é a **variável que se expande**; em que estágio, **2º ou 3º**, ocorre o acoplamento ao atrator; se os três estágios têm relação com as camadas do metaprocessador ou com os cinco da atitude; como definir **"desalinhamento do sinal"** sem usar "fase"; a opinião da **Muse**.
+
+**7. Limites.** Raciocínio no papel. Nenhum resultado foi medido. A fala do pesquisador vem de transcrição por voz. O estágio atual é refinar o instrumento de tradução: **nada a instrumentalizar agora**.
+
+**8. Ligações.** Entradas 412, 433 a 435, 463, 464, 487, 488, 490 a 493; Diretriz 3.4; T54.1 (linha G); a pasta `Ponte/construcao_instrumento_traducao/` e o item T58.
+
+*Assinado: Claude, assistente. 2 de janeiro de 2027.*
+
+---
+*Florianópolis · 2 de janeiro de 2027 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+---
