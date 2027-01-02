@@ -15,6 +15,7 @@ Ele gostou da **verificação da Gemini sobre a comparação das tensões do sig
 ## Índice
 1. [`01_busca_claude_2027-01-02.md`](01_busca_claude_2027-01-02.md): a busca do assistente (cinco linhas de literatura externa), com o que confirmou, o que não confirmou e as fontes.
 2. [`02_verificacao_gemini_2027-01-02.md`](02_verificacao_gemini_2027-01-02.md): a verificação da Gemini, **na íntegra**, com as falas do pesquisador no meio dela e as linhas de busca que ela sugere.
+   - [`02b_gemini_gramatica_de_restricoes_2027-01-02.md`](02b_gemini_gramatica_de_restricoes_2027-01-02.md): a segunda contribuição da Gemini, **na íntegra**: o campo harmônico como gramática de restrições, permissões e atritos.
 3. [`03_revisao_claude_da_verificacao.md`](03_revisao_claude_da_verificacao.md): a revisão do assistente pela **regra de pré-tradução** (Diretriz 3.4).
 4. [`04_paralelo_das_opinioes.md`](04_paralelo_das_opinioes.md): o **esqueleto** da comparação. A coluna da Muse está **aguardando**.
 

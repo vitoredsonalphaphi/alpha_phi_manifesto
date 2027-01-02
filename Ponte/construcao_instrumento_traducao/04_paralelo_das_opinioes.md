@@ -22,5 +22,13 @@
 3. Em cada linha, marca-se **convergência**, **convergência parcial**, **divergência** ou **não tratado**, **com o critério escrito antes**: duas opiniões convergem num parâmetro se dizem **a mesma coisa em forma abstrata** (pela regra de pré-tradução), e não só se usam a mesma palavra.
 4. Lembrete: as três partem de corpora que se sobrepõem e leram o mesmo material. **Convergir não prova nada**; o que o paralelo dá é **uma lista de candidatos a testar**.
 
+## Adendo (02/01/2027): parâmetros candidatos novos, trazidos pelo `02b_`
+Não alteram as linhas da tabela acima. **Nenhuma convergência é declarada**; a coluna da Muse continua **aguardando**.
+- **Permissão, restrição e atrito** como três parâmetros de modulação (Gemini). A avaliar se se relacionam com a triangulação (e + x + t = 1); **não está estabelecido**.
+- **A margem de fase lida como latência de auditoria**: o intervalo entre o evento e o retorno. É uma grandeza que pode ser medida sobre um eixo de tempo, logo com forma abstrata, sem frequência (leitura do assistente, grau 1).
+- **A pergunta de controle** "houve resolução de campo, ou só compressão do ruído?": critério a definir; falta a medida.
+- **Cuidados do assistente sobre o `02b_`:** continua a traduzir palavras em termos de áudio; repete o erro de dizer que o ceifamento (clipping) faz perder harmônicos (ele os cria; quem os remove é o filtro passa-baixa; de memória, a conferir); usa termos do projeto que estão em aberto (o terceiro valor, o Medidor de Alfa).
+
+---
 *Florianópolis · 2 de janeiro de 2027 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
