@@ -31,6 +31,8 @@ Não alteram as linhas da tabela acima. **Nenhuma convergência é declarada**; 
 
 - **O círculo como tensão de expansão (correção do pesquisador, 02/01/2027; Entrada 494):** o círculo **não é contenção**, e sim um movimento de expansão que direciona ao norte ético; a resolução de alinhamento é por expansão. **Aviso:** a **linha 6** da tabela acima (a periferia como lugar da resolução) usa a palavra **"contenção"** nas colunas do Claude e da Gemini; o pesquisador a **corrigiu**. A linha fica, e esta nota a corrige. Candidatos a **"o que se expande"**: o crescimento radial dos estágios da Rede AP; a amplitude do EcoBIP (o β até φ³); a "janela de leitura" da Gemini. **Em aberto.**
 
+- **O atrator dual (hipótese do pesquisador, 02/01/2027; Entrada 495):** o atrator **afunilaria e expandiria ao mesmo tempo**, como **ponto de dobra** do instrumento de tradução, e/ou seria uma **pré-função** de abertura do leque antes da expansividade do consenso. **Notas do assistente:** o núcleo (Diretriz 3.1) já chama φ de "atrator, expansão"; o "leque" precisa de duas grandezas (a concentração do peso e a largura do conjunto de alternativas admissíveis); a opção da pré-função parece o batedor ético (T30). **Nenhuma convergência declarada**; a coluna da Muse segue aguardando.
+
 ---
 *Florianópolis · 2 de janeiro de 2027 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
