@@ -8,8 +8,8 @@
 [Volume I](MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI.md) · [Volume II](MANIF_02_COMPILADO.md) · [Volume III](https://github.com/vitoredsonalphaphi/alpha_phi_manifesto/blob/claude/good-morning-N6f3S/MANIF_03/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_III.md) · [Volume IV](https://github.com/vitoredsonalphaphi/alpha_phi_manifesto/blob/claude/good-morning-N6f3S/MANIF_04/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_IV.md) · [Volume V — ativo](https://github.com/vitoredsonalphaphi/alpha_phi_manifesto/blob/claude/good-morning-N6f3S/MANIF_05/MANIFESTO_FILOSOFICO_TECNICO_CIENTIFICO_ALPHAPHI_V.md) · [Índice completo](MANIFESTOS_ACESSO.md)
 
 <p align="center">
-  <img src="imagens/cigarra_periodica_desenho.svg" alt="Cigarra periódica (desenho esquemático)" width="150"><br>
-  <sub><em>No Manifesto 05, a abertura faz referência ao Liber Primus (Cicada 3301): o atrator como ponto de dobra, seguido do texto sobre a estética.</em></sub>
+  <img src="imagens/cicada_3301_simbolo_cigarra.jpg" alt="Símbolo da cigarra associado ao enigma Cicada 3301" width="150"><br>
+  <sub><em>Liber Primus (menção, entrada 05)</em></sub>
 </p>
 
 **Contato:** vitoredsondelavi44 arroba gmail ponto com
