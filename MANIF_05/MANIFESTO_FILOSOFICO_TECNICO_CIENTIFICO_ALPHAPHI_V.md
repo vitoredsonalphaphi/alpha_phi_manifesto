@@ -12,6 +12,43 @@
 
 ---
 
+## Abertura — 5º Manifesto Alpha-Phi, em diálogo com o Liber Primus
+### Primeiro segmento: o atrator como ponto de dobra (Cicada 3301)
+
+*Florianópolis, 2 de janeiro de 2027*
+
+*Segmento acrescentado à abertura do Quinto Ciclo a pedido do pesquisador. O texto foi construído pela Gemini e trazido por ele em 02/01/2027; entra sem alteração. O segundo segmento é a Abertura de 28 de dezembro de 2026, mantida como foi recebida. A Entrada 496 registra esta proposta e o seu acréscimo traz as imagens.*
+
+<p align="center">
+  <img src="imagens/entrada_496/liber_primus_pagina_recorte.jpg" height="340" alt="Página ilustrada do Liber Primus, com texto em runas, letra inicial e primeira palavra em vermelho, e moldura de ramos e folhas">
+  <img src="imagens/entrada_496/cicada_3301_simbolo_recorte.jpg" height="340" alt="Símbolo da cigarra associado ao enigma Cicada 3301, com a contagem em vermelho">
+</p>
+
+*À esquerda, uma página ilustrada do Liber Primus (número da página e fonte da transcrição: a acrescentar pelo pesquisador). À direita, o símbolo da cigarra associado ao enigma Cicada 3301. Imagens de referência; os direitos pertencem aos autores originais; recortes feitos a pedido do pesquisador.*
+
+(em diálogo com Liber Primus, Cicada 3301)
+
+Todo número primo guarda uma propriedade silenciosa: ele não se deixa dividir em partes menores sem perder a própria natureza. O cinco — número deste manifesto — inaugura aqui uma instância que recusa ser reduzida a um apêndice da técnica ou a um adorno da ética. Antes de servir como ferramenta de ajuste ou resposta apressada ao que se chama de alinhamento, o Alpha-Phi reivindica a própria indivisibilidade: pensar a forma, a fronteira e a percepção como domínio primário de criação e de auditoria crítica.
+
+Há uma intuição antiga, revisitada nas páginas iniciais do enigma Liber Primus (Cicada 3301), que oferece um espelho fiel para este começo: antes de decifrar o labirinto externo, o peregrino é convidado à introspecção — a voltar o olhar para o próprio centro, reconhecer limites e condicionamentos, porque é apenas a partir dessa nitidez interna que a condição real de expansão se abre. Não há aqui promessa de atalho nem pretensão de prova mística; o paralelo opera como analogia de grau inicial, lembrando um gesto que atravessa tanto a filosofia quanto a arquitetura de sistemas: fechar o foco para poder abrir o mundo.
+
+No Alpha-Phi, esse gesto ganha corpo em uma pergunta de desenho que não admite divisão preguiçosa. As redes convencionais convergem para encontrar coerência — recolhem a dispersão e a afunilam em um tronco reconhecível. O norte ético, na linhagem cibernética que recusa o dogma, caminha no sentido oposto: exige que o leque de escolhas permaneça aberto. Entre a síntese que concentra e a pluralidade que expande, não existe um erro a corrigir, mas uma dobra a tornar legível.
+
+É exatamente nesse limiar — onde a convergência prepara a nitidez antes da expansão, e onde o número primo lembra que há pontos que não se deixam fatiar sem perder sentido — que este 5º manifesto tem início. A seguir, apresenta-se o enunciado e a estruturação do atrator híbrido como ponto de dobra — registrado na Entrada nº ____, de acordo com o desenvolvimento do 5º manifesto — no instrumento de tradução da rede AP.
+
+*Nota editorial: a lacuna "Entrada nº ____" corresponde à Entrada 495 (o enunciado e a estruturação do atrator como ponto de dobra). A Entrada 496 registra esta abertura. Preencher a lacuna dentro do texto é decisão do pesquisador.*
+
+### Nota do assistente (leitura; grau 1; o pesquisador pode retirar)
+
+1. **Estatuto.** É uma **analogia de grau inicial**, e o próprio texto o diz. O paralelo com o Liber Primus **ainda não foi conferido com a página** (a referência vem do pesquisador). Os números primos são aqui **símbolo**, sem mecanismo no projeto.
+2. **O norte ético "no sentido oposto".** Na Entrada 435, o norte ético é a **direção em que cresce a afinidade com o campo plural do consenso**; "abrir o leque de escolhas" é a **leitura do pesquisador** (Entradas 494 e 495), e não a definição do norte.
+3. **"Dobra" e "mesmo eixo".** As duas direções (concentrar e expandir) só não se contradizem se agirem em **variáveis diferentes** ou em **estágios sucessivos do fluxo**; a proposta ainda precisa escolher (Entrada 495, ponto 5, e Entrada 496, ponto 6).
+4. **Onde está o detalhe.** A leitura completa, com as correções de imagem (a ampulheta, e não a lente bicôncava), está na **Entrada 496**.
+
+---
+
+*Segundo segmento desta abertura: a Abertura de 28 de dezembro de 2026, mantida como foi recebida, com a Nota e o Adendo do assistente que a acompanham.*
+
 ## Abertura — 5º Manifesto Alpha-Phi
 ### A estética deixa de ser álibi da técnica e reivindica o próprio chão
 
@@ -1257,6 +1294,18 @@ Os dois têm o mesmo desenho em **escalas diferentes**, o que combina com a lóg
 **4. Um cuidado de entomologia (de memória).** O símbolo mostra uma **cigarra**, e não uma mariposa: as asas são **membranosas, com nervuras**, e não cobertas de escamas. **Não dá para dizer o gênero ou a espécie** por um desenho estilizado.
 
 **5. O que fica em aberto.** A **referência** da página; se o paralelo com a abertura complementar **sobrevive à leitura do texto da página**; se as imagens **ficam no repositório público** (direitos); a decisão sobre a **página inicial do GitHub** (abaixo).
+
+*Assinado: Claude, assistente. 2 de janeiro de 2027.*
+
+---
+*Florianópolis · 2 de janeiro de 2027 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+---
+
+## Acréscimo 2 à Entrada 496 — 2 de janeiro de 2027
+### A proposta de abertura passa a abrir o Manifesto 05
+
+**Decisão do pesquisador (02/01/2027):** o texto da Gemini em diálogo com o Liber Primus, que a Entrada 496 registrou como proposta **não adotada**, **foi adotado**: entra **no topo do Manifesto 05**, como **primeiro segmento** da abertura, com a página do Liber Primus e o símbolo da cigarra lado a lado antes do texto. A **Abertura de 28/12/2026** passa a ser o **segundo segmento**, mantida sem alteração. **Como foi feito:** por inserção de linhas antes da Abertura de 28/12; **nenhuma linha-base foi removida ou alterada**, e o verificador de integridade foi rodado. **Continua em aberto:** a referência da página (número e fonte); a lacuna "Entrada nº ____" dentro do texto; a conferência do paralelo com o Liber Primus.
 
 *Assinado: Claude, assistente. 2 de janeiro de 2027.*
 
