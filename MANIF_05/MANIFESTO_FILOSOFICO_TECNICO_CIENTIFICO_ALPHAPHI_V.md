@@ -1236,3 +1236,31 @@ Os dois têm o mesmo desenho em **escalas diferentes**, o que combina com a lóg
 *Florianópolis · 2 de janeiro de 2027 · Sessão Good Morning*
 *Vitor Edson Delavi · Claude*
 ---
+
+## Acréscimo à Entrada 496 — 2 de janeiro de 2027
+### A página do Liber Primus e o símbolo da cigarra, trazidos pelo pesquisador
+
+*Nota de origem: as duas imagens foram trazidas pelo pesquisador em 02/01/2027, a pedido dele, para agregar à Entrada 496 (reservas "Página do Liber Primus" e "Imagem da página"). Entram como acréscimo no fim do manifesto, porque o Manifesto 05 só cresce. A primeira é um recorte de um print de celular, mostrando só a página; a segunda é um recorte de um quadro de vídeo. Imagens de referência; os direitos pertencem aos autores originais.*
+
+**A página (recorte).**
+![Página ilustrada do Liber Primus, com texto em runas, letra inicial e primeira palavra em vermelho, e moldura de ramos e folhas](imagens/entrada_496/liber_primus_pagina_recorte.jpg)
+
+**O símbolo da cigarra (recorte).**
+![Símbolo da cigarra associado ao enigma Cicada 3301, com a contagem em vermelho](imagens/entrada_496/cicada_3301_simbolo_recorte.jpg)
+
+**1. O que se vê (descrição do assistente, sem transcrição).** Na página: um bloco de texto em **runas**, em linhas horizontais, com a **letra inicial grande em vermelho** e a **primeira palavra também em vermelho**; em volta, uma **moldura desenhada de ramos com folhas**, simétrica, que se abre em folhagem na parte de cima. No símbolo: uma **cigarra estilizada, de asas abertas e nervuras marcadas**, em traço preto sobre fundo claro, e, abaixo, a frase da contagem em vermelho ("0 Days, 0 Hours, 0 Minutes, 1 Seconds"). **O assistente não transcreveu as runas e não sabe dizer de qual página se trata.**
+
+**2. A referência (lacuna marcada).** [número da página e fonte da transcrição e da tradução: **a acrescentar pelo pesquisador**]. Enquanto ela não vier, o **paralelo** que a abertura complementar faz com "as páginas iniciais" do Liber Primus (a introspecção, "voltar o olhar ao próprio centro") **continua sem conferência** (Entrada 496, ponto 6).
+
+**3. O que a imagem, sozinha, permite e não permite (grau 1).** Permite **mostrar** o que foi visto: a página existe, é ilustrada, tem uma inicial em destaque, e o símbolo é uma cigarra. **Não permite** confirmar o que a abertura diz do texto da página, nem que ela seja uma das "páginas iniciais", nem a tradução. Também **não prova nada** sobre o atrator como ponto de dobra: é **referência visual** de uma analogia de grau inicial.
+
+**4. Um cuidado de entomologia (de memória).** O símbolo mostra uma **cigarra**, e não uma mariposa: as asas são **membranosas, com nervuras**, e não cobertas de escamas. **Não dá para dizer o gênero ou a espécie** por um desenho estilizado.
+
+**5. O que fica em aberto.** A **referência** da página; se o paralelo com a abertura complementar **sobrevive à leitura do texto da página**; se as imagens **ficam no repositório público** (direitos); a decisão sobre a **página inicial do GitHub** (abaixo).
+
+*Assinado: Claude, assistente. 2 de janeiro de 2027.*
+
+---
+*Florianópolis · 2 de janeiro de 2027 · Sessão Good Morning*
+*Vitor Edson Delavi · Claude*
+---
